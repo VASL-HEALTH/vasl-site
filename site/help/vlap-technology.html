@@ -295,7 +295,7 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
       <span class="section-anchor" id="what-vlap-is"></span>
       <h2 class="section-heading">About VLAP</h2>
       <p class="section-body">VLAP, the Vasl Language Analysis Platform, is a clinical signal detection system built on a fine-tuned BERT architecture trained on culturally specific mental health language. It processes language that members share through Vasl's care channels and surfaces dimensional signal context to coaches and licensed clinicians before and between sessions.</p>
-      <p class="section-body">The core problem VLAP addresses is specific: standard NLP models are trained predominantly on majority-White internet text and consistently miss the coded, vernacular, and culturally framed ways patients communicate distress: African American Language, rural speech, queer vernacular, coded phrases. "Lowkey been struggling fr" reads as casual to a standard model. To VLAP, it reads as a minimization pattern with an authenticity escalator, a signal worth surfacing.</p>
+      <p class="section-body">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text. "Lowkey been struggling fr" reads as casual to a standard model. To VLAP, it reads as a minimization pattern with an authenticity escalator, a signal worth surfacing.</p>
       <div class="callout info">
         <div class="callout-label">The One-Sentence Definition</div>
         <p class="callout-text">VLAP detects culturally specific distress signals in member language and surfaces interpretive context to the care team. It does not respond to members, make clinical decisions, or initiate any action independently.</p>
@@ -353,7 +353,7 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
       </div>
       <div class="callout note">
         <div class="callout-label">Measured Results</div>
-        <p class="callout-text">On suicide-attempt severity, VLAP scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon on the same corpus and split. On substance use in clinical notes, it scores 0.97 F1 on the n2c2 2022 SHAC test set. The clinical significance of any surfaced signal is determined through human review.</p>
+        <p class="callout-text">On suicide-attempt severity, VLAP scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon on the same corpus and split. On substance use in clinical notes, it scores 0.97 F1 on held-out clinical notes labeled by human annotators. The clinical significance of any surfaced signal is determined through human review.</p>
       </div>
     </div>
 
@@ -543,7 +543,7 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
         </div>
         <div class="st-row">
           <div class="st-label">Results</div>
-          <div class="st-value"><strong>0.83 vs 0.65</strong> ROC-AUC on suicide-attempt severity against MIT&rsquo;s Suicide Risk Lexicon; 0.97 F1 on substance use, n2c2 2022 SHAC test</div>
+          <div class="st-value"><strong>0.83 vs 0.65</strong> ROC-AUC on suicide-attempt severity against MIT&rsquo;s Suicide Risk Lexicon; 0.97 F1 on substance use, held-out clinical notes labeled by human annotators</div>
         </div>
         <div class="st-row">
           <div class="st-label">Processing</div>

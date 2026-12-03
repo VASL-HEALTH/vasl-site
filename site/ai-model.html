@@ -994,7 +994,7 @@
         <em>Trained from<br>inside it.</em>
       </h2>
       <p class="model-body reveal d2">
- VLAP begins with a fine-tuned BERT-family architecture base and extends it with training samples drawn from culturally-specific mental health language, AAVE, queer vernacular, code-switching, trauma-adjacent idiom, and community-specific coded language. This is not a demographic filter applied to a standard model. The cultural specificity is in the weights.
+ No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text. This is not a demographic filter applied to a standard model. The cultural specificity is in the weights.
  </p>
       <blockquote class="model-pull reveal d3">
         "A model trained on the wrong language will always be measuring the wrong thing. No fine-tuning fixes a training set."
@@ -1012,7 +1012,7 @@
         </div>
         <div class="tb-row">
           <div class="tb-label">Vocabulary extension</div>
-          <div class="tb-value">A community-annotated language library added to the base vocabulary: AAVE constructions, queer vernacular, community coded language (including euphemisms for self-harm ideation), minimization patterns, and cultural idiom</div>
+          <div class="tb-value">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text.</div>
         </div>
         <div class="tb-row">
           <div class="tb-label">Annotation method</div>
@@ -1024,7 +1024,7 @@
         </div>
         <div class="tb-row">
           <div class="tb-label">Validation status</div>
-          <div class="tb-value">0.83 vs 0.65 ROC-AUC on suicide-attempt severity against MIT&rsquo;s Suicide Risk Lexicon, same corpus, same split. 0.97 F1 on substance use in clinical notes, n2c2 2022 SHAC test</div>
+          <div class="tb-value">0.83 vs 0.65 ROC-AUC on suicide-attempt severity against MIT&rsquo;s Suicide Risk Lexicon, same corpus, same split. 0.97 F1 on substance use in clinical notes, held-out clinical notes labeled by human annotators</div>
         </div>
       </div>
     </div>
@@ -1426,7 +1426,7 @@
       <div class="pipe-dot"></div>
       <div class="pipe-step-num">Step 04, Tokenization & Vocabulary Matching</div>
       <div class="pipe-step-name">The extended vocabulary layer activates, reading language that standard models cannot.</div>
-      <p class="pipe-step-desc">The text is tokenized using VLAP's extended vocabulary which includes a community-annotated library of AAVE, rural speech and queer vernacular added to the base vocabulary. This is where standard NLP fails: it encounters tokens like "unaliving" or constructions like "can't keep doing this no more fr" and has no representation for them. VLAP has trained representations for all of them.</p>
+      <p class="pipe-step-desc">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text. This is where standard NLP fails: it encounters tokens like "unaliving" or constructions like "can't keep doing this no more fr" and has no representation for them. VLAP has trained representations for all of them.</p>
       <div class="pipe-step-tech">Extended BERT-family tokenizer &middot; Community-annotated language library &middot; Cultural register detection active</div>
       <span class="pipe-step-tag">Cultural vocabulary</span>
     </div>
@@ -1435,7 +1435,7 @@
       <div class="pipe-dot"></div>
       <div class="pipe-step-num">Step 05, Inference</div>
       <div class="pipe-step-name">VLAP classifies signals across all clinical categories.</div>
-      <p class="pipe-step-desc">The model runs inference across the full VLAP Distress Signal Taxonomy, evaluating the input against all 55 signals across seven dimensions simultaneously. CCM modifiers adjust signal weights based on cultural register, minimization patterns, and code-switching context. Output is a structured dimensional signal profile, not a score, not a diagnosis, not a risk tier.</p>
+      <p class="pipe-step-desc">The model runs inference across the full VLAP Distress Signal Taxonomy, evaluating the input against all 55 signals across seven dimensions simultaneously. CCM modifiers adjust signal weights based on cultural register, minimization patterns, and code-switching context. VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.</p>
       <div class="pipe-step-tech">VLAP V1 &middot; CCM weighting active</div>
       <span class="pipe-step-tag">Non-diagnostic output</span>
     </div>
@@ -1549,14 +1549,14 @@
         <em>on clinical text.</em>
       </h2>
       <p class="val-body reveal d2">
- VLAP is measured against outside benchmarks on clinical text. On suicide-attempt severity it scored 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, on the same corpus and the same split. On substance use in clinical notes it scored 0.97 F1 on the n2c2 2022 SHAC test set, against 0.83 for a keyword rule.
+ VLAP is measured against outside benchmarks on clinical text. On suicide-attempt severity it scored 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, on the same corpus and the same split. On substance use in clinical notes it scored 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule.
  </p>
 
       <div class="irb-block reveal d3">
         <div class="irb-label">Results</div>
         <div class="irb-title">Suicide-attempt severity, VLAP vs MIT&rsquo;s Suicide Risk Lexicon</div>
         <div class="irb-desc">0.83 vs 0.65 ROC-AUC, same corpus, same split.</div>
-        <div class="irb-status">Substance use in clinical notes: 0.97 F1, n2c2 2022 SHAC test</div>
+        <div class="irb-status">Substance use in clinical notes: 0.97 F1, held-out clinical notes labeled by human annotators</div>
       </div>
     </div>
 

@@ -1141,7 +1141,7 @@
     <div class="mc-row">
       <div class="mc-cell"><span class="mc-metric">Cultural Fit</span></div>
       <div class="mc-cell"><span class="mc-old">School counselors are predominantly white in a majority-minority student population. Clinical tools are validated on white populations. AAVE and coded youth language are not recognized.</span></div>
-      <div class="mc-cell"><span class="mc-vasl"><strong>Culturally matched coaches.</strong> VLAP reads AAVE, queer vernacular, and coded youth language.</span></div>
+      <div class="mc-cell"><span class="mc-vasl"><strong>Culturally matched coaches.</strong> No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text.</span></div>
     </div>
     <div class="mc-row">
       <div class="mc-cell"><span class="mc-metric">Caseload on Staff</span></div>
@@ -1334,28 +1334,6 @@
     <p class="students-sub reveal d2">
  Not a clinical intake. Not a referral form. Not a waiting room. This is what it looks like to be a student in a Vasl-enrolled school, from the first day to the first real moment of support.
  </p>
-  </div>
-
-  <!-- Three student portraits -->
-  <div class="student-moments">
-    <div class="sm-card reveal">
-      <div class="sm-persona">10th Grade &middot; Title I High School &middot; South LA</div>
-      <p class="sm-quote">"I thought it was gonna be like a school thing. Like they'd report it back or something. It's actually just for me."</p>
-      <p class="sm-context">The fear of disclosure in a school context is not irrational, students know that what they say to a school counselor can reach parents, administrators, and records. Vasl's privacy architecture is designed to address this fear directly: individual student data never reaches school staff. The student experiences the platform as genuinely private.</p>
-      <div class="sm-outcome">Still enrolled, 14 weeks</div>
-    </div>
-    <div class="sm-card reveal d1">
-      <div class="sm-persona">First-Gen College Student &middot; University Partner</div>
-      <p class="sm-quote">"My coach actually texts me first. I don't have to make an appointment or explain why I need help. She just checks in."</p>
-      <p class="sm-context">The proactive contact model, coaches reach out first, removes the single largest barrier to student engagement with mental health support: the requirement that the student recognize they need help and initiate contact. The coach arrives before the crisis. The relationship is established before it's needed.</p>
-      <div class="sm-outcome">Connected to licensed therapy at week 8</div>
-    </div>
-    <div class="sm-card reveal d2">
-      <div class="sm-persona">LGBTQ+ Student &middot; School-Based Program</div>
-      <p class="sm-quote">"The Queer and Thriving group is the first school thing where I didn't have to explain myself before anyone would talk to me."</p>
-      <p class="sm-context">For LGBTQ+ students in schools where the political climate is hostile, an affirming space is often missing from the school day. Vasl's coaching is explicitly identity-affirming and private from school administration.</p>
-      <div class="sm-outcome">Coach relationship established</div>
-    </div>
   </div>
 
   <!-- The student journey -->
@@ -1585,13 +1563,13 @@
     <div class="or-big">0.97</div>
     <div>
       <div class="or-title">Substance use in clinical notes, scored on a public benchmark.</div>
-      <p class="or-body">VLAP reads 55 signals across seven dimensions. On substance use it scores 0.97 F1 on the n2c2 2022 SHAC test, labeled by human annotators, against 0.83 for a keyword rule.</p>
+      <p class="or-body">VLAP reads 55 signals across seven dimensions. On substance use it scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule.</p>
     </div>
     <div>
       <div class="or-bench-label">Benchmark Context</div>
       <div class="or-bench-item"><span class="orbi-label">VLAP</span>0.97 F1</div>
       <div class="or-bench-item"><span class="orbi-label">Keyword rule</span>0.83 F1</div>
-      <div class="or-bench-item"><span class="orbi-label">Test set</span>n2c2 2022 SHAC</div>
+      <div class="or-bench-item"><span class="orbi-label">Test set</span>held-out clinical notes labeled by human annotators</div>
     </div>
   </div>
 

@@ -962,7 +962,7 @@
   </h1>
   <div class="hero-left">
     <p class="hero-body reveal d2">
- Healthcare runs on language, and its tools misread the people who need care most. Language-based depression models are over three times less predictive for Black users (Rai et al., PNAS 2024). Vasl built the engine that reads them right, owns every weight of it, and beats the published tools head to head. VLAP reads how Black, Brown, LGBTQ+, rural and Medicaid patients actually describe what they are going through, and Vasl Bridge and Vasl Keep turn what it reads into follow-up.
+ Healthcare runs on language, and its tools misread the people who need care most. Vasl built the engine that reads them right, owns every weight of it, and beats the published tools head to head. VLAP reads how Black, Brown, LGBTQ+, rural and Medicaid patients actually describe what they are going through, and Vasl Bridge and Vasl Keep turn what it reads into follow-up.
  </p>
     <div class="hero-actions reveal d3">
       <a href="#ask" class="btn-dark">Talk to us about a pilot</a>
@@ -1006,10 +1006,6 @@
       <div class="hs-item">
         <div class="hs-num">0.83 <em class="hs-vs">vs</em> 0.65</div>
         <div class="hs-label">suicide-attempt severity, against the<br>field&rsquo;s reference lexicon. +0.18</div>
-      </div>
-      <div class="hs-item">
-        <div class="hs-num">0.82 <em class="hs-vs">vs</em> 0.60</div>
-        <div class="hs-label">the same task at 160 characters,<br>text-message length. +0.22</div>
       </div>
       <div class="hs-item">
         <div class="hs-num">0.97 <em class="hs-vs">vs</em> 0.83</div>
@@ -1095,7 +1091,7 @@
     <div class="ct-row">
       <div class="ct-cell"><span class="ct-metric">Substance Use in Notes</span></div>
       <div class="ct-cell"><span class="ct-old">Keyword rule, 0.83 F1</span></div>
-      <div class="ct-cell"><span class="ct-vasl"><strong>0.97 F1</strong>on the n2c2 2022 SHAC test</span></div>
+      <div class="ct-cell"><span class="ct-vasl"><strong>0.97 F1</strong>on held-out clinical notes labeled by human annotators</span></div>
     </div>
     <div class="ct-row">
       <div class="ct-cell"><span class="ct-metric">Patient Text</span></div>
@@ -1105,7 +1101,7 @@
     <div class="ct-row">
       <div class="ct-cell"><span class="ct-metric">Language Intelligence</span></div>
       <div class="ct-cell"><span class="ct-old">Built on textbook English. Misreads African American Language, rural speech, coded language.</span></div>
-      <div class="ct-cell"><span class="ct-vasl"><strong>VLAP</strong>built on how patients write, starting with African American Language</span></div>
+      <div class="ct-cell"><span class="ct-vasl"><strong>VLAP</strong>No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text.</span></div>
     </div>
     <div class="ct-row">
       <div class="ct-cell"><span class="ct-metric">Risk detection</span></div>
@@ -1173,7 +1169,7 @@
       <div class="pl-num">02</div>
       <div class="pl-who">Emergency Discharge</div>
       <div class="pl-name">Vasl Bridge</div>
-      <p class="pl-desc">A daily text from discharge to the first follow-up visit. VLAP reads every reply. 10 of 10 steps passed live, with real texts delivered.</p>
+      <p class="pl-desc">A daily text from discharge to the first follow-up visit. VLAP reads every reply.</p>
       <a href="/bridge" class="pl-link">Vasl Bridge</a>
     </div>
 
@@ -1210,7 +1206,7 @@
         <em>actually talk.</em>
       </h2>
       <p class="intel-body reveal d2">
- Most AI reads clinical English. VLAP reads the language patients actually use: African American Language, rural speech, queer vernacular, coded phrases, the &ldquo;it&rsquo;s not that deep&rdquo; that means it is that deep. VLAP is our own language model, with our own weights. It reads 55 signals across seven dimensions, from behavioral health risk to substance use and social needs, and knows the difference between cultural expression and a call for help.
+ Most AI reads clinical English. Language-based depression models are over three times less predictive for Black users (Rai et al., PNAS 2024). No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next, with West Virginia clinical partners. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It reads 55 signals across seven dimensions, from behavioral health risk to substance use and social needs, and knows the difference between cultural expression and a call for help.
  </p>
       <p class="intel-body reveal d2" style="margin-top:16px;">
  VLAP never diagnoses. It never labels a patient. It gives the clinicians and care teams responsible for them context they&rsquo;d otherwise miss, with the exact words behind every flag. The clinician decides.
@@ -1287,7 +1283,7 @@
     </div>
     <div class="ss-cell">
       <div class="ss-num">26.5%</div>
-      <div class="ss-label">Back in the emergency<br>department within six months</div>
+      <div class="ss-label">26.5% of Medicaid youth returned to acute care within six months of a mental health emergency visit (Hoffmann et al., Pediatrics, 2023).</div>
     </div>
     <div class="ss-cell">
       <div class="ss-num">$2,264</div>
@@ -1314,7 +1310,7 @@
         <div class="mb-label">Priced Against the Measure</div>
         <div class="mb-num">$0.50</div>
         <div class="mb-desc">per covered member per month for Vasl Bridge or Vasl Keep. Health systems pay $150 per patient enrolled in Bridge, plus $150 per completed seven-day visit. Vasl bills the partner and never bills Medicaid.</div>
-        <div class="mb-note">One avoided boarding stay ($2,264) pays for eight enrollments and seven completed visits.</div>
+        <div class="mb-note">One avoided boarding stay ($2,264; J. of Hospital &amp; Healthcare Admin., 2025) pays for eight enrollments and seven completed visits.</div>
       </div>
     </div>
 
@@ -1334,7 +1330,7 @@
       <div class="school-item reveal">
         <div class="si-label">VLAP Inside Your Workflow</div>
         <div class="si-title">Patient messages, notes and scribe text, read where your clinicians already work.</div>
-        <p class="si-body">Intake through HL7 FHIR R4 from Epic, Cerner and athenahealth. A flagged signal with the exact words behind it, delivered into the workflow you already run. No new screen to learn.</p>
+        <p class="si-body">Built on the HL7 FHIR R4 standard for EHR integration. A flagged signal with the exact words behind it, delivered into the workflow you already run. No new screen to learn.</p>
       </div>
 
       <div class="school-item reveal">
@@ -1353,8 +1349,6 @@
 <section id="outcomes">
   <div class="chapter-label reveal">Chapter 05, Measured against the field&rsquo;s standard</div>
 
-  <p class="outcomes-claim reveal">Vasl is the first and only clinical language infrastructure built on how Black, Brown, LGBTQ+, rural and Medicaid patients actually describe distress, and the only one that turns what it reads into follow-up the same day.</p>
-
   <div class="outcomes-header">
     <h2 class="outcomes-headline reveal d1">
       The field published its map.<br>
@@ -1367,24 +1361,24 @@
 
   <div class="outcomes-grid">
     <div class="outcome-item reveal">
-      <div class="oi-num">0.83</div>
-      <div class="oi-label">VLAP</div>
-      <p class="oi-desc">The VLAP severity head, scored as ROC-AUC on suicide-attempt severity.</p>
-      <span class="oi-note">Higher is better</span>
+      <div class="oi-num">0.97</div>
+      <div class="oi-label">Substance use in clinical notes</div>
+      <p class="oi-desc">Substance use in clinical notes: F1 0.97, against 0.83 for a keyword rule, on held-out clinical notes labeled by human annotators.</p>
+      <span class="oi-note">Held-out test</span>
     </div>
 
     <div class="outcome-item reveal d1">
-      <div class="oi-num">0.65</div>
-      <div class="oi-label">MIT / Child Mind / Crisis Text Line lexicon</div>
-      <p class="oi-desc">The Suicide Risk Lexicon, 50 constructs, 6,910 terms, scored on the same corpus, the same split, the same way.</p>
-      <span class="oi-note">Same corpus, same split</span>
+      <div class="oi-num">0.83</div>
+      <div class="oi-label">Social needs in hospital notes</div>
+      <p class="oi-desc">Social needs in hospital notes: F1 0.83 on the n2c2 2022 benchmark.</p>
+      <span class="oi-note">Higher is better</span>
     </div>
 
     <div class="outcome-item reveal d2">
-      <div class="oi-num">0.97</div>
-      <div class="oi-label">Substance use in clinical notes</div>
-      <p class="oi-desc">F1 on the n2c2 2022 SHAC test, labeled by human annotators, against 0.83 for a keyword rule.</p>
-      <span class="oi-note">Held-out test</span>
+      <div class="oi-num">0.83</div>
+      <div class="oi-label">Suicide-attempt severity</div>
+      <p class="oi-desc">Suicide-attempt severity: 0.83, against 0.65 for the MIT, Child Mind Institute and Crisis Text Line lexicon (area under the curve, held-out first-person posts).</p>
+      <span class="oi-note">Same corpus, same split</span>
     </div>
   </div>
 
@@ -1397,67 +1391,13 @@
 
 
 <!-- ═══════════════════════════════════
-     CHAPTER 06: VOICES
-════════════════════════════════════ -->
-<section id="voices">
-  <div class="chapter-label reveal">Chapter 06, Voices</div>
-
-  <div class="voices-header reveal d1">
-    <h2 class="voices-headline">
-      Real difference.<br>
-      <em>In the moments<br>that mattered.</em>
-    </h2>
-  </div>
-
-  <div class="voices-grid">
-    <div class="voice-card reveal">
-      <div class="vc-persona">Member, University of Maryland, Junior</div>
-      <p class="vc-quote">"I didn't think a mental health platform would actually understand how I talk. Vasl doesn't make me feel like I have to translate myself."</p>
-      <p class="vc-context">The translation burden, the labor of converting your interior into clinical language before you can even begin to be heard, is what keeps most people from seeking support. This member describes its absence.</p>
-      <div class="vc-attr">Active member, 8 months enrolled</div>
-    </div>
-
-    <div class="voice-card reveal d1">
-      <div class="vc-persona">School Counselor, High School, Baltimore</div>
-      <p class="vc-quote">"I finally have a tool that helps me see who needs support before they end up in my office in crisis."</p>
-      <p class="vc-context">The shift from reactive to proactive care is the difference between a counselor managing crises and a counselor preventing them. Seeing the whole population at once changes what a counselor can see and when.</p>
-      <div class="vc-attr">Community program participant</div>
-    </div>
-
-    <div class="voice-card reveal d2">
-      <div class="vc-persona">First-Gen College Student</div>
-      <p class="vc-quote">"My parents don't believe in therapy. Vasl gave me somewhere to go that didn't feel clinical or scary, just real."</p>
-      <p class="vc-context">For communities where therapy carries generational stigma, the entry point matters as much as the support itself. A text in your own language first, with clinical care available when it&rsquo;s wanted, removes the label before it becomes a barrier.</p>
-      <div class="vc-attr">Amara K., First-Gen Focus group member</div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════
-     PARTNERS BAND
-════════════════════════════════════ -->
-<section id="partners">
-  <div class="partners-inner">
-    <div class="partners-label reveal">Trusted by community organizations, universities, and health systems</div>
-    <div class="partners-list reveal d1">
-      <span class="partner-name">Thread YMCA</span>
-      <span class="partner-name">Enoch Pratt Library</span>
-      <span class="partner-name">University of Baltimore</span>
-      <span class="partner-name">Boys & Girls Clubs</span>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════
      CHAPTER 07: THE ASK
 ════════════════════════════════════ -->
 <section id="ask">
   <div class="ask-bg" aria-hidden="true">Vasl</div>
   <div class="ask-inner">
     <div class="ask-left">
-      <div class="chapter-label muted reveal">Chapter 07, The Work Starts Here</div>
+      <div class="chapter-label muted reveal">Chapter 06, The Work Starts Here</div>
       <h2 class="ask-headline reveal d1">Bring VLAP to your patients</h2>
       <p class="ask-body reveal d2">
         We don't do generic demos. Every pilot is set up around your population, your workflow and the measure you are scored on. Tell us who you serve and we'll run VLAP on your own patients' text with you.
