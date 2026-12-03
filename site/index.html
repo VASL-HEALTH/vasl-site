@@ -1008,10 +1008,6 @@
         <div class="hs-label">suicide-attempt severity, against the<br>field&rsquo;s reference lexicon. +0.18</div>
       </div>
       <div class="hs-item">
-        <div class="hs-num">0.82 <em class="hs-vs">vs</em> 0.60</div>
-        <div class="hs-label">the same task at 160 characters,<br>text-message length. +0.22</div>
-      </div>
-      <div class="hs-item">
         <div class="hs-num">0.97 <em class="hs-vs">vs</em> 0.83</div>
         <div class="hs-label">F1 on substance use in clinical<br>notes, against a keyword rule. +0.14</div>
       </div>
@@ -1095,7 +1091,7 @@
     <div class="ct-row">
       <div class="ct-cell"><span class="ct-metric">Substance Use in Notes</span></div>
       <div class="ct-cell"><span class="ct-old">Keyword rule, 0.83 F1</span></div>
-      <div class="ct-cell"><span class="ct-vasl"><strong>0.97 F1</strong>on the n2c2 2022 SHAC test</span></div>
+      <div class="ct-cell"><span class="ct-vasl"><strong>0.97 F1</strong>on held-out clinical notes labeled by human annotators</span></div>
     </div>
     <div class="ct-row">
       <div class="ct-cell"><span class="ct-metric">Patient Text</span></div>
@@ -1367,24 +1363,24 @@
 
   <div class="outcomes-grid">
     <div class="outcome-item reveal">
-      <div class="oi-num">0.83</div>
-      <div class="oi-label">VLAP</div>
-      <p class="oi-desc">The VLAP severity head, scored as ROC-AUC on suicide-attempt severity.</p>
-      <span class="oi-note">Higher is better</span>
+      <div class="oi-num">0.97</div>
+      <div class="oi-label">Substance use in clinical notes</div>
+      <p class="oi-desc">Substance use in clinical notes: F1 0.97, against 0.83 for a keyword rule, on held-out clinical notes labeled by human annotators.</p>
+      <span class="oi-note">Held-out test</span>
     </div>
 
     <div class="outcome-item reveal d1">
-      <div class="oi-num">0.65</div>
-      <div class="oi-label">MIT / Child Mind / Crisis Text Line lexicon</div>
-      <p class="oi-desc">The Suicide Risk Lexicon, 50 constructs, 6,910 terms, scored on the same corpus, the same split, the same way.</p>
-      <span class="oi-note">Same corpus, same split</span>
+      <div class="oi-num">0.83</div>
+      <div class="oi-label">Social needs in hospital notes</div>
+      <p class="oi-desc">Social needs in hospital notes: F1 0.83 on the n2c2 2022 benchmark.</p>
+      <span class="oi-note">Higher is better</span>
     </div>
 
     <div class="outcome-item reveal d2">
-      <div class="oi-num">0.97</div>
-      <div class="oi-label">Substance use in clinical notes</div>
-      <p class="oi-desc">F1 on the n2c2 2022 SHAC test, labeled by human annotators, against 0.83 for a keyword rule.</p>
-      <span class="oi-note">Held-out test</span>
+      <div class="oi-num">0.83</div>
+      <div class="oi-label">Suicide-attempt severity</div>
+      <p class="oi-desc">Suicide-attempt severity: 0.83, against 0.65 for the MIT, Child Mind Institute and Crisis Text Line lexicon (area under the curve, held-out first-person posts).</p>
+      <span class="oi-note">Same corpus, same split</span>
     </div>
   </div>
 
