@@ -200,11 +200,11 @@ LINKS = {
         ("vlap.html", "VLAP in depth",
          "Our own language model, with our own weights: 55 signals across seven dimensions, each with the words behind it."),
         ("bridge.html", "Vasl Bridge",
-         "A daily text from emergency discharge to the first follow-up visit. 10 of 10 steps passed live, with real texts delivered."),
+         "A daily text from emergency discharge to the first follow-up visit."),
         ("keep.html", "Vasl Keep",
          "Eligible Medicaid members keep the coverage they qualify for. Each reply is sorted for a navigator."),
         ("health-systems.html", "Health plans and systems",
-         "VLAP inside the care you already deliver, with intake through HL7 FHIR R4 from Epic, Cerner and athenahealth."),
+         "VLAP inside the care you already deliver. Built on the HL7 FHIR R4 standard for EHR integration."),
     ],
     "ai-model.html": [
         ("dialect-bias-mental-health-screening.html", "the bias problem this model addresses",
