@@ -82,8 +82,13 @@ for fname, (form_value, expected_fields) in FORMS.items():
         if "await vaslPost" not in inner:
             err(f"{fname}: vaslPost is not awaited inside the try block")
         if fname == "contact.html":
-            if "showPartnerPackageDownload()" not in inner:
+            # partner-package.pdf was withdrawn from public access on
+            # 2026-12-04. A reveal may come back only gated, and never as a
+            # link to the withdrawn file.
+            if "showPartnerPackageDownload" in src and "showPartnerPackageDownload()" not in inner:
                 err("contact.html: Partner Package reveal is not gated on a successful response")
+            if "partner-package.pdf" in src:
+                err("contact.html: links the withdrawn /partner-package.pdf")
             if "plausible(" not in inner:
                 err("contact.html: the Plausible event is not gated on a successful response")
 
