@@ -957,13 +957,13 @@
     <div class="accuracy-block">
       <div class="ab-label">Suicide-Attempt Severity, ROC-AUC</div>
       <div class="ab-num">0.83<span> vs 0.65</span></div>
-      <p class="ab-desc">VLAP against MIT&rsquo;s Suicide Risk Lexicon, the field&rsquo;s reference, on the same corpus and the same split. On substance use, VLAP scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule.</p>
+      <p class="ab-desc">VLAP against MIT&rsquo;s Suicide Risk Lexicon, the field&rsquo;s reference, on the same corpus and the same split. On current or past substance use, VLAP scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule.</p>
       <div class="ab-caveat">Same corpus &middot; Same split &middot; Non-diagnostic output</div>
     </div>
     <div class="hero-stats">
       <div class="hs-row">
         <div class="hs-num">0.97</div>
-        <div class="hs-label">F1 on substance use, held-out clinical notes labeled by human annotators</div>
+        <div class="hs-label">F1 on current or past substance use, held-out clinical notes labeled by human annotators</div>
       </div>
       <div class="hs-row">
         <div class="hs-num">55</div>
@@ -1071,7 +1071,7 @@
 
     <div class="reveal d4" style="padding:32px 0;">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--clay);margin-bottom:10px;">How we know it works</div>
-      <p style="font-size:16px;font-weight:300;line-height:1.7;color:var(--ink-70, rgba(28,28,28,0.7));">We measure VLAP against the field&rsquo;s reference tools on the same data. On suicide-attempt severity, it scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, same corpus, same split. On substance use, it scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule. We publish our measurement definitions with each result.</p>
+      <p style="font-size:16px;font-weight:300;line-height:1.7;color:var(--ink-70, rgba(28,28,28,0.7));">We measure VLAP against the field&rsquo;s reference tools on the same data. On suicide-attempt severity, it scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, same corpus, same split. On current or past substance use, it scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule. We publish our measurement definitions with each result.</p>
     </div>
 
   </div>
@@ -2065,15 +2065,15 @@
       </div>
       <div class="val-metric">
         <div class="val-metric-num">0.97<span style="font-size:24px"> F1</span></div>
-        <div class="val-metric-label">Substance use in clinical notes</div>
-        <p class="val-metric-body">On held-out clinical notes labeled by human annotators, VLAP scores 0.97 F1 on substance use. A keyword rule scores 0.83 on the same notes.</p>
+        <div class="val-metric-label">Current or past substance use in clinical notes</div>
+        <p class="val-metric-body">On held-out clinical notes labeled by human annotators, VLAP scores 0.97 F1 on current or past substance use. A keyword rule scores 0.83 on the same notes.</p>
       </div>
     </div>
     <div class="val-col reveal d1">
       <div class="val-col-label">Validation Approach</div>
       <div class="val-metric">
         <div class="val-metric-label">Head-to-Head Measurement</div>
-        <p class="val-metric-body">Every result is measured against a named reference on the same data: MIT&rsquo;s Suicide Risk Lexicon for suicide-attempt severity, and a keyword rule for substance use on held-out clinical notes labeled by human annotators. Each result names its corpus, its split and what it was compared against.</p>
+        <p class="val-metric-body">Every result is measured against a named reference on the same data: MIT&rsquo;s Suicide Risk Lexicon for suicide-attempt severity, and a keyword rule for current or past substance use on held-out clinical notes labeled by human annotators. Each result names its corpus, its split and what it was compared against.</p>
       </div>
       <div class="val-metric">
         <div class="val-metric-label">Demographic Bias Monitoring</div>
@@ -2089,7 +2089,7 @@
   <div class="irb-note reveal">
     <div>
       <div class="irb-label">Model Measurement Report</div>
-      <p class="irb-body">The Model Measurement Report sets out the 0.83 vs 0.65 result on suicide-attempt severity and the 0.97 F1 result on substance use, with the corpus, the split and the limitations stated. It is available to institutional evaluators under NDA. Contact clinical@gotovasl.com to request access.</p>
+      <p class="irb-body">The Model Measurement Report sets out the 0.83 vs 0.65 result on suicide-attempt severity and the 0.97 F1 result on current or past substance use, with the corpus, the split and the limitations stated. It is available to institutional evaluators under NDA. Contact clinical@gotovasl.com to request access.</p>
     </div>
     <div>
       <div class="irb-label">Medical Advisory, Senior Clinical Oversight</div>
@@ -2240,7 +2240,7 @@
       </div>
       <div class="part-body">
         <div class="part-relationship">Head-to-Head Measurement, Same Data</div>
-        <p class="part-desc">On suicide-attempt severity, VLAP scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, on the same corpus and the same split. On substance use, VLAP scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule. The Model Measurement Report states the corpus, the split and the limitations.</p>
+        <p class="part-desc">On suicide-attempt severity, VLAP scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, on the same corpus and the same split. On current or past substance use, VLAP scores 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule. The Model Measurement Report states the corpus, the split and the limitations.</p>
       </div>
       <div class="part-status"><span class="part-status-badge psb-active">Measured</span></div>
     </div>
