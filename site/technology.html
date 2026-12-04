@@ -835,6 +835,13 @@
   @media (max-width: 768px) {
     :root { --gutter: 5vw; }
     .nav-links { display: none; }
+    /* The two hero CTAs sat in one flex row and both shrank below their own
+       label width, so every label broke across two lines. Stacked full width
+       they each fit on one line down to 320px. The reduced side padding is
+       what buys the narrowest screens and is invisible on a full-width button
+       whose label is centred. */
+    .hero-actions { flex-direction: column; align-items: stretch; gap: 16px; }
+    .hero-actions .btn-dark, .hero-actions .btn-outline { width: 100%; justify-content: center; text-align: center; padding-left: 16px; padding-right: 16px; }
     .training-grid { grid-template-columns: 1fr; }
     .tg-col { border-right: none; border-bottom: 1px solid var(--chalk); }
     .tg-col:last-child { border-bottom: none; }
