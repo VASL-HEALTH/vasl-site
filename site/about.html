@@ -762,6 +762,13 @@
         <div class="ms-desc">Same corpus &middot; same split</div>
       </div>
     </div>
+    <div class="mission-stat">
+      <div class="ms-num">0.97</div>
+      <div class="ms-right">
+        <div class="ms-label">F1 on substance use in clinical notes, against 0.83 for a keyword rule</div>
+        <div class="ms-desc">held-out clinical notes labeled by human annotators</div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -811,7 +818,7 @@
       <div class="tl-dot"></div>
       <div class="tl-year">2026</div>
       <div class="tl-name">Medicaid Plans and Health Systems</div>
-      <p class="tl-body">Vasl Health PBC now sells to Medicaid plans and health systems. Vasl Bridge follows patients by text from emergency discharge to the first visit. Vasl Keep helps eligible Medicaid members keep the coverage they qualify for. VLAP reads 55 signals across seven dimensions.</p>
+      <p class="tl-body">Vasl Health PBC now sells to Medicaid plans and health systems. Vasl Bridge follows patients by text from emergency discharge to the first visit. Vasl Keep helps eligible Medicaid members keep the coverage they qualify for. VLAP reads 55 signals across seven dimensions and scores 0.97 F1 on substance use on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule.</p>
       <span class="tl-tag">Vasl Bridge &middot; Vasl Keep &middot; VLAP</span>
     </div>
   </div>
@@ -995,7 +1002,7 @@
     <div class="value-item reveal d1">
       <div class="value-num">02</div>
       <div class="value-title">Evidence-Based</div>
-      <p class="value-body">Every claim is backed by a measurement and stated with its method, not a projected benchmark. The 0.83 figure is measured on a held-out test split against MIT&rsquo;s Suicide Risk Lexicon, which anyone can download. No pilot has run, so nothing on this site reports pilot outcomes.</p>
+      <p class="value-body">Every claim is backed by a measurement and stated with its method, not a projected benchmark. The 0.83 figure is measured on a held-out test split against MIT&rsquo;s Suicide Risk Lexicon, which anyone can download. The 0.97 F1 is measured on held-out clinical notes labeled by human annotators. No pilot has run, so nothing on this site reports pilot outcomes.</p>
     </div>
 
     <div class="value-item reveal d2">
@@ -1049,6 +1056,11 @@
           <div class="impact-num">0.83</div>
               <div class="impact-label">Measured Against the Field</div>
               <div class="impact-bench">vs. 0.65, MIT / Child Mind / Crisis Text Line lexicon</div>
+        </div>
+        <div class="impact-cell">
+          <div class="impact-num">0.97</div>
+              <div class="impact-label">Substance Use in Notes</div>
+              <div class="impact-bench">F1, held-out clinical notes labeled by human annotators, vs. 0.83 keyword rule</div>
         </div>
         <div class="impact-cell">
           <div class="impact-num">55</div>
