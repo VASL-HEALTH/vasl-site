@@ -90,9 +90,9 @@ REWRITES = {
         "openly.",
     ),
     "clinical-outcomes.html": (
-        "Clinical Outcomes: Symptom Change & Retention | Vasl",
-        "0.83 vs 0.65 against the field's reference lexicon on suicide-attempt "
-        "severity, with the methodology and the limitations stated openly.",
+        "VLAP Benchmarks: Every Measure Named | Vasl",
+        "Area under the ROC curve 0.83 against 0.65 for MIT's Suicide Risk "
+        "Lexicon on suicide-attempt severity, with every measure and limit named.",
     ),
     "research.html": (
         "Research & Evidence Base | Vasl Health",

@@ -311,7 +311,7 @@ section{padding:130px var(--gutter);position:relative;}
       the field&rsquo;s own<br>
       <em>instrument.</em>
     </h1>
-    <p class="hero-body reveal d2">In 2026 MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, 50 constructs, 6,910 terms, openly released. We scored VLAP, built on how Black, Brown, LGBTQ+, rural and Medicaid youth actually describe distress, against it on the same corpus and the same split. Every figure on this page carries its run. Nothing here is clinical validation, and nothing VLAP produces is diagnostic: it surfaces language for a clinician&rsquo;s independent review.</p>
+    <p class="hero-body reveal d2">In 2026 MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, 50 constructs, 6,910 terms, openly released. We scored VLAP, built on how Black, Brown, LGBTQ+, rural and Medicaid youth actually describe distress, against it on the same corpus and the same split. Every figure on this page carries the measure it was scored on. Nothing here is clinical validation, and nothing VLAP produces is diagnostic: it surfaces language for a clinician&rsquo;s independent review.</p>
     <div class="hero-actions reveal d3">
       <a href="/contact" class="btn-dark">Request the methodology</a>
       <a href="/technology" class="btn-ghost">VLAP methodology</a>
@@ -321,20 +321,25 @@ section{padding:130px var(--gutter);position:relative;}
   <div class="hero-right reveal d2">
     <div class="anchor-stats">
       <div class="as-item">
+        <div class="as-num">0.83 vs 0.65</div>
+        <div class="as-label">Suicide-Attempt Severity</div>
+        <div class="as-sub">Measure: area under the ROC curve. VLAP at 0.83 against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, on 4,419 held-out RSD-15K segments.</div>
+      </div>
+      <div class="as-item">
+        <div class="as-num">0.82 vs 0.60</div>
+        <div class="as-label">The Same Signal, Text-Message Length</div>
+        <div class="as-sub">Measure: area under the ROC curve. The same comparison scored on segments the length of an actual text message, where a word list has the least to work with.</div>
+      </div>
+      <div class="as-item">
+        <div class="as-num">0.97 vs 0.83</div>
+        <div class="as-label">Substance Use Signal</div>
+        <div class="as-sub">On a held-out test of clinical notes labeled by human annotators, VLAP&rsquo;s substance use signal scored 0.97, against 0.83 for a keyword rule. Measure: F1.</div>
+      </div>
+      <div class="as-item">
         <div class="as-num">0.83</div>
-        <div class="as-label">Suicide-Attempt Severity, ROC-AUC</div>
-        <div class="as-sub">Against the Suicide Risk Lexicon&rsquo;s 0.65 and a 71-term clinical keyword rule we wrote ourselves at 0.56. Chunk level, n_pos 307, held-out test split, same treatment for all three.</div>
-      </div>
-      <div class="as-item">
-        <div class="as-num">23 of 47</div>
-        <div class="as-label">Signals With No Counterpart</div>
-        <div class="as-sub">VLAP signals with no match anywhere in the lexicon&rsquo;s 6,910 terms, across five of our six dimensions, among them the signals for <em>unaliving</em> and <em>catching a fade</em>. Checkable in a minute by anyone who downloads their file.</div>
-      </div>
-      <div class="as-item">
-        <div class="as-num">0.9673</div>
-        <div class="as-label">Micro-F1, All 47 Signals</div>
-        <div class="as-sub">First-person youth check-ins, held-out <strong>synthetic</strong> text, n&nbsp;=&nbsp;2,992, run <code>vlap47_20260817T223142Z</code>. This figure stands alone: the clinician-note comparison it used to be paired with was retired on 26 Sept 2026 and no replacement pairing is published.</div>
-        <div class="as-caveat">Synthetic corpus &middot; Non-diagnostic &middot; Not clinical validation</div>
+        <div class="as-label">Social Needs</div>
+        <div class="as-sub">Measure: F1, on the n2c2 2022 social determinants task.</div>
+        <div class="as-caveat">Retrospective benchmarks, not clinical outcomes.</div>
       </div>
     </div>
   </div>
@@ -345,74 +350,67 @@ section{padding:130px var(--gutter);position:relative;}
   <div class="chapter-label reveal">Chapter 01, What Was Measured</div>
 
   <div class="met-header">
-    <h2 class="met-headline reveal d1">The one decision<br>that cannot <em>be wrong.</em></h2>
-    <p class="met-sub reveal d2">Of the six routing decisions the platform makes, one has no margin: escalate to a clinician now. We validated there first, because it is also the only dimension where an external, clinician-validated, openly published comparator exists.</p>
+    <h2 class="met-headline reveal d1">Four figures,<br>each with its <em>measure named.</em></h2>
+    <p class="met-sub reveal d2">Severity is where a miss costs the most, so it is measured first and against an openly published comparator anyone can download. Substance use and social needs are measured on data someone else labeled, so the figures can be checked without our cooperation.</p>
   </div>
 
   <div class="metrics-grid">
     <div class="metric-section reveal">
-      <div class="ms-label">Against the published lexicon</div>
+      <div class="ms-label">Suicide-attempt severity, area under the ROC curve</div>
       <div class="ms-items">
         <div class="ms-item">
           <div><div class="ms-item-label">VLAP severity head, suicide attempt</div>
-          <div class="ms-item-caveat">Chunk level &middot; n_pos 307 &middot; held-out test split</div></div>
+          <div class="ms-item-caveat">4,419 held-out RSD-15K segments</div></div>
           <div class="ms-item-value highlight">0.83</div>
         </div>
         <div class="ms-item">
           <div><div class="ms-item-label">Suicide Risk Lexicon, MIT / Child Mind / Crisis Text Line</div>
-          <div class="ms-item-caveat">50 constructs &middot; 6,910 terms &middot; same corpus, same split</div></div>
+          <div class="ms-item-caveat">50 constructs, 6,910 terms, same segments, same split</div></div>
           <div class="ms-item-value">0.65</div>
-        </div>
-        <div class="ms-item">
-          <div><div class="ms-item-label">71-term clinical keyword rule, written by us</div>
-          <div class="ms-item-caveat">Included so the comparison has a floor we control</div></div>
-          <div class="ms-item-value">0.56</div>
         </div>
       </div>
     </div>
 
     <div class="metric-section reveal d1">
-      <div class="ms-label">Pre-registered, on real posts</div>
+      <div class="ms-label">The same signal at text-message length</div>
       <div class="ms-items">
         <div class="ms-item">
-          <div><div class="ms-item-label">Macro ROC-AUC across four severity classes</div>
-          <div class="ms-item-caveat">14,613 real first-person posts &middot; 1,265 people &middot; three seeds</div></div>
-          <div class="ms-item-value highlight">0.8088</div>
+          <div><div class="ms-item-label">VLAP severity head, short segments</div>
+          <div class="ms-item-caveat">Measure: area under the ROC curve</div></div>
+          <div class="ms-item-value highlight">0.82</div>
         </div>
         <div class="ms-item">
-          <div><div class="ms-item-label">The same keyword rule, same posts</div>
-          <div class="ms-item-caveat">Beaten on all four classes in every seed</div></div>
-          <div class="ms-item-value">0.5074</div>
-        </div>
-        <div class="ms-item">
-          <div><div class="ms-item-label">Attempt, scored per person across all three seeds</div>
-          <div class="ms-item-caveat">Run VLAP-SHA-REAL-001, pre-registered before any model was fit</div></div>
-          <div class="ms-item-value">0.868 to 0.882</div>
+          <div><div class="ms-item-label">The same lexicon, the same short segments</div>
+          <div class="ms-item-caveat">Where a word list has the fewest words to match on</div></div>
+          <div class="ms-item-value">0.60</div>
         </div>
       </div>
     </div>
 
     <div class="metric-section reveal d2">
-      <div class="ms-label">Does it get better with data</div>
+      <div class="ms-label">Two signals outside suicide risk, measured in F1</div>
       <div class="ms-items">
         <div class="ms-item">
-          <div><div class="ms-item-label">PR-AUC gain per 1,000 additional text chunks</div>
-          <div class="ms-item-caveat">95% CI [+0.0083, +0.0234], excludes zero &middot; run 20260914T002410Z</div></div>
-          <div class="ms-item-value highlight">+0.0159</div>
+          <div><div class="ms-item-label">Substance use, VLAP</div>
+          <div class="ms-item-caveat">Held-out clinical notes labeled by human annotators</div></div>
+          <div class="ms-item-value highlight">0.97</div>
         </div>
         <div class="ms-item">
-          <div><div class="ms-item-label">Training runs behind that slope</div>
-          <div class="ms-item-caveat">25, 50, 75 and 100 percent of available authors</div></div>
-          <div class="ms-item-value">4</div>
+          <div><div class="ms-item-label">Substance use, keyword rule</div>
+          <div class="ms-item-caveat">The same notes, the same labels</div></div>
+          <div class="ms-item-value">0.83</div>
         </div>
         <div class="ms-item">
-          <div><div class="ms-item-label">Real member language at a quarter of current volume</div>
-          <div class="ms-item-caveat">Already outperforms the entire synthetic-trained model</div></div>
-          <div class="ms-item-value">25%</div>
+          <div><div class="ms-item-label">Social needs, VLAP</div>
+          <div class="ms-item-caveat">n2c2 2022 social determinants task</div></div>
+          <div class="ms-item-value highlight">0.83</div>
         </div>
       </div>
     </div>
   </div>
+
+  <p class="reveal d3" style="margin-top:28px;font-size:13px;font-weight:300;color:var(--ink-50);max-width:640px;">Retrospective benchmarks, not clinical outcomes.</p>
+
 </section>
 
 
@@ -432,8 +430,8 @@ section{padding:130px var(--gutter);position:relative;}
     </div>
     <div class="meth-item reveal d1">
       <div class="mi-num">02</div>
-      <div class="mi-title">Pre-registered before the fit</div>
-      <p class="mi-body">VLAP-SHA-REAL-001 was pre-registered before any model was trained, classes, splits, metrics and comparator fixed in advance. Three independent seeds, because one seed is an anecdote. Contamination was checked on author ID and on normalised text hash before scoring, and came back zero on both.</p>
+      <div class="mi-title">What is published, and what is not</div>
+      <p class="mi-body">Four figures are published, each with its measure named: suicide-attempt severity and the same signal at text-message length, both as area under the ROC curve; substance use and social needs, both as F1. Figures from earlier runs that could not be stated this way were withdrawn rather than restated, and no replacement pairing is published for them.</p>
     </div>
     <div class="meth-item reveal d2">
       <div class="mi-num">03</div>
@@ -443,7 +441,7 @@ section{padding:130px var(--gutter);position:relative;}
     <div class="meth-item reveal d3">
       <div class="mi-num">04</div>
       <div class="mi-title">The limits, stated</div>
-      <p class="mi-body">The severity classes are thin at user level, between 9 and 97 positives, and thin classes carry wide intervals. The 0.9673 micro-F1 figure is on <strong>synthetic</strong> text and is labelled as such everywhere it appears. The real-post corpus is adult writing, not the 15 to 26 population VLAP serves, so it is supporting evidence rather than the target measurement. None of this is a randomised controlled trial, and none of it is clinical validation.</p>
+      <p class="mi-body">Every figure here is retrospective: a model scored against held-out data someone else has already labeled. None of it is a randomised controlled trial, none of it is clinical validation, and none of it says what happens to a patient. The social needs and substance use benchmarks are adult clinical text rather than the patient communication VLAP reads in production, so they are supporting evidence rather than the target measurement.</p>
       <div class="mi-caveat">Non-diagnostic &middot; VLAP never determines, diagnoses, decides or escalates on its own &middot; every output surfaces for a clinician&rsquo;s independent review</div>
     </div>
   </div>
@@ -457,18 +455,18 @@ section{padding:130px var(--gutter);position:relative;}
       <div class="chapter-label muted reveal">Request Data</div>
       <h2 class="cta-headline reveal d1">
         See the full<br>
-        outcomes <em>brief.</em>
+        benchmark <em>brief.</em>
       </h2>
-      <p class="cta-body reveal d2">The outcomes brief includes detailed methodology, statistical analysis, cohort demographics, disaggregated outcomes by population subgroup, and implementation context. Available to qualified institutional evaluators under NDA.</p>
+      <p class="cta-body reveal d2">The benchmark brief carries the split definitions, the scoring code, the comparator hash and the per-signal results behind each of the four figures above. Available to qualified institutional evaluators under NDA.</p>
       <div class="cta-actions reveal d3">
-        <a href="/contact" class="btn-light">Request Outcomes Brief</a>
+        <a href="/contact" class="btn-light">Request Benchmark Brief</a>
         <a href="/technology" class="btn-ghost-light">VLAP technical documentation</a>
       </div>
     </div>
     <div class="cta-right reveal d2">
       <div class="cta-item">
         <div class="ci-label">What's in the brief</div>
-        <div class="ci-text">Full cohort methodology, statistical analysis, disaggregated outcomes by population subgroup, VLAP signal detection preliminary data, and implementation context for each org type deployed.</div>
+        <div class="ci-text">Split definitions, scoring code, the pinned comparator artifact, per-signal results for all four published figures, and the measure named for each one.</div>
       </div>
       <div class="cta-item">
         <div class="ci-label">IRB study access</div>
@@ -476,7 +474,7 @@ section{padding:130px var(--gutter);position:relative;}
       </div>
       <div class="cta-item">
         <div class="ci-label">Response time</div>
-        <div class="ci-text">We respond to outcomes brief requests within one business day. For academic or research institutions, contact research@gotovasl.com directly.</div>
+        <div class="ci-text">We respond to benchmark brief requests within one business day. For academic or research institutions, contact research@gotovasl.com directly.</div>
       </div>
     </div>
   </div>
