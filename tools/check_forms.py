@@ -82,8 +82,17 @@ for fname, (form_value, expected_fields) in FORMS.items():
         if "await vaslPost" not in inner:
             err(f"{fname}: vaslPost is not awaited inside the try block")
         if fname == "contact.html":
-            if "showPartnerPackageDownload()" not in inner:
-                err("contact.html: Partner Package reveal is not gated on a successful response")
+            # The Partner Package reveal was REMOVED on 2026-12-04 (04089e7):
+            # site/partner-package.pdf is no longer public and the download
+            # link is gone from this page, archived privately instead. This
+            # check used to require `showPartnerPackageDownload()` inside the
+            # try block, which was right while the reveal existed and became a
+            # dead contract the moment it did not -- it failed every build and
+            # blocked every deploy of the site. If a gated download ever comes
+            # back, re-add the assertion with it.
+            if "showPartnerPackageDownload" in src:
+                err("contact.html: the Partner Package reveal is back but this "
+                    "check no longer gates it on a successful response")
             if "plausible(" not in inner:
                 err("contact.html: the Plausible event is not gated on a successful response")
 
