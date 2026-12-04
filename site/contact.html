@@ -649,7 +649,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
         ? 'Request received. Your acknowledgment email is on its way.'
         : 'Request received. Check your inbox for your acknowledgment email. An implementation lead will follow up within one business day.';
       form.querySelectorAll('input, select, textarea, button').forEach((el) => { el.disabled = true; });
-      if (wantsPartnerPackage) showPartnerPackageDownload();
     } catch (err) {
       btn.disabled = false;
       statusEl.className = 'form-status is-error';
@@ -657,18 +656,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
         'We could not send that just now. Nothing was lost on your side.',
         'hello@gotovasl.com', 'Demo request', err);
     }
-  }
-
-  // The Partner Package is a static file in this site's own bucket, served by
-  // the same CloudFront distribution as every other page. There is no second
-  // request to make -- the link is just revealed, and now only after the
-  // submission itself has been accepted.
-  function showPartnerPackageDownload() {
-    const statusEl = document.getElementById('partner-package-status');
-    if (!statusEl) return;
-    statusEl.hidden = false;
-    statusEl.className = 'pp-status pp-ready';
-    statusEl.innerHTML = 'Your copy is ready. <a href="/partner-package.pdf" target="_blank" rel="noopener">Open the Partner Package (PDF)</a>.';
   }
 </script>
 <!-- CHROME:VASL -->
