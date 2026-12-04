@@ -162,10 +162,14 @@
   .hero-headline em { font-style: italic; color: var(--clay); }
   .hero-headline .br-phone { display: none; }
 
+  /* The hero body is two paragraphs now, so the 56px that spaces the block off
+     the buttons belongs to the last one only; between paragraphs it reads as a
+     gap rather than a break. */
   .hero-body {
     font-size: 19px; font-weight: 300; line-height: 1.72;
-    color: var(--ink-70); max-width: 460px; margin-bottom: 56px;
+    color: var(--ink-70); max-width: 460px; margin-bottom: 24px;
   }
+  .hero-body:last-of-type { margin-bottom: 56px; }
 
   .hero-actions { display: flex; align-items: center; gap: 32px; }
 
@@ -962,7 +966,10 @@
   </h1>
   <div class="hero-left">
     <p class="hero-body reveal d2">
- Healthcare runs on language, and its tools misread the people who need care most. Vasl built the engine that reads them right, owns every weight of it, and beats the published tools head to head. VLAP reads how Medicaid patients actually describe what they are going through, including the people conventional tools most often misread.
+ Medicaid is white, Black and Brown, and it is mostly poor. It is white families in Appalachia and the rural South, Black patients in Detroit, Atlanta and Baltimore, and Brown patients in the Rio Grande Valley, East LA and the Bronx. These are the people healthcare&rsquo;s language tools misread most, because those tools were built on someone else&rsquo;s English.
+ </p>
+    <p class="hero-body reveal d2">
+ We built VLAP on theirs. African American English, Appalachian and rural speech, Spanish and English in the same sentence: VLAP reads every one as it is said, never rewritten into textbook English first. Vasl owns every weight of the model, and VLAP beats the published tools head to head.
  </p>
     <div class="hero-actions reveal d3">
       <a href="#ask" class="btn-dark">Talk to us about a pilot</a>
