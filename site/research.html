@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta name="description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, and how we handle claims we cannot yet support.">
 <title>Research &amp; Evidence Base | Vasl Health</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
 <meta property="og:title" content="Research &amp; Evidence Base | Vasl Health">
-<meta property="og:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta property="og:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, and how we handle claims we cannot yet support.">
 <meta property="og:url" content="https://gotovasl.com/research">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Research &amp; Evidence Base | Vasl Health">
-<meta name="twitter:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta name="twitter:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, and how we handle claims we cannot yet support.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -312,7 +312,7 @@ section{padding:130px var(--gutter);position:relative;}
       progress. <em>Honest</em><br>
       about where we are.
     </h1>
-    <p class="hero-body reveal d2">Vasl&rsquo;s research asks how Black, Brown, LGBTQ+, rural and Medicaid patients describe distress in the words they actually use. It is early, and that is the honest description of where we are. We have two measured results on held-out test data: 0.83 vs 0.65 ROC-AUC against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity, and 0.97 F1 on substance use in clinical notes. We have a clinical advisory relationship with Johns Hopkins. Peer-reviewed publication is in progress. That's what we know. It's enough to build on.</p>
+    <p class="hero-body reveal d2">Vasl&rsquo;s research asks how Black, Brown, LGBTQ+, rural and Medicaid patients describe distress in the words they actually use. It is early, and that is the honest description of where we are. We have one measured result on held-out test data: 0.83 vs 0.65 ROC-AUC against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity. We have a clinical advisory relationship with Johns Hopkins. Peer-reviewed publication is in progress. That's what we know. It's enough to build on.</p>
     <div class="hero-actions reveal d3">
       <a href="#active" class="btn-dark">Measured Results</a>
       <a href="mailto:research@gotovasl.com" class="btn-ghost">Research inquiries</a>
@@ -329,13 +329,6 @@ section{padding:130px var(--gutter);position:relative;}
         </div>
       </div>
       <div class="ss-item">
-        <span class="ss-status ss-active">Measured</span>
-        <div class="ss-right">
-          <div class="ss-title">Substance Use in Clinical Notes</div>
-          <div class="ss-desc">0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule.</div>
-        </div>
-      </div>
-      <div class="ss-item">
         <span class="ss-status ss-active">Active</span>
         <div class="ss-right">
           <div class="ss-title">Senior Medical Advisory, Johns Hopkins</div>
@@ -346,7 +339,7 @@ section{padding:130px var(--gutter);position:relative;}
         <span class="ss-status ss-pending">Pending</span>
         <div class="ss-right">
           <div class="ss-title">Peer-Reviewed Publication</div>
-          <div class="ss-desc">Both results are being prepared for submission to a peer-reviewed journal. Timeline subject to review.</div>
+          <div class="ss-desc">The result is being prepared for submission to a peer-reviewed journal. Timeline subject to review.</div>
         </div>
       </div>
     </div>
@@ -358,10 +351,10 @@ section{padding:130px var(--gutter);position:relative;}
   <div class="chapter-label reveal">Chapter 01, Measured Results</div>
   <div class="active-header">
     <h2 class="active-headline reveal d1">
-      Two measured<br>
-      <em>results.</em>
+      One measured<br>
+      <em>result.</em>
     </h2>
-    <p class="active-sub reveal d2">Both are measured, not projected. Each was scored on held-out test data against the reference a reviewer would choose, and each names its corpus, its split and what it was compared against. These two results underpin every VLAP accuracy claim on this site.</p>
+    <p class="active-sub reveal d2">It is measured, not projected. It was scored on held-out test data against the reference a reviewer would choose, and it names its corpus, its split and what it was compared against. This result underpins every VLAP accuracy claim on this site.</p>
   </div>
 
   <!-- Suicide-attempt severity -->
@@ -403,36 +396,6 @@ section{padding:130px var(--gutter);position:relative;}
     </div>
   </div>
 
-  <!-- Substance use in clinical notes -->
-  <div class="study-row reveal">
-    <div class="sr-left">
-      <span class="sr-status-badge sr-active">Measured &middot; Held-out test</span>
-      <div class="sr-type">Benchmark</div>
-      <a href="mailto:research@gotovasl.com?subject=Substance Use Measurement Inquiry" class="sr-link">Request brief</a>
-    </div>
-    <div class="sr-right">
-      <div class="sr-title">Substance Use in Clinical Notes, held-out clinical notes labeled by human annotators</div>
-      <p class="sr-desc">Clinical notes are one of the four kinds of text VLAP reads, with patient messages, text replies and scribe text. We measured VLAP on held-out clinical notes labeled by human annotators. VLAP flagged substance use with 0.97 F1. A keyword rule on the same notes reached 0.83.</p>
-      <div class="sr-details">
-        <div class="srd-item">
-          <div class="srd-label">Test Set</div>
-          <div class="srd-value">held-out clinical notes labeled by human annotators</div>
-        </div>
-        <div class="srd-item">
-          <div class="srd-label">Comparison</div>
-          <div class="srd-value">Keyword rule, scored on the same notes</div>
-        </div>
-        <div class="srd-item">
-          <div class="srd-label">Result</div>
-          <div class="srd-value"><strong>0.97 F1</strong> vs 0.83 for the keyword rule</div>
-        </div>
-        <div class="srd-item">
-          <div class="srd-label">Signal</div>
-          <div class="srd-value">Substance use, one of 55 signals across seven dimensions (Taxonomy v2.0)</div>
-        </div>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- FOUNDATION -->
@@ -466,7 +429,7 @@ section{padding:130px var(--gutter);position:relative;}
       </div>
       <div class="fp-body">
         <div class="fp-relationship">Public Clinical Benchmark, Substance Use</div>
-        <p class="fp-desc">Clinical notes labeled by human annotators for substance use and other social history. On held-out clinical notes labeled by human annotators, VLAP reached 0.97 F1 on substance use, against 0.83 for a keyword rule.</p>
+        <p class="fp-desc">Clinical notes labeled by human annotators for substance use and other social history.</p>
       </div>
       <span class="fp-badge">Benchmark</span>
     </div>
@@ -525,13 +488,13 @@ section{padding:130px var(--gutter);position:relative;}
       In progress.<br>
       Not yet <em>published.</em>
     </h2>
-    <p class="pub-sub reveal d2">Vasl Health PBC does not yet have peer-reviewed publications. The two measured results above are the first we will submit for peer review. Here is what is in progress.</p>
+    <p class="pub-sub reveal d2">Vasl Health PBC does not yet have peer-reviewed publications. The measured result above is the first we will submit for peer review. Here is what is in progress.</p>
   </div>
 
   <div class="pub-note reveal">
     <div class="pn-label">In Progress, Pending Publication</div>
-    <div class="pn-title">VLAP Measured Results, Suicide-Attempt Severity and Substance Use</div>
-    <p class="pn-desc">The primary planned publication reports VLAP against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity (0.83 vs 0.65 ROC-AUC, same corpus, same split) and on substance use in held-out clinical notes labeled by human annotators (0.97 F1, against 0.83 for a keyword rule). Results will be submitted to a peer-reviewed journal.</p>
+    <div class="pn-title">VLAP Measured Result, Suicide-Attempt Severity</div>
+    <p class="pn-desc">The primary planned publication reports VLAP against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity (0.83 vs 0.65 ROC-AUC, same corpus, same split). Results will be submitted to a peer-reviewed journal.</p>
     <div class="pn-details">
       <div class="pnd-item">Status: Measured, write-up in preparation</div>
       <div class="pnd-item">&middot;</div>

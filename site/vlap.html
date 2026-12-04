@@ -507,6 +507,9 @@
     background: var(--charcoal);
     padding: 28px 32px;
   }
+  /* Three cells in a two-column grid would leave the container background
+     showing through the empty fourth cell; let the last cell span the row. */
+  .spec-cell:last-child { grid-column: 1 / -1; }
 
   .spec-num {
     font-family: var(--serif);
@@ -1667,10 +1670,6 @@
           <div class="spec-label">Suicide-attempt severity,<br>VLAP vs MIT&rsquo;s lexicon. +0.18</div>
         </div>
         <div class="spec-cell">
-          <div class="spec-num">0.97<span style="font-size:22px"> vs 0.83</span></div>
-          <div class="spec-label">F1 on substance use in clinical<br>notes, vs a keyword rule. +0.14</div>
-        </div>
-        <div class="spec-cell">
           <div class="spec-num">55</div>
           <div class="spec-label">Signals across<br>seven dimensions</div>
         </div>
@@ -1713,12 +1712,6 @@
         <td class="pt-vasl">0.82 <span style="font-size:13px;letter-spacing:0.08em;">ROC-AUC</span></td>
         <td>Suicide Risk Lexicon, 0.60</td>
         <td class="pt-gain">+0.22</td>
-      </tr>
-      <tr>
-        <td class="pt-read">Substance use in clinical notes, human-labeled held-out test</td>
-        <td class="pt-vasl">0.97 <span style="font-size:13px;letter-spacing:0.08em;">F1</span></td>
-        <td>Keyword rule, 0.83</td>
-        <td class="pt-gain">+0.14</td>
       </tr>
       <tr>
         <td class="pt-read">Social needs in hospital notes, n2c2 2022 national benchmark, 518 held-out notes</td>

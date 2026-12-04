@@ -170,6 +170,9 @@ section{padding:130px var(--gutter);position:relative;}
 .meth-sub{font-size:18px;font-weight:300;line-height:1.72;color:var(--ink-70);}
 .meth-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;}
 .meth-item{padding:44px 52px 44px 0;border-right:1px solid var(--chalk);border-bottom:1px solid var(--chalk);}
+/* Three items in a two-column grid would leave the fourth cell notched out;
+   let the last item span the row so the block closes square. */
+.meth-item:last-child{grid-column:1/-1;border-right:none;}
 .meth-item:nth-child(2n){border-right:none;padding-right:0;padding-left:52px;}
 .meth-item:nth-last-child(-n+2){border-bottom:none;}
 .mi-num{font-family:var(--serif);font-size:52px;font-weight:300;color:var(--clay-light);line-height:1;letter-spacing:-0.04em;margin-bottom:14px;}
@@ -333,11 +336,6 @@ section{padding:130px var(--gutter);position:relative;}
         <div class="as-sub">Against the Suicide Risk Lexicon&rsquo;s 0.65 and a 71-term clinical keyword rule we wrote ourselves at 0.56. Chunk level, n_pos 307, held-out test split, same treatment for all three.</div>
       </div>
       <div class="as-item">
-        <div class="as-num">0.97</div>
-        <div class="as-label">Substance Use in Clinical Notes, F1</div>
-        <div class="as-sub">On held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule. Held-out test.</div>
-      </div>
-      <div class="as-item">
         <div class="as-num">55</div>
         <div class="as-label">Signals Across Seven Dimensions</div>
         <div class="as-sub">Taxonomy v2.0. Each flag names the signal and shows the words behind it. VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.</div>
@@ -444,11 +442,6 @@ section{padding:130px var(--gutter);position:relative;}
     </div>
     <div class="meth-item reveal d2">
       <div class="mi-num">03</div>
-      <div class="mi-title">The second result, on clinical notes</div>
-      <p class="mi-body">On substance use in clinical notes, VLAP scored 0.97 F1 on held-out clinical notes labeled by human annotators, against 0.83 for a keyword rule. It is a held-out test on real clinical text, separate from the severity comparison above.</p>
-    </div>
-    <div class="meth-item reveal d3">
-      <div class="mi-num">04</div>
       <div class="mi-title">The limits, stated</div>
       <p class="mi-body">The severity classes are thin at user level, between 9 and 97 positives, and thin classes carry wide intervals. The real-post corpus is adult public writing, not the patient messages and clinical text VLAP reads, so it is supporting evidence rather than the target measurement. None of this is a randomised controlled trial, and none of it is clinical validation.</p>
       <div class="mi-caveat">Non-diagnostic &middot; VLAP never determines, diagnoses, decides or escalates on its own &middot; every output surfaces for a clinician&rsquo;s independent review</div>
