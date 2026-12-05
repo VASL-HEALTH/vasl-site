@@ -204,7 +204,7 @@ LINKS = {
         ("keep.html", "Vasl Keep",
          "Eligible Medicaid members keep the coverage they qualify for. Each reply is sorted for a navigator."),
         ("solutions.html", "Health plans and systems",
-         "VLAP inside the care you already deliver. Built on the HL7 FHIR R4 standard for EHR integration."),
+         "VLAP inside the care you already deliver. A FHIR R4 interface for your EHR workflow is available."),
     ],
     "ai-model.html": [
         ("dialect-bias-mental-health-screening.html", "the bias problem this model addresses",

@@ -286,12 +286,12 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
   <div class="hero-text">
   <div class="hero-head">
     <span class="hero-kicker reveal">Platform &middot; The Vasl Platform</span>
-    <h1 class="hero-headline reveal d1">VLAP reads.<br><em>The platform acts.</em></h1>
+    <h1 class="hero-headline reveal d1">Vasl Platform: the infrastructure<br><em>that puts VLAP to work.</em></h1>
   </div>
   <div class="hero-copy">
-    <p class="hero-body reveal d2">VLAP reads how Black, Brown, LGBTQ+, rural and Medicaid patients actually describe distress. A signal that reaches a clinician and stops there changes nothing for the patient who wrote it, so Vasl built Vasl Bridge and Vasl Keep for Medicaid plans and health systems, where the next step happens.</p>
+    <p class="hero-body reveal d2">Member engagement, coaching and care team workflows, with VLAP reading every reply.</p>
     <p class="hero-note reveal d2">There is no app to download: the platform is text-first.</p>
-    <a href="/contact" class="btn-dark hero-cta reveal d3">Talk to us about a pilot</a>
+    <a href="/contact" class="btn-dark hero-cta reveal d3">Talk to us</a>
   </div>
   </div>
   <div class="hero-stage reveal d2">
@@ -377,6 +377,43 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
   <div class="path-note reveal">VLAP reads patient messages, text replies, clinician notes and scribe text, and surfaces signals from a 55-signal taxonomy across seven dimensions with the words behind each.</div>
 </section>
 
+<style>
+#portals{padding:110px var(--gutter);border-top:1px solid var(--chalk);}
+.pt-inner{max-width:1200px;margin:0 auto;}
+.pt-headline{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4vw,52px);line-height:1.08;margin:14px 0 40px;color:var(--ink);}
+.pt-headline em{font-style:italic;color:var(--deep-green,#2D4A3E);}
+.pt-row{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:22px 0;border-top:1px solid var(--chalk);align-items:baseline;}
+.pt-name{font-family:var(--serif);font-size:24px;font-weight:400;color:var(--ink);}
+.pt-text{font-size:17px;font-weight:300;line-height:1.65;color:var(--ink-70);margin:0;}
+.pt-pair{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:72px;}
+.pt-sub{font-family:var(--mono);font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--clay);margin-bottom:14px;}
+.pt-body{font-size:18px;font-weight:300;line-height:1.72;color:var(--ink-70);margin:0;}
+@media(max-width:780px){#portals{padding:72px var(--gutter);}.pt-row{grid-template-columns:1fr;gap:6px;}.pt-pair{grid-template-columns:1fr;gap:36px;margin-top:48px;}}
+</style>
+<section id="portals">
+  <div class="pt-inner">
+    <div class="chapter-label reveal">Portals</div>
+    <h2 class="pt-headline reveal d1">Seven portals, <em>one member record.</em></h2>
+    <div class="pt-row reveal"><div class="pt-name">Member</div><p class="pt-text">Text check-ins with no app, member portal, peer communities, member-chosen goals.</p></div>
+    <div class="pt-row reveal"><div class="pt-name">Coach</div><p class="pt-text">Caseload, who has gone quiet, outreach log. Coaches are the customer&rsquo;s licensed social workers.</p></div>
+    <div class="pt-row reveal"><div class="pt-name">Clinician</div><p class="pt-text">VLAP flag queue with the exact sentence behind each flag. The clinician decides every time.</p></div>
+    <div class="pt-row reveal"><div class="pt-name">Supervisor</div><p class="pt-text">Team caseloads and response times.</p></div>
+    <div class="pt-row reveal"><div class="pt-name">Navigator</div><p class="pt-text">Keep coverage queue by deadline, with VLAP signals beside it.</p></div>
+    <div class="pt-row reveal"><div class="pt-name">Org admin</div><p class="pt-text">Program configuration and aggregate reporting.</p></div>
+    <div class="pt-row reveal"><div class="pt-name">Super admin</div><p class="pt-text">Multi-organization operations.</p></div>
+    <div class="pt-pair">
+      <div class="reveal">
+        <div class="pt-sub">Programs</div>
+        <p class="pt-body">Mental health is the clinical program that runs on the Vasl Platform today, configured per organization.</p>
+      </div>
+      <div class="reveal d1">
+        <div class="pt-sub">Communication</div>
+        <p class="pt-body">SMS-first. Outbound texts carry no health information. Your care team owns every response; Vasl routes the signal and the approved auto-reply.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="privacy">
   <div class="reveal">
     <div class="chapter-label">Privacy by role</div>
@@ -406,7 +443,7 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
     <a href="/vlap" class="vrl-item"><div class="vrl-item-title">VLAP in depth</div><div class="vrl-item-desc">Our own language model, with our own weights, and a 55-signal taxonomy across seven dimensions, each with the words behind it.</div></a>
     <a href="/bridge" class="vrl-item"><div class="vrl-item-title">Vasl Bridge</div><div class="vrl-item-desc">A daily text from emergency discharge to the first follow-up visit.</div></a>
     <a href="/keep" class="vrl-item"><div class="vrl-item-title">Vasl Keep</div><div class="vrl-item-desc">Eligible Medicaid members keep the coverage they qualify for. Each reply is sorted for a navigator.</div></a>
-    <a href="/solutions" class="vrl-item"><div class="vrl-item-title">Health plans and systems</div><div class="vrl-item-desc">VLAP inside the care you already deliver. Built on the HL7 FHIR R4 standard for EHR integration.</div></a>
+    <a href="/solutions" class="vrl-item"><div class="vrl-item-title">Health plans and systems</div><div class="vrl-item-desc">VLAP inside the care you already deliver. A FHIR R4 interface for your EHR workflow is available.</div></a>
   </div>
 </div>
 <!-- /LINKS:VASL -->
