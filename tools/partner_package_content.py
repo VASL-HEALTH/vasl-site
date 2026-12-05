@@ -414,7 +414,7 @@ PAGES = \
              'face': 'sans_r',
              'size': 9.0,
              'color': '#1c231f',
-             'lines': ['Off-the-shelf clinical NLP is trained on text that does not',
+             'lines': ['Off-the-shelf clinical NLP is built on text that does not',
                        'sound like the youth being screened. Distress phrased in',
                        'African American Language, in Appalachian English, in',
                        'Spanish-influenced registers, or in ordinary teenage',
@@ -426,7 +426,7 @@ PAGES = \
              'face': 'sans_r',
              'size': 9.0,
              'color': '#1c231f',
-             'lines': ['The population most likely to be under-detected is the',
+             'lines': ['The population most likely to be under-surfaced is the',
                        'population most likely to return through the ED.'],
              'lead': 13.6},
             {'x': 70.4,
@@ -3911,7 +3911,7 @@ PAGES = \
              'face': 'sans_r',
              'size': 9.0,
              'color': '#1c231f',
-             'lines': ['signal detection in Black youth. Aim 1 is prospective validation in 180 youth aged 13 to 24, '
+             'lines': ['signal surfacing in Black youth. Aim 1 is prospective validation in 180 youth aged 13 to 24, '
                        'at least 90 of them',
                        'Black, recruited across school-based health centers, FQHCs, and community behavioral health '
                        'organizations,',

@@ -57,8 +57,8 @@ NOINDEX = {
 # ~150 chars, buyer-facing, no diagnostic claims.
 MISSING_DESC = {
     "ai-model.html": (
-        "VLAP is the language model behind Vasl, trained on how Black, Latino, "
-        "and first-generation patients actually describe distress. Detection, not diagnosis."
+        "VLAP is the language model behind Vasl, built on how Black, Latino, "
+        "and first-generation patients actually describe distress. Surfacing, not diagnosis."
     ),
     "platform.html": (
         "Vasl Bridge, Vasl Keep and VLAP for Medicaid plans and health systems: daily check-ins, "

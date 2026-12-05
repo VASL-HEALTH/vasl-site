@@ -101,7 +101,7 @@ RULES = [
 # docs/VLAP_TAXONOMY_v1.0.md Section 5, current status column.
 VALIDATION = [
     ("HOP", "HOP-01 validated in pilot cohorts (n=47). HOP-02 through HOP-09 annotated; sensitivity and specificity pending a powered study."),
-    ("SHA", "SHA-01 validated. SHA-02 detected in 23 pilot instances with 100% clinical confirmation. SHA-03 through SHA-08 annotated; underpowered."),
+    ("SHA", "SHA-01 validated. SHA-02 surfaced in 23 pilot instances with 100% clinical confirmation. SHA-03 through SHA-08 annotated; underpowered."),
     ("CCM", "All signals annotated in pilot data. CCM-04 the most frequently occurring. No powered validation study completed."),
     ("ISO", "ISO-01 validated. ISO-06 flagged in 8 pilot instances. Others annotated only."),
     ("TRM", "All signals annotated. No powered validation. Normalisation in community language makes annotation complex; an inter-rater reliability study is required."),
@@ -457,12 +457,12 @@ footer{{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);p
   <div class="chapter-label light">Where VLAP is different</div>
   <div class="reg-head">
     <h2 class="reg-headline">A screening tool that reads dialect as noise <em>will read distress as attitude.</em></h2>
-    <p class="reg-body">Most language models were trained on text that does not sound like the young people Vasl serves. Presented with a vernacular futility construction, the double negation, the intensifier doing the emotional work, a generic model returns frustration, or venting, and moves on. The young person disclosed. The instrument did not hear it.</p>
-    <p class="reg-body"><strong>VLAP detects the register first, then reads the message inside it.</strong> When the engine identifies African American Language (AAL), Spanish-English code-switching, or a pre-disclosure minimisation move, it does not discount what follows. It raises the weight it gives the distress evidence, because in this population that framing is where the disclosure lives.</p>
+    <p class="reg-body">Most language models were built on text that does not sound like the young people Vasl serves. Presented with a vernacular futility construction, the double negation, the intensifier doing the emotional work, a generic model returns frustration, or venting, and moves on. The young person disclosed. The instrument did not hear it.</p>
+    <p class="reg-body"><strong>VLAP surfaces the register first, then reads the message inside it.</strong> When the engine identifies African American Language (AAL), Spanish-English code-switching, or a pre-disclosure minimisation move, it does not discount what follows. It raises the weight it gives the distress evidence, because in this population that framing is where the disclosure lives.</p>
   </div>
   <div class="reg-grid">
     <div class="reg-card reveal">
-      <div class="reg-card-label">Register detection</div>
+      <div class="reg-card-label">Register surfacing</div>
       <div class="reg-card-title">Dialect is read, not corrected</div>
       <div class="reg-card-desc">The engine scores dialect markers and grammatical constructions across the whole message before scoring risk. Register is an input to the analysis, not something normalised away before it starts.</div>
     </div>
@@ -474,7 +474,7 @@ footer{{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);p
     <div class="reg-card reveal d2">
       <div class="reg-card-label">Privacy</div>
       <div class="reg-card-title">The words themselves stay out of the chart</div>
-      <div class="reg-card-desc">A clinician sees that the register was detected and that the analysis was tuned for it. The specific dialect tokens a young person used are never rendered on a clinical screen as evidence against them.</div>
+      <div class="reg-card-desc">A clinician sees that the register was surfaced and that the analysis was tuned for it. The specific dialect tokens a young person used are never rendered on a clinical screen as evidence against them.</div>
     </div>
   </div>
   <p class="reg-foot">HOP-03, the AAVE futility construction, is the signal the taxonomy names as carrying the largest single share of VLAP's sensitivity advantage over baseline, and the one with the highest false-negative rate in generic models. Register weighting is an engineering calibration and is not itself a clinically validated figure; see validation status below.</p>
@@ -499,12 +499,12 @@ footer{{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);p
   <div class="chapter-label">The reasoning</div>
   <div class="rules-head">
     <h2 class="rules-headline">A score tells a clinician how worried to be. <em>These tell them why.</em></h2>
-    <p class="rules-body">Signals are not read in isolation. After inference, a separate rules layer evaluates the detected set against eight combination rules drawn from the taxonomy. A rule that fires is recorded with its reason, so what reaches the clinician is not a number but a pattern with a name. The combined level a rule elevates to has exactly two values, and it is always shown labelled, because the same words appear on other scales that mean other things.</p>
+    <p class="rules-body">Signals are not read in isolation. After inference, a separate rules layer evaluates the surfaced set against eight combination rules drawn from the taxonomy. A rule that fires is recorded with its reason, so what reaches the clinician is not a number but a pattern with a name. The combined level a rule elevates to has exactly two values, and it is always shown labelled, because the same words appear on other scales that mean other things.</p>
   </div>
   <div class="rules-grid">
 {RULES_HTML}
   </div>
-  <p class="rules-foot">These are post-inference business logic, not a model training target. A fired rule is what the rules layer concluded from the model's output, not, itself, something the model detected. Keeping the two separable is what lets a clinician see the difference.</p>
+  <p class="rules-foot">These are post-inference business logic, not a model training target. A fired rule is what the rules layer concluded from the model's output, not, itself, something the model surfaced. Keeping the two separable is what lets a clinician see the difference.</p>
 </section>
 
 <!-- CDS BOUNDARY -->
