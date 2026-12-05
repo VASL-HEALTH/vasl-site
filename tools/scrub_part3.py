@@ -74,7 +74,7 @@ def text_sub(s):
     return s
 
 ATTR = re.compile(r'(\b(?:alt|title|content|aria-label)=")([^"]*)(")', re.I)
-BLOCK = re.compile(r"(<style\b.*?</style>|<script\b(?![^>]*ld\+json).*?</script>)", re.S | re.I)
+BLOCK = re.compile(r"(<style\b.*?</style\b[^>]*>|<script\b(?![^>]*ld\+json).*?</script\b[^>]*>)", re.S | re.I)
 
 def process(html):
     for pat, rep in RAW:
