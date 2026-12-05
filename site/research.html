@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on current or past substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta name="description" content="How Vasl measures VLAP: 0.97 F1 on current or past substance use in clinical notes, 0.83 on attempt severity against 0.65 for a published lexicon, and how we handle claims we cannot yet support.">
 <title>Research &amp; Evidence Base | Vasl Health</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
 <meta property="og:title" content="Research &amp; Evidence Base | Vasl Health">
-<meta property="og:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on current or past substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta property="og:description" content="How Vasl measures VLAP: 0.97 F1 on current or past substance use in clinical notes, 0.83 on attempt severity against 0.65 for a published lexicon, and how we handle claims we cannot yet support.">
 <meta property="og:url" content="https://gotovasl.com/research">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Research &amp; Evidence Base | Vasl Health">
-<meta name="twitter:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on current or past substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta name="twitter:description" content="How Vasl measures VLAP: 0.97 F1 on current or past substance use in clinical notes, 0.83 on attempt severity against 0.65 for a published lexicon, and how we handle claims we cannot yet support.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -373,7 +373,7 @@ section{padding:130px var(--gutter);position:relative;}
     </div>
     <div class="sr-right">
       <div class="sr-title">Suicide-Attempt Severity, VLAP vs MIT&rsquo;s Suicide Risk Lexicon</div>
-      <p class="sr-desc">In 2026, MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, the field&rsquo;s reference standard for risk language. We measured VLAP against it, scoring both on the same corpus, the same split, the same way. VLAP reached 0.83 ROC-AUC on suicide-attempt severity. The lexicon reached 0.65. The first write-up is on our blog: <a href="/blog/what-a-suicide-risk-word-list-cant-hear" style="color:var(--deep-green);text-decoration:none;border-bottom:1px solid rgba(45,74,62,0.3)">what a suicide-risk word list can&rsquo;t hear</a>.</p>
+      <p class="sr-desc">In 2026, MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, the field&rsquo;s reference standard for risk language. We measured VLAP against it, scoring both on the same corpus, the same split, the same way. VLAP reached 0.83 ROC-AUC on suicide-attempt severity. The lexicon reached 0.65. The first write-up is on our blog: what a suicide-risk word list can&rsquo;t hear.</p>
       <div class="sr-details">
         <div class="srd-item">
           <div class="srd-label">Reference</div>
@@ -596,7 +596,6 @@ section{padding:130px var(--gutter);position:relative;}
 <div class="vrl-wrap">
   <div class="vrl-head">Related Reading</div>
   <div class="vrl-grid">
-    <a href="/clinical-outcomes" class="vrl-item"><div class="vrl-item-title">clinical outcomes data</div><div class="vrl-item-desc">The outcomes a pilot measures, and the methodology behind them.</div></a>
     <a href="/about" class="vrl-item"><div class="vrl-item-title">who reviews this research</div><div class="vrl-item-desc">The clinical governance structure that reviews every claim before it's published.</div></a>
   </div>
 </div>

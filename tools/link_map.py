@@ -268,3 +268,16 @@ LINKS = {
 HEADER_OVERRIDES = {
     "support.html": "Complete Help Center",
 }
+
+
+# Pages retired on 2026-12-04 (301s in infra/aws/site-pipeline/viewer-request.js):
+# school offers, the clinical-outcomes page, and the lexicon post whose headline
+# opened on suicide. Dropped as sources and as targets so no page links to them.
+RETIRED_PAGES = {
+    "for-schools.html", "school-mental-health-rfp.html", "clinical-outcomes.html",
+    "blog/what-a-suicide-risk-word-list-cant-hear.html",
+}
+LINKS = {
+    page: [link for link in links if link[0] not in RETIRED_PAGES]
+    for page, links in LINKS.items() if page not in RETIRED_PAGES
+}
