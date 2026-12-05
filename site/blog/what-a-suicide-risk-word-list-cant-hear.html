@@ -257,7 +257,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <div class="article-body-wrap">
   <div class="article-content ac">
 <h2>Summary</h2>
-<p>In September 2026, researchers at MIT and the Child Mind Institute published a suicide risk lexicon built with Crisis Text Line data. It is the most careful public attempt yet to make suicide-risk detection in text transparent, and it will become the reference point for anyone working in this space.</p>
+<p>In September 2026, researchers at MIT and the Child Mind Institute published a suicide risk lexicon built with Crisis Text Line data. It is the most careful public attempt yet to make suicide-risk surfacing in text transparent, and it will become the reference point for anyone working in this space.</p>
 <p>We tested it. On held-out first-person posts from RSD-15K, labeled for suicide-attempt severity, the lexicon scored 0.65. A 71-term keyword rule scored 0.56. VLAP, the clinical language model Vasl built, scored 0.83.</p>
 <p>A word list can only find the words it contains. No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. A word list cannot find words that are not on it. When it misses, it does not return a low score. It returns nothing, and that nothing goes into the record as no risk found.</p>
 <p>This post explains what the MIT team built, how we tested it, what the results show, and what they mean for the health systems and health plans that will be choosing tools like these over the next few years.</p>
@@ -266,7 +266,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <p>Their method has three steps.</p>
 <ol>
   <li><strong>Build the vocabulary.</strong> A large language model drafted word and phrase lists for 49 suicide risk factors, such as lethal means, substance use, hopelessness, self-injury, anxiety and emotional pain. The researchers curated those lists by hand, and clinicians confirmed each term&rsquo;s relevance.</li>
-  <li><strong>Train a small, transparent model.</strong> Using about 16,000 de-identified Crisis Text Line conversations, sorted into non-suicidal, suicidal ideation without imminent risk, and imminent risk, they trained a lightweight model that weights each risk factor.</li>
+  <li><strong>Build a small, transparent model.</strong> Using about 16,000 de-identified Crisis Text Line conversations, sorted into non-suicidal, suicidal ideation without imminent risk, and imminent risk, they built a lightweight model that weights each risk factor.</li>
   <li><strong>Show the work.</strong> For every assessment, the model shows which flagged words drove the score. A counselor can see why a conversation was rated the way it was.</li>
 </ol>
 <p>Their findings are clinically sensible. Words about lethal means, such as &ldquo;cut&rdquo; or &ldquo;pills,&rdquo; carried heavy weight. Active suicidal ideation and self-injury were strong predictors. Anxiety, PTSD and emotional pain were intermediate. Depressed mood and fatigue carried less weight than lethal means and substance use.</p>
@@ -277,7 +277,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <p>We built VLAP because the tools meant to catch risk early were mostly validated on formal written English, and many of the patients those tools miss rarely describe distress that way. The gap shows up in the numbers: between 2018 and 2023, the suicide rate among Black youth rose 29.4% while the rate among white youth fell 14.8% (Stone et al., <em>MMWR</em>, 2025). A screen that reads silence where distress exists misses a patient and records the miss as a negative, and that negative follows the patient through the chart.</p>
 <p>When a new reference lexicon arrives, the honest thing to do is test against it. If it closed the gap, we would want to know. If it did not, health systems deserve to know that before they build programs around it.</p>
 <h2>Our test</h2>
-<p><strong>The corpus.</strong> We used held-out first-person posts from RSD-15K, each labeled for suicide-attempt severity. No text in it was used to train VLAP or to tune any of the three approaches.</p>
+<p><strong>The corpus.</strong> We used held-out first-person posts from RSD-15K, each labeled for suicide-attempt severity. No text in it was used to build VLAP or to tune any of the three approaches.</p>
 <p><strong>The approaches.</strong> We compared three.</p>
 <ul>
   <li><em>A 71-term keyword rule</em>, representing the simplest screen many systems still run: flag the text if it contains any of a fixed list of risk words.</li>
@@ -335,7 +335,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <h2>Next steps</h2>
 <p>We think the field is better off with more public benchmarks, not fewer. Vasl is committing to a regular publication cadence.</p>
 <p>Peer-reviewed submissions with clinical and academic partners, with technical reports and preprints in between. The first will describe the community-annotated African American Language distress corpus itself.</p>
-<p>The MIT team made the case that suicide-risk detection should be transparent. We agree. The next step is making sure it is accurate for everyone, and especially for the patients the current tools hear least.</p>
+<p>The MIT team made the case that suicide-risk surfacing should be transparent. We agree. The next step is making sure it is accurate for everyone, and especially for the patients the current tools hear least.</p>
 <h2>Sources</h2>
 <ul>
   <li>Low, D., Ghosh, S., et al. &ldquo;Using Large Language Models to Create Lexicons for Interpretable Text Models With High Content Validity: The Suicide Risk Lexicon.&rdquo; <em>Journal of Psychopathology and Clinical Science</em>, 2026. Summarized in MIT News, &ldquo;Estimating suicide risk from text,&rdquo; September 24, 2026.</li>

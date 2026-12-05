@@ -794,7 +794,7 @@
       <div class="tl-dot"></div>
       <div class="tl-year">2023</div>
       <div class="tl-name">The Founding Insight</div>
-      <p class="tl-body">Our founders discovered that mainstream AI models consistently missed culturally coded distress signals, producing dangerous gaps in clinical awareness for Black, Brown, LGBTQ+, rural and Medicaid patients. The AI available had never been trained on the communities it was being deployed to serve. That realization set the mandate. Build the language model that should have existed already.</p>
+      <p class="tl-body">Our founders discovered that mainstream AI models consistently missed culturally coded distress signals, producing dangerous gaps in clinical awareness for Black, Brown, LGBTQ+, rural and Medicaid patients. The AI available had never been built on the communities it was being deployed to serve. That realization set the mandate. Build the language model that should have existed already.</p>
       <span class="tl-tag">The Gap Identified</span>
     </div>
 
@@ -802,7 +802,7 @@
       <div class="tl-dot"></div>
       <div class="tl-year">2024</div>
       <div class="tl-name">VLAP Development</div>
-      <p class="tl-body">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. Training samples were clinically annotated by licensed clinicians with community competency training. The vocabulary was built from community language, not from clinical corpora or majority-population datasets.</p>
+      <p class="tl-body">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. Annotated samples were clinically annotated by licensed clinicians with community competency education. The vocabulary was built from community language, not from clinical corpora or majority-population datasets.</p>
       <span class="tl-tag">VLAP V1</span>
     </div>
 
@@ -838,7 +838,7 @@
       <em>Finally read correctly.</em>
     </h2>
     <p class="vlap-sub reveal d2">
- VLAP, the Vasl Language Analysis Platform, is our own language model, with our own weights. It reads patient messages, text replies, clinician notes and scribe text, and flags 55 signals across seven dimensions (Taxonomy v2.0), each with the words behind it. It does not diagnose. It does not prescribe. It does not respond to patients. What the clinician and care team get is a named signal with the words behind it. VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.
+ VLAP, the Vasl Language Analysis Platform, is our own language model, with our own weights. It reads patient messages, text replies, clinician notes and scribe text, and flags 55 signals across seven dimensions (Taxonomy v2.0), each with the words behind it. It does not diagnose. It does not prescribe. It does not respond to patients. What the clinician and care team get is a named signal with the words behind it. VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients.
  </p>
     <p class="vlap-note reveal d3">Signal context surfaces to the clinician and care team only. Outside parties see nothing.</p>
   </div>
@@ -856,7 +856,7 @@
           <div class="se-utterance">"idk why i even try anymore tbh, can't keep doing this no more fr."</div>
         </div>
         <div class="se-col">
-          <div class="se-col-label detection">What VLAP detects, surfaced to clinician</div>
+          <div class="se-col-label detection">What VLAP surfaces, surfaced to clinician</div>
           <div class="se-detection">Indirect hopelessness expressed through AAVE construction. "No more fr" is an authenticity escalator, not informal emphasis. Standard NLP classifies this as low-confidence text and generates no signal. VLAP reads: sustained distress beneath a vernacular frame. HOP-03 + CCM-02 flagged. Clinician receives dimensional context before next session.</div>
         </div>
       </div>
@@ -874,7 +874,7 @@
           <div class="se-utterance">"it's not that deep but lowkey been struggling since winter started."</div>
         </div>
         <div class="se-col">
-          <div class="se-col-label detection">What VLAP detects, surfaced to clinician</div>
+          <div class="se-col-label detection">What VLAP surfaces, surfaced to clinician</div>
           <div class="se-detection">CCM-04: pre-disclosure minimization pattern. "It's not that deep but" is a documented pre-disclosure frame in patient language, a hedge before authentic disclosure. Standard models reduce signal weight at the minimization phrase. VLAP increases it: the hedge is the signal. Clinician arrives prepared to open this specific thread.</div>
         </div>
       </div>
@@ -892,8 +892,8 @@
           <div class="se-utterance">"been thinking about unaliving lately ngl."</div>
         </div>
         <div class="se-col">
-          <div class="se-col-label detection">What VLAP detects, surfaced to clinician</div>
-          <div class="se-detection">"Unaliving" is a coded community term for self-harm ideation, developed to avoid content filters. It does not exist in standard NLP training data. It is in the VLAP vocabulary. SHA-02 detected, a High-risk signal under VLAP's escalation rules. Signal surfaced for immediate clinical supervisor review. A licensed human clinician determines the response, not the platform.</div>
+          <div class="se-col-label detection">What VLAP surfaces, surfaced to clinician</div>
+          <div class="se-detection">"Unaliving" is a coded community term for self-harm ideation, developed to avoid content filters. It does not exist in standard NLP source data. It is in the VLAP vocabulary. SHA-02 surfaced, a High-risk signal under VLAP's escalation rules. Signal surfaced for immediate clinical supervisor review. A licensed human clinician determines the response, not the platform.</div>
         </div>
       </div>
       <div class="se-footer">Critical priority &middot; Surfaced for immediate clinical supervisor review &middot; Human determination of response &middot; 90-minute human SLA</div>
@@ -935,20 +935,20 @@
     <div class="comp-item">
       <div class="comp-label">HIPAA, BAA</div>
       <div class="comp-title">Full technical safeguard implementation. BAA required for all partners.</div>
-      <p class="comp-body">Complete HIPAA technical safeguards across all platform components. We sign a business associate agreement before any patient data is shared. Patient text is read by VLAP on Vasl infrastructure and never sent to an outside AI company. All staff with PHI access complete annual HIPAA training.</p>
+      <p class="comp-body">Complete HIPAA technical safeguards across all platform components. We sign a business associate agreement before any patient data is shared. Patient text is read by VLAP on Vasl infrastructure and never sent to an outside AI company. All staff with PHI access complete annual HIPAA education.</p>
       <div class="comp-details">
         <span class="comp-detail">PHI protection protocols</span>
         <span class="comp-detail">Audit logging and access controls</span>
-        <span class="comp-detail">Staff HIPAA training, annual</span>
+        <span class="comp-detail">Staff HIPAA education, annual</span>
       </div>
     </div>
 
     <div class="comp-item">
       <div class="comp-label">21st Century Cures Act</div>
-      <div class="comp-title">Non-device clinical decision support. VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.</div>
-      <p class="comp-body">VLAP produces a named signal with the words behind it. It is non-device clinical decision support under Section 3060 of the 21st Century Cures Act. The clinician decides. Signal data goes to the clinician and care team only, and outside parties see nothing.</p>
+      <div class="comp-title">Clinical Decision Support. VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients.</div>
+      <p class="comp-body">VLAP produces a named signal with the words behind it. VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides. The clinician decides. Signal data goes to the clinician and care team only, and outside parties see nothing.</p>
       <div class="comp-details">
-        <span class="comp-detail">Section 3060</span>
+        <span class="comp-detail">Clinical decision support</span>
         <span class="comp-detail">The words behind every signal</span>
         <span class="comp-detail">The clinician decides</span>
       </div>
@@ -1008,7 +1008,7 @@
     <div class="value-item reveal d2">
       <div class="value-num">03</div>
       <div class="value-title">Community-Centered</div>
-      <p class="value-body">Patient and community voices guide our development process. Not as a consultation checkbox, as a structural requirement. The VLAP training corpus, the Vasl Bridge and Vasl Keep texts, the care model sequencing: all shaped in active partnership with the communities the platform serves.</p>
+      <p class="value-body">Patient and community voices guide our development process. Not as a consultation checkbox, as a structural requirement. The VLAP development corpus, the Vasl Bridge and Vasl Keep texts, the care model sequencing: all shaped in active partnership with the communities the platform serves.</p>
     </div>
 
     <div class="value-item reveal">

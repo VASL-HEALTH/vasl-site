@@ -969,8 +969,7 @@
   <span class="hero-eyebrow reveal">Language Intelligence &middot; Healthcare &middot; Our Own Model</span>
   <h1 class="hero-headline reveal d1">
     We built VLAP on the patients <br class="br-phone">every other tool gets wrong.<br>
-    That&rsquo;s why it works for everyone else.
-  </h1>
+    </h1>
   <div class="hero-left">
     <p class="hero-body reveal d2">
  Medicaid is white, Black and Brown, and it is mostly poor. It is white families in Appalachia and the rural South, Black patients in Detroit, Atlanta and Baltimore, and Brown patients in the Rio Grande Valley, East LA and the Bronx. These are the people healthcare&rsquo;s language tools misread most, because those tools were built on someone else&rsquo;s English.
@@ -1118,7 +1117,7 @@
       <div class="ct-cell"><span class="ct-vasl"><strong>VLAP</strong>No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text.</span></div>
     </div>
     <div class="ct-row">
-      <div class="ct-cell"><span class="ct-metric">Risk detection</span></div>
+      <div class="ct-cell"><span class="ct-metric">Risk surfacing</span></div>
       <div class="ct-cell"><span class="ct-old">Keyword rules and published clinical lexicons</span></div>
       <div class="ct-cell"><span class="ct-vasl"><strong>0.83 vs 0.65</strong> against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity</span></div>
     </div>
@@ -1223,7 +1222,7 @@
  Most AI reads clinical English. Language-based depression models are over three times less predictive for Black users (Rai et al., PNAS 2024). No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It reads 55 signals across seven dimensions, from behavioral health risk to substance use and social needs, and knows the difference between cultural expression and a call for help.
  </p>
       <p class="intel-body reveal d2" style="margin-top:16px;">
- VLAP never diagnoses. It never labels a patient. It gives the clinicians and care teams responsible for them context they&rsquo;d otherwise miss, with the exact words behind every flag. The clinician decides.
+ VLAP never makes a diagnosis. It never labels a patient. It gives the clinicians and care teams responsible for them context they&rsquo;d otherwise miss, with the exact words behind every flag. The clinician decides.
  </p>
 
       <div class="intel-stats reveal d3">
@@ -1265,7 +1264,7 @@
             <span class="st-code">SHA-02</span>
           </div>
           <div class="st-utterance">"been thinking about unaliving lately ngl."</div>
-          <div class="st-interp">"Unaliving" is an online coded term for self-harm ideation, developed specifically to avoid content filters. It does not exist in standard NLP training data. It exists in VLAP's vocabulary. "Ngl" (not gonna lie) is an authenticity marker, not casual language. High-risk signal, surfaced immediately for clinical supervisor review.</div>
+          <div class="st-interp">"Unaliving" is an online coded term for self-harm ideation, developed specifically to avoid content filters. It does not exist in standard NLP source data. It exists in VLAP's vocabulary. "Ngl" (not gonna lie) is an authenticity marker, not casual language. High-risk signal, surfaced immediately for clinical supervisor review.</div>
         </div>
 
         <div class="st-item">
@@ -1349,8 +1348,8 @@
 
       <div class="school-item reveal">
         <div class="si-label">Compliance Stack</div>
-        <div class="si-title">HIPAA &middot; BAA &middot; Non-Device Clinical Decision Support</div>
-        <p class="si-body">Built for protected health information from the start. We sign a business associate agreement before any patient data is shared. Patient text is read by VLAP on Vasl infrastructure and never sent to an outside AI company. VLAP is non-device clinical decision support under the 21st Century Cures Act, Section 3060.</p>
+        <div class="si-title">HIPAA &middot; BAA &middot; Clinical Decision Support</div>
+        <p class="si-body">Built for protected health information from the start. We sign a business associate agreement before any patient data is shared. Patient text is read by VLAP on Vasl infrastructure and never sent to an outside AI company. VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides.</p>
       </div>
     </div>
   </div>

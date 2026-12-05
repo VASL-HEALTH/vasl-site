@@ -1551,7 +1551,7 @@
     </div>
 
     <p class="intro-body reveal d3" style="margin-top:20px;font-size:14px;">
-      This page walks through why VLAP exists. For the full model architecture, training methodology, and security documentation, see the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
+      This page walks through why VLAP exists. For the full model architecture, build methodology, and security documentation, see the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
     </p>
   </div>
 
@@ -1600,7 +1600,7 @@
       </h2>
 
       <p class="infra-body reveal d2">
-        Black youth suicide rose <strong>29.4%</strong> between 2018 and 2023, while white youth suicide fell <strong>14.8%</strong> over the same period.<sup style="font-size:10px;">1</sup> The detection systems deployed on Medicaid members in these communities were trained and validated on everyone else.
+        Black youth suicide rose <strong>29.4%</strong> between 2018 and 2023, while white youth suicide fell <strong>14.8%</strong> over the same period.<sup style="font-size:10px;">1</sup> The surfacing systems deployed on Medicaid members in these communities were built and validated on everyone else.
       </p>
 
       <p class="infra-body reveal d2">
@@ -1645,7 +1645,7 @@
       </h2>
 
       <p class="what-body reveal d2">
- VLAP, the Vasl Language Analysis Platform, is Vasl's own engine: our model, our weights, no outside AI vendor, and patient text that never leaves Vasl's infrastructure. No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It doesn't assign diagnoses. It doesn't surface alerts. It translates, converting the words patients actually use into signal a licensed clinician can act on.
+ VLAP, the Vasl Language Analysis Platform, is Vasl's own engine: our model, our weights, no outside AI vendor, and patient text that never leaves Vasl's infrastructure. No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It doesn't assign a diagnosis. It doesn't surface alerts. It translates, converting the words patients actually use into signal a licensed clinician can act on.
  </p>
 
       <blockquote class="what-pull reveal d3">
@@ -1785,7 +1785,7 @@
 
   <div class="proof-sub reveal">Built to clear review</div>
   <p class="review-body reveal d1">
-    Non-device clinical decision support under the 21st Century Cures Act, Section 3060.
+    VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides.
   </p>
   <p class="review-body reveal d1">
     Vasl operates under the HIPAA Privacy and Security Rules and signs a business associate agreement with every customer that shares protected health information.
@@ -1819,9 +1819,9 @@
     <div class="dim-left">
       <div class="dim-name">Emotional Valence Shift</div>
       <p class="dim-desc">
- Detects inversions, moments where the surface tone of an expression contradicts its emotional weight. People often communicate serious distress through affect that reads as light: humor, irony, exaggeration, or casual declaration. VLAP reads beneath the register.
+ Surfaces inversions, moments where the surface tone of an expression contradicts its emotional weight. People often communicate serious distress through affect that reads as light: humor, irony, exaggeration, or casual declaration. VLAP reads beneath the register.
  </p>
-      <span class="dim-tag">Tonal Inversion Detection</span>
+      <span class="dim-tag">Tonal Inversion Surfacing</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -1999,9 +1999,9 @@
     <div class="dim-left">
       <div class="dim-name">Temporal Distress Framing</div>
       <p class="dim-desc">
- Detects collapsed, fatalistic, or compressed future language, ways of speaking about time that signal a loss of forward imagination. This is one of VLAP's most clinically significant dimensions: the inability to envision a future is a well-documented precursor to crisis escalation, and it speaks in very specific vernacular.
+ Surfaces collapsed, fatalistic, or compressed future language, ways of speaking about time that signal a loss of forward imagination. This is one of VLAP's most clinically significant dimensions: the inability to envision a future is a well-documented precursor to crisis escalation, and it speaks in very specific vernacular.
  </p>
-      <span class="dim-tag">Future Horizon Collapse Detection</span>
+      <span class="dim-tag">Future Horizon Collapse Surfacing</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -2070,7 +2070,7 @@
       <div class="flow-stage">
         <div class="stage-dot"></div>
         <div class="stage-title">Signal Generation</div>
-        <div class="stage-desc">VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients. A map of what the language is carrying, in context.</div>
+        <div class="stage-desc">VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients. A map of what the language is carrying, in context.</div>
       </div>
       <div class="flow-stage">
         <div class="stage-dot"></div>
@@ -2124,8 +2124,8 @@
   <div class="not-grid">
     <div class="not-item reveal">
       <div class="not-item-no">A diagnostic tool</div>
-      <div class="not-item-title">VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.</div>
-      <p class="not-item-body">VLAP produces a named signal with the words behind it. It is non-device clinical decision support under Section 3060 of the 21st Century Cures Act. A clinician is more prepared because of this platform. The distinction is the entire architecture.</p>
+      <div class="not-item-title">VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients.</div>
+      <p class="not-item-body">VLAP produces a named signal with the words behind it. VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides. A clinician is more prepared because of this platform. The distinction is the entire architecture.</p>
       <div class="not-item-contrast">What it is: a precision interpretation layer</div>
     </div>
 
@@ -2281,8 +2281,8 @@
   <div class="vrl-grid">
     <a href="/technology" class="vrl-item"><div class="vrl-item-title">the architecture VLAP runs on</div><div class="vrl-item-desc">PHI handling, access control, and the security model behind the signal layer.</div></a>
     <a href="/infrastructure" class="vrl-item"><div class="vrl-item-title">the infrastructure and data handling behind it</div><div class="vrl-item-desc">Hosting, encryption, and retention specifics for a compliance reviewer.</div></a>
-    <a href="/ai-model" class="vrl-item"><div class="vrl-item-title">DeBERTa-v3, the architecture behind VLAP</div><div class="vrl-item-desc">The language model that powers VLAP's signal detection.</div></a>
-    <a href="/dialect-bias-mental-health-screening" class="vrl-item"><div class="vrl-item-title">the research problem VLAP is built to answer</div><div class="vrl-item-desc">Why the same screening score can mean different things across dialects, and what that requires of a detection layer.</div></a>
+    <a href="/ai-model" class="vrl-item"><div class="vrl-item-title">DeBERTa-v3, the architecture behind VLAP</div><div class="vrl-item-desc">The language model that powers VLAP's signal surfacing.</div></a>
+    <a href="/dialect-bias-mental-health-screening" class="vrl-item"><div class="vrl-item-title">the research problem VLAP is built to answer</div><div class="vrl-item-desc">Why the same screening score can mean different things across dialects, and what that requires of a surfacing layer.</div></a>
   </div>
 </div>
 <!-- /LINKS:VASL -->
