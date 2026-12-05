@@ -334,15 +334,15 @@ section{padding:130px var(--gutter);position:relative;}
 <!-- HERO -->
 <section id="hero">
   <div>
-    <span class="hero-kicker reveal">Research & Clinical Validation</span>
+    <span class="hero-kicker reveal">Research</span>
     <h1 class="hero-headline reveal d1">
       Evidence in<br>
       progress. <em>Honest</em><br>
       about where we are.
     </h1>
-    <p class="hero-body reveal d2">Vasl&rsquo;s research asks how Black, Brown, LGBTQ+, rural and Medicaid patients describe distress in the words they actually use. It is early, and that is the honest description of where we are. We have two measured results on held-out test data: 0.83 vs 0.65 ROC-AUC against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity, and 0.97 F1 on current or past substance use in clinical notes. We have a clinical advisory relationship with Johns Hopkins. Peer-reviewed publication is in progress. That's what we know. It's enough to build on.</p>
+    <p class="hero-body reveal d2">Every number on this site comes from the scorecard below: held-out test data, a named comparator, the test set, its size and the interval. Current or past substance use in clinical notes scores 0.97 F1 against 0.83 for a keyword rule; social needs in hospital notes scores 0.83 on n2c2 2022. We have a clinical advisory relationship with Johns Hopkins. Peer-reviewed publication is in progress.</p>
     <div class="hero-actions reveal d3">
-      <a href="#active" class="btn-dark">Measured Results</a>
+      <a href="#scorecard" class="btn-dark">The scorecard</a>
       <a href="mailto:research@gotovasl.com" class="btn-ghost">Research inquiries</a>
     </div>
   </div>
@@ -352,8 +352,8 @@ section{padding:130px var(--gutter);position:relative;}
       <div class="ss-item">
         <span class="ss-status ss-active">Measured</span>
         <div class="ss-right">
-          <div class="ss-title">Suicide-Attempt Severity, VLAP vs MIT&rsquo;s Lexicon</div>
-          <div class="ss-desc">0.83 vs 0.65 ROC-AUC against MIT&rsquo;s Suicide Risk Lexicon. Same corpus, same split, held-out test.</div>
+          <div class="ss-title">Social Needs in Hospital Notes</div>
+          <div class="ss-desc">0.83 strict micro F1 on the n2c2 2022 benchmark, University of Washington notes.</div>
         </div>
       </div>
       <div class="ss-item">
@@ -382,13 +382,45 @@ section{padding:130px var(--gutter);position:relative;}
 </section>
 
 <!-- ACTIVE RESEARCH -->
+<style>
+#scorecard{padding:110px var(--gutter,5vw);border-top:1px solid rgba(28,28,28,.12);}
+.sc-inner{max-width:1280px;margin:0 auto;}
+.sc-headline{font-family:var(--serif,'Newsreader',Georgia,serif);font-weight:300;font-size:clamp(34px,4vw,52px);line-height:1.08;margin:14px 0 18px;color:var(--ink,#1C1C1C);}
+.sc-headline em{font-style:italic;color:var(--deep-green,#2D4A3E);}
+.sc-sub{font-size:17px;font-weight:300;line-height:1.65;max-width:760px;color:var(--ink-70,#3A3A3A);margin:0 0 36px;}
+.sc-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(28,28,28,.12);}
+.sc-table{border-collapse:collapse;width:100%;min-width:980px;font-size:14px;line-height:1.5;background:#fff;}
+.sc-table th{font-family:var(--mono,'IBM Plex Mono',monospace);font-size:10px;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:var(--clay,#B5651D);padding:14px 16px;border-bottom:1px solid rgba(28,28,28,.16);white-space:nowrap;}
+.sc-table td{padding:14px 16px;border-bottom:1px solid rgba(28,28,28,.08);vertical-align:top;color:var(--ink-70,#3A3A3A);font-weight:300;}
+.sc-table td:first-child{font-weight:500;color:var(--ink,#1C1C1C);}
+.sc-note{font-size:14px;font-weight:300;color:var(--ink-50,#6B6B6B);margin:16px 0 0;max-width:820px;line-height:1.6;}
+@media(max-width:780px){#scorecard{padding:72px var(--gutter,5vw);}}
+</style>
+<section id="scorecard">
+  <div class="sc-inner">
+    <div class="chapter-label reveal">Scorecard</div>
+    <h2 class="sc-headline reveal d1">Held-out benchmarks, <em>named comparators.</em></h2>
+    <p class="sc-sub reveal d2">One row per result. Served says whether production scores live text with that model today.</p>
+    <div class="sc-wrap reveal d2">
+    <table class="sc-table">
+      <thead><tr><th>Signal</th><th>Task</th><th>Test set</th><th>n</th><th>Comparator</th><th>Result</th><th>CI</th><th>Served</th></tr></thead>
+      <tbody>
+      <tr><td>Substance use</td><td>Current or past use, per note</td><td>n2c2 2022 SHAC test, University of Washington notes, held out</td><td>518</td><td>Keyword rule, 0.83</td><td>F1 0.97</td><td>0.96 to 0.99, per note</td><td>No</td></tr>
+      <tr><td>Social needs</td><td>Social determinants extraction</td><td>n2c2 2022 SHAC test, University of Washington notes</td><td>518</td><td>Official benchmark scorer</td><td>F1 0.83</td><td>Not computed</td><td>No</td></tr>
+      <tr><td>Social needs, unseen hospital</td><td>Unseen hospital, before tuning on its notes</td><td>n2c2 2022 subtask B, University of Washington notes</td><td>2,010</td><td>Official benchmark scorer</td><td>F1 0.67</td><td>Not computed</td><td>No</td></tr>
+      <tr><td>Suicide-attempt severity</td><td>Attempt vs other severity classes</td><td>RSD-15K fixed test split, adult posts</td><td>4,419</td><td>Suicide Risk Lexicon v1.0, 0.65; keyword rule, 0.56</td><td>ROC-AUC 0.83</td><td>0.79 to 0.86, per user</td><td>No</td></tr>
+      <tr><td>Suicide-attempt severity, short messages</td><td>Same task at text-message length</td><td>RSD-15K fixed test split, cut to 160 characters</td><td>2,842</td><td>Suicide Risk Lexicon v1.0, 0.60; keyword rule, 0.54</td><td>ROC-AUC 0.82</td><td>0.78 to 0.87, per user</td><td>No</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="sc-note">Intervals are 95% percentile bootstraps. Substance use intervals are per note because the notes carry no patient key; severity intervals are clustered by user.</p>
+  </div>
+</section>
+
 <section id="active">
   <div class="chapter-label reveal">Chapter 01, Measured Results</div>
   <div class="active-header">
-    <h2 class="active-headline reveal d1">
-      Two measured<br>
-      <em>results.</em>
-    </h2>
+    <h2 class="active-headline reveal d1">The results,<br><em>in detail.</em></h2>
     <p class="active-sub reveal d2">Both are measured, not projected. Each was scored on held-out test data against the reference a reviewer would choose, and each names its corpus, its split and what it was compared against. These two results underpin every VLAP accuracy claim on this site.</p>
   </div>
 
