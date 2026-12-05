@@ -198,7 +198,7 @@ LINKS = {
     ],
     "platform.html": [
         ("vlap.html", "VLAP in depth",
-         "Our own language model, with our own weights: 55 signals across seven dimensions, each with the words behind it."),
+         "Our own language model, with our own weights, and a 55-signal taxonomy across seven dimensions, each with the words behind it."),
         ("bridge.html", "Vasl Bridge",
          "A daily text from emergency discharge to the first follow-up visit."),
         ("keep.html", "Vasl Keep",

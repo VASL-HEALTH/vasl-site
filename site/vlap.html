@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="VLAP, Vasl's own language model, reads the words patients actually use and flags 55 signals across seven dimensions, each with the words behind it. Never a diagnosis.">
+<meta name="description" content="VLAP, Vasl's own language model, reads the words patients actually use and surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it. Never a diagnosis.">
 <title>VLAP: Language Intelligence for Healthcare | Vasl</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
 <meta property="og:title" content="VLAP: Language Intelligence for Healthcare | Vasl">
-<meta property="og:description" content="VLAP, Vasl's own language model, reads the words patients actually use and flags 55 signals across seven dimensions, each with the words behind it. Never a diagnosis.">
+<meta property="og:description" content="VLAP, Vasl's own language model, reads the words patients actually use and surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it. Never a diagnosis.">
 <meta property="og:url" content="https://gotovasl.com/vlap">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VLAP: Language Intelligence for Healthcare | Vasl">
-<meta name="twitter:description" content="VLAP, Vasl's own language model, reads the words patients actually use and flags 55 signals across seven dimensions, each with the words behind it. Never a diagnosis.">
+<meta name="twitter:description" content="VLAP, Vasl's own language model, reads the words patients actually use and surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it. Never a diagnosis.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -1554,17 +1554,16 @@
 ════════════════════════════════════ -->
 <section id="intro">
   <div class="intro-left">
-    <span class="intro-kicker reveal">Chapter 01, The Problem With Clinical Listening</span>
+    <span class="intro-kicker reveal">VLAP, the Vasl Language Analysis Platform</span>
 
     <h1 class="intro-headline reveal d1">
-      Every instrument<br>
-      the field built<br>
-      was built for<br>
-      <em>someone else.</em>
+      VLAP: clinical<br>
+      language intelligence<br>
+      <em>you can license.</em>
     </h1>
 
     <p class="intro-body reveal d2">
- Healthcare runs on language, and its tools misread the people who need care most. The PHQ-9. The GAD-7. The Columbia Protocol. They are rigorous instruments, carefully validated, on populations that don't look, speak, or carry pain the way Black, Brown, LGBTQ+, rural and Medicaid members do. Language-based depression models are over three times less predictive for Black users (Rai et al., PNAS 2024). The tools aren't wrong. They're just measuring the wrong frequency.
+ The Vasl Language Analysis Platform reads patient messages, check-ins and clinical notes and surfaces clinically relevant signals, with the exact sentence behind each one.
  </p>
 
     <div class="intro-tag-row reveal d3">
@@ -1575,7 +1574,8 @@
     </div>
 
     <div class="intro-cta-row reveal d3">
-      <a href="https://vlap.gotovasl.com/" class="btn-dark">Try VLAP live</a>
+      <a href="#licensing" class="btn-dark">License VLAP</a>
+      <a href="https://vlap.gotovasl.com/" class="intro-live" style="margin-left:24px;color:var(--clay);text-decoration:underline;align-self:center;">Try VLAP live</a>
     </div>
 
     <p class="intro-body reveal d3" style="margin-top:20px;font-size:14px;">
@@ -1585,31 +1585,36 @@
 
   <div class="intro-right reveal d2">
     <div class="instrument-item">
-      <div class="instrument-name">PHQ-9</div>
+      <div class="instrument-name">Reads</div>
       <div class="instrument-right">
-        <div class="instrument-label">What it asks</div>
-        <div class="instrument-claim">"Little interest or pleasure in doing things?"</div>
-        <div class="instrument-gap">A patient who says "I don't fw anything no more" will not select "Nearly every day." They don't read formal distress language as their own. The signal disappears.</div>
+        <div class="instrument-gap">Text and portal messages, check-in replies, clinical, discharge and care manager notes, in English, African American English and Spanish-English code-switched text.</div>
       </div>
     </div>
-
     <div class="instrument-item">
-      <div class="instrument-name">GAD-7</div>
+      <div class="instrument-name">Surfaces</div>
       <div class="instrument-right">
-        <div class="instrument-label">What it misses</div>
-        <div class="instrument-claim">"Feeling nervous, anxious, or on edge?"</div>
-        <div class="instrument-gap">Hypervigilance in communities under threat reads as calm, watchful, prepared, not anxious. A member who has learned to scan the room doesn't call it anxiety. They call it survival.</div>
+        <div class="instrument-gap">Signals from a 55-signal taxonomy across seven dimensions, covering behavioral health distress, depression and hopelessness, substance use including treatment readiness and barriers, social needs such as housing, food and transportation, isolation, trauma and protective factors.</div>
       </div>
     </div>
-
     <div class="instrument-item">
-      <div class="instrument-name">Columbia Protocol</div>
+      <div class="instrument-name">Returns</div>
       <div class="instrument-right">
-        <div class="instrument-label">The translation gap</div>
-        <div class="instrument-claim">"Have you wished you were dead?"</div>
-        <div class="instrument-gap">"I'm dead tired." "I'm deadass done." "This whole thing is dead to me." Three different patients. Three different meanings. One instrument that can't tell the difference.</div>
+        <div class="instrument-gap">Signal, score, evidence sentence and dimension, for every message and note. The clinician reviews and decides.</div>
       </div>
     </div>
+    <div class="instrument-item">
+      <div class="instrument-name">Connects</div>
+      <div class="instrument-right">
+        <div class="instrument-gap">A FHIR R4 interface (Observation and Flag back to your EHR workflow) and the VLAP API (/api/docs) are available, or VLAP runs inside the Vasl Platform.</div>
+      </div>
+    </div>
+    <div class="instrument-item">
+      <div class="instrument-name">Owns</div>
+      <div class="instrument-right">
+        <div class="instrument-gap">DeBERTa-based encoder, 120M-token adaptation corpus, Vasl&rsquo;s own weights, runs entirely in Vasl&rsquo;s AWS account.</div>
+      </div>
+    </div>
+  </div>
   </div>
 </section>
 
@@ -1673,7 +1678,7 @@
       </h2>
 
       <p class="what-body reveal d2">
- VLAP, the Vasl Language Analysis Platform, is Vasl's own engine: our model, our weights, no outside AI vendor, and patient text that never leaves Vasl's infrastructure. No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It doesn't assign a diagnosis. It doesn't surface alerts. It translates, converting the words patients actually use into signal a licensed clinician can act on.
+ VLAP, the Vasl Language Analysis Platform, is Vasl&rsquo;s own engine: our model, our weights, no outside AI vendor, and patient text that never leaves Vasl&rsquo;s AWS account. It returns signal, score, evidence sentence and dimension for every message and note. The clinician reviews and decides.
  </p>
 
       <blockquote class="what-pull reveal d3">
@@ -1685,7 +1690,7 @@
       <div class="definition-block">
         <div class="definition-term">VLAP, Definition</div>
         <div class="definition-text">
-          Our own language model, with our own weights. It reads the words patients actually use and flags <em>55 signals across seven dimensions</em> (Taxonomy v2.0), each with the words behind it, for clinicians and care teams as context, never as a diagnosis.
+          Our own language model, with our own weights. It reads the words patients actually use and surfaces signals from <em>a 55-signal taxonomy across seven dimensions</em> (Taxonomy v2.0), each with the words behind it, for clinicians and care teams as context, never as a diagnosis.
  </div>
       </div>
 
@@ -1822,6 +1827,42 @@
     AWS is the only subprocessor that ever touches patient data.
   </p>
 </section>
+<style>
+#licensing{padding:120px var(--gutter,5vw);background:var(--warm-white,#FAF7F2);border-top:1px solid rgba(28,28,28,.12);}
+.lic-inner{max-width:1200px;margin:0 auto;}
+.lic-headline{font-family:var(--serif,'Newsreader',Georgia,serif);font-weight:300;font-size:clamp(36px,4.4vw,58px);line-height:1.06;margin:14px 0 20px;color:var(--ink,#1C1C1C);}
+.lic-headline em{font-style:italic;color:var(--deep-green,#2D4A3E);}
+.lic-econ{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:19px;font-weight:300;line-height:1.65;max-width:760px;color:var(--ink-70,#3A3A3A);margin:0 0 48px;}
+.lic-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.lic-card{background:#fff;border:1px solid rgba(28,28,28,.14);padding:40px;scroll-margin-top:96px;}
+.lic-name{font-family:var(--serif,'Newsreader',Georgia,serif);font-size:32px;font-weight:400;margin:0 0 10px;color:var(--ink,#1C1C1C);}
+.lic-who{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--clay,#B5651D);margin:0 0 22px;line-height:1.6;}
+.lic-price{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:18px;font-weight:300;line-height:1.65;color:var(--ink-70,#3A3A3A);margin:0 0 28px;}
+.lic-cta{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:15px;color:var(--deep-green,#2D4A3E);text-decoration:underline;}
+@media(max-width:900px){#licensing{padding:72px var(--gutter,5vw);}.lic-grid{grid-template-columns:1fr;}.lic-card{padding:28px;}}
+</style>
+<section id="licensing">
+  <div class="lic-inner">
+    <div class="chapter-label reveal">Licensing</div>
+    <h2 class="lic-headline reveal d1">Two ways to <em>license VLAP.</em></h2>
+    <p class="lic-econ reveal d2">A $300,000 VLAP license pays for itself at 133 avoided boarding stays a year, one per 375 covered members.</p>
+    <div class="lic-grid">
+      <div class="lic-card reveal" id="enterprise">
+        <p class="lic-name">VLAP Enterprise</p>
+        <p class="lic-who">Health plans, health systems, children&rsquo;s hospitals</p>
+        <p class="lic-price">$300,000 a year minimum for up to 50,000 members, then $0.50 per covered member per month, 5% annual escalator.</p>
+        <a href="/contact?subject=VLAP Enterprise" class="lic-cta">Talk to us about VLAP Enterprise</a>
+      </div>
+      <div class="lic-card reveal d1" id="api">
+        <p class="lic-name">VLAP API</p>
+        <p class="lic-who">EHR and clinical software companies, teletherapy platforms, crisis support organizations</p>
+        <p class="lic-price">$50,000 a year minimum.</p>
+        <a href="/contact?subject=VLAP API" class="lic-cta">Talk to us about the VLAP API</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <!-- ═══════════════════════════════════
      CHAPTER 03: THE FIVE DIMENSIONS
@@ -1834,7 +1875,7 @@
       Five ways<br>patients signal<br>what words<br><em>almost say.</em>
     </h2>
     <p class="dimensions-intro reveal d2">
- VLAP doesn't listen for clinical keywords. It listens for patterns, tonal, temporal, relational, and cultural, across 55 signals in seven dimensions that clinical instruments were never designed to read. The five dimensions below are illustrative, not exhaustive, each is a different way a patient tells the truth without using the language the system recognizes.
+ VLAP doesn't listen for clinical keywords. It listens for patterns, tonal, temporal, relational, and cultural, against a 55-signal taxonomy across seven dimensions that clinical instruments were never designed to read. The five dimensions below are illustrative, not exhaustive, each is a different way a patient tells the truth without using the language the system recognizes.
  </p>
     <p class="dimensions-note reveal d2">
       The dimensions below illustrate how VLAP reads culturally specific distress. The complete taxonomy, 55 signals across seven dimensions, is documented in the <a href="/technology">Technology deep-dive</a>.
@@ -2093,7 +2134,7 @@
       <div class="flow-stage">
         <div class="stage-dot"></div>
         <div class="stage-title">VLAP Processing</div>
-        <div class="stage-desc">Our own model and our own weights read the text across 55 signals in seven dimensions, on Vasl infrastructure. No patient text is sent to an outside AI.</div>
+        <div class="stage-desc">Our own model and our own weights read the text against a 55-signal taxonomy across seven dimensions, on Vasl infrastructure. No patient text is sent to an outside AI.</div>
       </div>
       <div class="flow-stage">
         <div class="stage-dot"></div>
