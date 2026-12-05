@@ -636,7 +636,7 @@
       Get <em>support.</em>
     </h1>
     <p class="intro-body reveal d2">
-      Resources and answers for members, coaches, clinicians, and partners at Medicaid plans and health systems. If you can't find what you need here, our support team responds within two hours.
+      Resources and answers for members, coaches, clinicians, and partners at Medicaid plans and health systems. If you can't find what you need here, our support team is staffed 9 am to 6 pm Eastern, Monday to Friday.
     </p>
     <div class="intro-shortcuts reveal d3">
       <a href="#categories" class="shortcut-btn">Getting Started</a>
@@ -657,17 +657,10 @@
         </div>
       </div>
       <div class="is-row">
-        <div class="is-num"><2<span style="font-size:16px">hr</span></div>
+        <div class="is-num" style="white-space:nowrap">9 to 6</div>
         <div>
-          <div class="is-label">Email response time, business days</div>
-          <div class="is-sub">Clinical escalations: same-day response</div>
-        </div>
-      </div>
-      <div class="is-row">
-        <div class="is-num">24/7</div>
-        <div>
-          <div class="is-label">Platform access for members, no scheduled downtime</div>
-          <div class="is-sub">Maintenance windows communicated in advance</div>
+          <div class="is-label">Support staffed 9 am to 6 pm Eastern, Monday to Friday</div>
+          <div class="is-sub">Clinical urgent matters: email clinical@gotovasl.com</div>
         </div>
       </div>
       <div class="is-row">
@@ -902,7 +895,7 @@
           <div class="ch-label">Email</div>
           <div class="ch-right">
             <div class="ch-title">Get detailed help via email</div>
-            <div class="ch-detail">Response within 2 hours, business days</div>
+            <div class="ch-detail">Staffed 9 am to 6 pm Eastern, Monday to Friday</div>
             <a href="mailto:support@gotovasl.com" class="ch-link">support@gotovasl.com</a>
           </div>
         </div>
@@ -911,7 +904,7 @@
           <div class="ch-label">Live Chat</div>
           <div class="ch-right">
             <div class="ch-title">Instant help during business hours</div>
-            <div class="ch-detail">Available 9 AM, 6 PM EST &middot; Monday, Friday</div>
+            <div class="ch-detail">Available 9 am to 6 pm Eastern &middot; Monday to Friday</div>
             <a href="#" class="ch-link">Open chat</a>
           </div>
         </div>
@@ -978,7 +971,7 @@
 
         <button type="submit" class="form-submit">Send Message</button>
         <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
-        <div class="form-note">We respond within 2 hours on business days. Clinical urgent matters: email clinical@gotovasl.com directly.</div>
+        <div class="form-note">We reply during staffed hours, 9 am to 6 pm Eastern, Monday to Friday. Clinical urgent matters: email clinical@gotovasl.com directly.</div>
       </form>
     </div>
   </div>
@@ -1159,7 +1152,7 @@
       statusEl.className = 'form-status is-ok';
       statusEl.textContent = payload.category === 'clinical'
         ? 'Received. Check your inbox, a member of our clinical team will contact you today.'
-        : 'Received. Check your inbox for your acknowledgment, we respond within 2 hours on business days.';
+        : 'Received. Check your inbox for your acknowledgment. We reply during staffed hours, 9 am to 6 pm Eastern, Monday to Friday.';
       form.querySelectorAll('input, select, textarea, button').forEach((el) => { el.disabled = true; });
       if (window.plausible) window.plausible('Support Request', { props: { category: payload.category || 'unspecified' } });
     } catch (err) {
