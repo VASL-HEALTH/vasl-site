@@ -31,7 +31,7 @@ LINKS = {
         ("school-mental-health-rfp.html", "evaluating this against an RFP",
          "The same ten criteria a district procurement office checks, and where Vasl's answer to each one lives."),
     ],
-    "health-systems.html": [
+    "solutions.html": [
         ("platform.html", "the Vasl platform",
          "What happens after VLAP reads a reply, step by step, and who sees what."),
         ("vlap.html", "VLAP's signal detection layer",
@@ -56,7 +56,7 @@ LINKS = {
 
     # ---- Blog posts: single most relevant buyer page + vlap or ai-model ------
     "blog-bridging-chasm.html": [
-        ("health-systems.html", "what this means for health plans",
+        ("solutions.html", "what this means for health plans",
          "How the vocabulary and validation work described here translates into member retention for payers."),
         ("ai-model.html", "VLAP in full",
          "The architecture and vocabulary extension process behind the model this piece describes."),
@@ -70,13 +70,13 @@ LINKS = {
          "The signal-detection layer built to act on the argument this piece makes."),
     ],
     "blog-medicaid-populations.html": [
-        ("health-systems.html", "the health plan case for this approach",
+        ("solutions.html", "the health plan case for this approach",
          "How Medicaid-serving plans use Vasl to reach members standard outreach doesn't retain."),
         ("vlap.html", "the language layer behind engagement",
          "Why cultural and linguistic fit, more than access, is what actually drives retention."),
     ],
     "blog-mental-health-equity-crisis.html": [
-        ("health-systems.html", "what plans and health systems can do about it",
+        ("solutions.html", "what plans and health systems can do about it",
          "VLAP, Vasl Bridge and Vasl Keep inside the care you already deliver."),
         ("ai-model.html", "the model built to close the language gap",
          "VLAP's approach to the vocabulary and context problem this piece describes."),
@@ -84,7 +84,7 @@ LINKS = {
          "Why standard screening instruments score the same distress differently across groups and what that requires of a model."),
     ],
     "blog-other-diagnosis.html": [
-        ("health-systems.html", "how this shows up in a health system",
+        ("solutions.html", "how this shows up in a health system",
          "Why clinicians need a way to tell identity-based stress from pathology before it escalates."),
         ("vlap.html", "how VLAP is built to avoid this",
          "The signal taxonomy designed to separate cultural expression from clinical risk."),
@@ -180,7 +180,7 @@ LINKS = {
 
     # ---- broader coverage: homepage, about, platform --------------------------
     "index.html": [
-        ("health-systems.html", "Vasl for health plans and systems",
+        ("solutions.html", "Vasl for health plans and systems",
          "VLAP inside the care you already deliver, priced against the measures you are scored on.",
          ("/bridge", "See Vasl Bridge →")),
         ("keep.html", "Vasl Keep",
@@ -203,7 +203,7 @@ LINKS = {
          "A daily text from emergency discharge to the first follow-up visit."),
         ("keep.html", "Vasl Keep",
          "Eligible Medicaid members keep the coverage they qualify for. Each reply is sorted for a navigator."),
-        ("health-systems.html", "Health plans and systems",
+        ("solutions.html", "Health plans and systems",
          "VLAP inside the care you already deliver. Built on the HL7 FHIR R4 standard for EHR integration."),
     ],
     "ai-model.html": [
@@ -239,7 +239,7 @@ LINKS = {
          "Differential item functioning, dialect bias, and related terms, defined plainly."),
     ],
     "hedis-behavioral-health-cultural-fit.html": [
-        ("health-systems.html", "Vasl for health plans",
+        ("solutions.html", "Vasl for health plans",
          "How the engagement model described here fits into a plan's broader behavioral health strategy."),
         ("outcomes.html", "engagement and retention data",
          "The pilot-cohort figures referenced throughout this page, with full methodology."),

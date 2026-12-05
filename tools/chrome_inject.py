@@ -40,13 +40,21 @@ SKIP = IGNORE | {"404.html"}
 # ---------------------------------------------------------------------------
 # The Solutions menu. One row per buyer, in the order the artboards draw them.
 # ---------------------------------------------------------------------------
-SOLUTIONS = [
-    ("/health-systems", "Health Plans &amp; Systems",
-     "VLAP inside the care you already deliver."),
-    ("/bridge", "Vasl Bridge",
-     "A text every day from emergency discharge to the first visit."),
-    ("/keep", "Vasl Keep",
-     "Eligible Medicaid members keep the coverage they qualify for."),
+SOLUTION_GROUPS = [
+    ("By customer", [
+        ("/solutions#health-plans", "Health plans"),
+        ("/solutions#health-systems", "Health systems"),
+        ("/solutions#behavioral-health", "Behavioral health &amp; SUD"),
+        ("/solutions#care-management", "Care management"),
+        ("/solutions#technology-partners", "Technology partners"),
+    ]),
+    ("By product", [
+        ("/vlap#enterprise", "VLAP Enterprise"),
+        ("/vlap#api", "VLAP API"),
+        ("/bridge", "Vasl Bridge"),
+        ("/keep", "Vasl Keep"),
+        ("/platform", "Vasl Platform"),
+    ]),
 ]
 
 # ---------------------------------------------------------------------------
@@ -63,7 +71,7 @@ FOOTER_COLS = [
         ("https://vlap.gotovasl.com/", "Signal Taxonomy"),
     ]),
     ("Solutions", [
-        ("/health-systems", "Health Plans &amp; Systems"),
+        ("/solutions", "Solutions"),
         ("/bridge", "Vasl Bridge"),
         ("/keep", "Vasl Keep"),
         ("/contact?subject=Pricing", "Talk to us about pricing"),
@@ -99,9 +107,9 @@ COPYRIGHT = "&copy; 2026 Vasl Health PBC. All rights reserved."
 ACTIVE_PLATFORM = {"platform.html"}
 ACTIVE_VLAP = {"vlap.html"}
 ACTIVE_SOLUTIONS = {
-    "health-systems.html", "bridge.html",
-    "for-schools.html", "for-organizations.html",
+    "solutions.html", "bridge.html", "keep.html", "for-organizations.html",
 }
+ACTIVE_RESEARCH = {"research.html"}
 ACTIVE_ABOUT = {"about.html", "team.html", "blog.html"}
 
 
@@ -113,6 +121,8 @@ def active_for(rel: str) -> str:
         return "vlap"
     if rel in ACTIVE_SOLUTIONS:
         return "solutions"
+    if rel in ACTIVE_RESEARCH:
+        return "research"
     if rel in ACTIVE_ABOUT or rel.startswith("blog-") or rel.startswith("blog/"):
         return "about"
     return ""
@@ -212,6 +222,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}
@@ -344,22 +362,26 @@ def esc_attr(s: str) -> str:
 def header_html(rel: str) -> str:
     active = active_for(rel)
     items = []
-    for name, href, label in (("platform", "/platform", "Platform"), ("vlap", "/vlap", "VLAP")):
+    for name, href, label in (("vlap", "/vlap", "VLAP"), ("platform", "/platform", "Platform")):
         c = ' class="is-active"' if active == name else ""
         items.append(f'    <li><a href="{href}"{c}>{label}</a></li>')
 
-    sol_items = []
-    for href, name, line in SOLUTIONS:
-        c = ' class="is-active"' if f"{href[1:]}.html" == rel else ""
-        sol_items.append(
-            f'        <a href="{href}"{c}>'
-            f'<span class="vh-sm-name">{name}</span>'
-            f'<span class="vh-sm-line">{line}</span></a>'
+    sol_cols = []
+    for group, links in SOLUTION_GROUPS:
+        rows = []
+        for href, name in links:
+            c = ' class="is-active"' if f"{href[1:]}.html" == rel else ""
+            rows.append(f'          <a href="{href}"{c}><span class="vh-sm-name">{name}</span></a>')
+        sol_cols.append(
+            '        <div class="vh-sm-col">\n'
+            f'          <div class="vh-sm-group">{group}</div>\n'
+            + "\n".join(rows) + "\n        </div>"
         )
-    sol_block = "\n".join(sol_items)
+    sol_block = "\n".join(sol_cols)
 
     sol_li_cls = "vh-sol is-active" if active == "solutions" else "vh-sol"
     about_cls = ' class="is-active"' if active == "about" else ""
+    research_cls = ' class="is-active"' if active == "research" else ""
 
     return f"""<nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
@@ -372,12 +394,13 @@ def header_html(rel: str) -> str:
 {sol_block}
       </div>
     </li>
+    <li><a href="/research"{research_cls}>Research</a></li>
     <li><a href="/about"{about_cls}>About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -386,16 +409,17 @@ def header_html(rel: str) -> str:
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions{CHEVRON_LG}</button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
 {sol_block}
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>"""
 

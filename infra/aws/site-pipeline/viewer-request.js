@@ -37,6 +37,7 @@ var RETIRED = {
   '/for-schools': '/',
   '/school-mental-health-rfp': '/',
   '/clinical-outcomes': '/research',
+  '/health-systems': '/solutions#health-systems',
   '/blog/what-a-suicide-risk-word-list-cant-hear': '/research'
 };
 
