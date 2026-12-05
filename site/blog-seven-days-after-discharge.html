@@ -165,23 +165,37 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about" class="is-active">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -190,18 +204,32 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -271,11 +299,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 
 <p>The industry has noticed. There are vendors whose job is to fill the blank with outreach: automated texts, calls and surveys after discharge. That is a reasonable instinct and I do not want to dismiss it. The trouble is what happens to the replies. Most check-in systems collect them. A reply gets logged, maybe scored on a simple scale, maybe checked against a list of alarming keywords. A patient who writes &ldquo;I&rsquo;m fine, it&rsquo;s whatever&rdquo; gets recorded as fine, and the dashboard stays green.</p>
 
-<p>That is where language becomes the problem, and it is the problem we have spent years on. The groups with the lowest follow-up rates in the Hoffmann cohort overlap heavily with the people standard language tools read worst. Black patients writing in African American Language (AAL). LGBTQ+ patients using vocabulary their communities built for themselves. Rural patients whose way of talking is thin in most training data. And people in general who learned a long time ago that saying the plain thing out loud gets someone involved in ways they did not choose.</p>
+<p>That is where language becomes the problem, and it is the problem we have spent years on. The groups with the lowest follow-up rates in the Hoffmann cohort overlap heavily with the people standard language tools read worst. Black patients writing in African American Language (AAL). LGBTQ+ patients using vocabulary their communities built for themselves. Rural patients whose way of talking is thin in most source data. And people in general who learned a long time ago that saying the plain thing out loud gets someone involved in ways they did not choose.</p>
 
 <p>So distress shows up sideways. It shows up as minimization: &ldquo;it&rsquo;s not that deep but.&rdquo; It shows up as a vernacular frame around hopelessness: &ldquo;can&rsquo;t keep doing this no more fr.&rdquo; It shows up in coded terms online communities developed to get past content filters, like &ldquo;unaliving.&rdquo; And it shows up as the flat, closed reply, the &ldquo;fine,&rdquo; the &ldquo;whatever,&rdquo; sent by someone two days out of an emergency department who is testing whether anyone is reading.</p>
 
-<p>A keyword list reads none of that well. We measured this directly this fall. Scored on suicide-attempt severity on a held-out test split, VLAP reached 0.83 ROC-AUC. The Suicide Risk Lexicon released this year by MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line scored 0.65 on the same texts. A 71-term clinical keyword rule we wrote ourselves, included so the comparison had a floor we controlled, scored 0.56. That is one benchmark, and it is not clinical validation. The method and its limits are on our <a href="/clinical-outcomes">Clinical Outcomes</a> page, and I wrote about the comparison in detail last month. For this week, the point is simple. If the tool reading the replies is closer to a word list than to a reader, the replies that matter most are the ones it will wave through.</p>
+<p>A keyword list reads none of that well. We measured this directly this fall. Scored on suicide-attempt severity on a held-out test split, VLAP reached 0.83 ROC-AUC. The Suicide Risk Lexicon released this year by MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line scored 0.65 on the same texts. A 71-term clinical keyword rule we wrote ourselves, included so the comparison had a floor we controlled, scored 0.56. That is one benchmark, and it is not clinical validation. The method and its limits are on our <a href="/research">Research</a> page, and I wrote about the comparison in detail last month. For this week, the point is simple. If the tool reading the replies is closer to a word list than to a reader, the replies that matter most are the ones it will wave through.</p>
 
 <div class="pull-quote">
   <div class="pq-text">&ldquo;A reply nobody reads is a record of the week. We wanted someone qualified to hear it while the week was still happening.&rdquo;</div>
@@ -322,7 +350,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 
 <p>The week after discharge has been quiet for a long time. A daily text will not fix the shortage of clinicians or the wait for a first appointment. What it can do is make sure that when a patient sends &ldquo;I&rsquo;m fine, it&rsquo;s whatever&rdquo; on day two, somebody qualified to hear it actually does.</p>
 
-<p style="font-size:13px;font-family:var(--mono);color:var(--dust);margin-top:8px;">1, Hoffmann JA, Krass P, Rodean J, et al., &ldquo;Follow-up After Pediatric Mental Health Emergency Visits,&rdquo; <em>Pediatrics</em> 151(3), 2023, doi:10.1542/peds.2022-057383. VLAP benchmark figures are from a held-out test split and are not clinical validation; see <a href="/clinical-outcomes">Clinical Outcomes</a> for method and limits.</p>
+<p style="font-size:13px;font-family:var(--mono);color:var(--dust);margin-top:8px;">1, Hoffmann JA, Krass P, Rodean J, et al., &ldquo;Follow-up After Pediatric Mental Health Emergency Visits,&rdquo; <em>Pediatrics</em> 151(3), 2023, doi:10.1542/peds.2022-057383. VLAP benchmark figures are from a held-out test split and are not clinical validation; see <a href="/research">Research</a> for method and limits.</p>
 
   </div>
   <aside class="article-sidebar">
@@ -335,7 +363,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     </div>
     <div class="as-section">
       <div class="as-label">Related Articles</div>
-<a href="/blog/what-a-suicide-risk-word-list-cant-hear" class="related-item"><div class="ri-cat">Research</div><div class="ri-title">What a Suicide-Risk Word List Can&rsquo;t Hear</div></a>
 <a href="/blog-human-is-the-system" class="related-item"><div class="ri-cat">Technology</div><div class="ri-title">The Human Is the System</div></a>
 
     </div>
@@ -365,7 +392,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
   <div class="vrl-head">Related Reading</div>
   <div class="vrl-grid">
     <a href="/bridge" class="vrl-item"><div class="vrl-item-title">how Vasl Bridge works</div><div class="vrl-item-desc">Enrolled by phone number at discharge, a text every day to the first visit, replies read by VLAP.</div></a>
-    <a href="/clinical-outcomes" class="vrl-item"><div class="vrl-item-title">the benchmark and its limits</div><div class="vrl-item-desc">VLAP against the published Suicide Risk Lexicon, with every figure tied to its run.</div></a>
+    <a href="/research" class="vrl-item"><div class="vrl-item-title">the benchmark and its limits</div><div class="vrl-item-desc">VLAP against the published Suicide Risk Lexicon, with every figure tied to its run.</div></a>
   </div>
 </div>
 <!-- /LINKS:VASL -->
@@ -385,7 +412,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -504,6 +531,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

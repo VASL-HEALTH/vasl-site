@@ -25,7 +25,7 @@ REWRITES = {
     # ---- Primary buyer paths -------------------------------------------------
     "index.html": (None, None),
     "for-schools.html": ('School-Based Mental Health Platform for Districts | Vasl', None),
-    "health-systems.html": (None, None),
+    "solutions.html": (None, None),
     "for-organizations.html": (
         "Youth Mental Health for Community Organizations | Vasl",
         "Community health centers, FQHCs, and youth-serving nonprofits use Vasl to "

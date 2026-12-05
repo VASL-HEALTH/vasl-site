@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="VLAP, Vasl's own language model, reads the words patients actually use and flags 55 signals across seven dimensions, each with the words behind it. Never a diagnosis.">
+<meta name="description" content="VLAP, Vasl's own language model, reads the words patients actually use and surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it. Never a diagnosis.">
 <title>VLAP: Language Intelligence for Healthcare | Vasl</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
 <meta property="og:title" content="VLAP: Language Intelligence for Healthcare | Vasl">
-<meta property="og:description" content="VLAP, Vasl's own language model, reads the words patients actually use and flags 55 signals across seven dimensions, each with the words behind it. Never a diagnosis.">
+<meta property="og:description" content="VLAP, Vasl's own language model, reads the words patients actually use and surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it. Never a diagnosis.">
 <meta property="og:url" content="https://gotovasl.com/vlap">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VLAP: Language Intelligence for Healthcare | Vasl">
-<meta name="twitter:description" content="VLAP, Vasl's own language model, reads the words patients actually use and flags 55 signals across seven dimensions, each with the words behind it. Never a diagnosis.">
+<meta name="twitter:description" content="VLAP, Vasl's own language model, reads the words patients actually use and surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it. Never a diagnosis.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -1481,23 +1481,37 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap" class="is-active">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -1506,18 +1520,32 @@
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -1526,17 +1554,16 @@
 ════════════════════════════════════ -->
 <section id="intro">
   <div class="intro-left">
-    <span class="intro-kicker reveal">Chapter 01, The Problem With Clinical Listening</span>
+    <span class="intro-kicker reveal">VLAP, the Vasl Language Analysis Platform</span>
 
     <h1 class="intro-headline reveal d1">
-      Every instrument<br>
-      the field built<br>
-      was built for<br>
-      <em>someone else.</em>
+      VLAP: clinical<br>
+      language intelligence<br>
+      <em>you can license.</em>
     </h1>
 
     <p class="intro-body reveal d2">
- Healthcare runs on language, and its tools misread the people who need care most. The PHQ-9. The GAD-7. The Columbia Protocol. They are rigorous instruments, carefully validated, on populations that don't look, speak, or carry pain the way Black, Brown, LGBTQ+, rural and Medicaid members do. Language-based depression models are over three times less predictive for Black users (Rai et al., PNAS 2024). The tools aren't wrong. They're just measuring the wrong frequency.
+ The Vasl Language Analysis Platform reads patient messages, check-ins and clinical notes and surfaces clinically relevant signals, with the exact sentence behind each one.
  </p>
 
     <div class="intro-tag-row reveal d3">
@@ -1547,39 +1574,44 @@
     </div>
 
     <div class="intro-cta-row reveal d3">
-      <a href="https://vlap.gotovasl.com/" class="btn-dark">Try VLAP live</a>
+      <a href="#licensing" class="btn-dark">License VLAP</a>
+      <a href="https://vlap.gotovasl.com/" class="intro-live" style="margin-left:24px;color:var(--clay);text-decoration:underline;align-self:center;">Try VLAP live</a>
     </div>
 
     <p class="intro-body reveal d3" style="margin-top:20px;font-size:14px;">
-      This page walks through why VLAP exists. For the full model architecture, training methodology, and security documentation, see the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
+      This page walks through why VLAP exists. For the full model architecture, build methodology, and security documentation, see the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
     </p>
   </div>
 
   <div class="intro-right reveal d2">
     <div class="instrument-item">
-      <div class="instrument-name">PHQ-9</div>
+      <div class="instrument-name">Reads</div>
       <div class="instrument-right">
-        <div class="instrument-label">What it asks</div>
-        <div class="instrument-claim">"Little interest or pleasure in doing things?"</div>
-        <div class="instrument-gap">A patient who says "I don't fw anything no more" will not select "Nearly every day." They don't read formal distress language as their own. The signal disappears.</div>
+        <div class="instrument-gap">Text and portal messages, check-in replies, clinical, discharge and care manager notes, in English, African American English and Spanish-English code-switched text.</div>
       </div>
     </div>
-
     <div class="instrument-item">
-      <div class="instrument-name">GAD-7</div>
+      <div class="instrument-name">Surfaces</div>
       <div class="instrument-right">
-        <div class="instrument-label">What it misses</div>
-        <div class="instrument-claim">"Feeling nervous, anxious, or on edge?"</div>
-        <div class="instrument-gap">Hypervigilance in communities under threat reads as calm, watchful, prepared, not anxious. A member who has learned to scan the room doesn't call it anxiety. They call it survival.</div>
+        <div class="instrument-gap">Signals from a 55-signal taxonomy across seven dimensions, covering behavioral health distress, depression and hopelessness, substance use including treatment readiness and barriers, social needs such as housing, food and transportation, isolation, trauma and protective factors.</div>
       </div>
     </div>
-
     <div class="instrument-item">
-      <div class="instrument-name">Columbia Protocol</div>
+      <div class="instrument-name">Returns</div>
       <div class="instrument-right">
-        <div class="instrument-label">The translation gap</div>
-        <div class="instrument-claim">"Have you wished you were dead?"</div>
-        <div class="instrument-gap">"I'm dead tired." "I'm deadass done." "This whole thing is dead to me." Three different patients. Three different meanings. One instrument that can't tell the difference.</div>
+        <div class="instrument-gap">Signal, score, evidence sentence and dimension, for every message and note. The clinician reviews and decides.</div>
+      </div>
+    </div>
+    <div class="instrument-item">
+      <div class="instrument-name">Connects</div>
+      <div class="instrument-right">
+        <div class="instrument-gap">A FHIR R4 interface (Observation and Flag back to your EHR workflow) and the VLAP API (/api/docs) are available, or VLAP runs inside the Vasl Platform.</div>
+      </div>
+    </div>
+    <div class="instrument-item">
+      <div class="instrument-name">Owns</div>
+      <div class="instrument-right">
+        <div class="instrument-gap">DeBERTa-based encoder, 120M-token adaptation corpus, Vasl&rsquo;s own weights, runs entirely in Vasl&rsquo;s AWS account.</div>
       </div>
     </div>
   </div>
@@ -1600,7 +1632,7 @@
       </h2>
 
       <p class="infra-body reveal d2">
-        Black youth suicide rose <strong>29.4%</strong> between 2018 and 2023, while white youth suicide fell <strong>14.8%</strong> over the same period.<sup style="font-size:10px;">1</sup> The detection systems deployed on Medicaid members in these communities were trained and validated on everyone else.
+        Black youth suicide rose <strong>29.4%</strong> between 2018 and 2023, while white youth suicide fell <strong>14.8%</strong> over the same period.<sup style="font-size:10px;">1</sup> The surfacing systems deployed on Medicaid members in these communities were built and validated on everyone else.
       </p>
 
       <p class="infra-body reveal d2">
@@ -1645,7 +1677,7 @@
       </h2>
 
       <p class="what-body reveal d2">
- VLAP, the Vasl Language Analysis Platform, is Vasl's own engine: our model, our weights, no outside AI vendor, and patient text that never leaves Vasl's infrastructure. No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It doesn't assign diagnoses. It doesn't surface alerts. It translates, converting the words patients actually use into signal a licensed clinician can act on.
+ VLAP, the Vasl Language Analysis Platform, is Vasl&rsquo;s own engine: our model, our weights, no outside AI vendor, and patient text that never leaves Vasl&rsquo;s AWS account. It returns signal, score, evidence sentence and dimension for every message and note. The clinician reviews and decides.
  </p>
 
       <blockquote class="what-pull reveal d3">
@@ -1657,7 +1689,7 @@
       <div class="definition-block">
         <div class="definition-term">VLAP, Definition</div>
         <div class="definition-text">
-          Our own language model, with our own weights. It reads the words patients actually use and flags <em>55 signals across seven dimensions</em> (Taxonomy v2.0), each with the words behind it, for clinicians and care teams as context, never as a diagnosis.
+          Our own language model, with our own weights. It reads the words patients actually use and surfaces signals from <em>a 55-signal taxonomy across seven dimensions</em> (Taxonomy v2.0), each with the words behind it, for clinicians and care teams as context, never as a diagnosis.
  </div>
       </div>
 
@@ -1785,7 +1817,7 @@
 
   <div class="proof-sub reveal">Built to clear review</div>
   <p class="review-body reveal d1">
-    Non-device clinical decision support under the 21st Century Cures Act, Section 3060.
+    VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides.
   </p>
   <p class="review-body reveal d1">
     Vasl operates under the HIPAA Privacy and Security Rules and signs a business associate agreement with every customer that shares protected health information.
@@ -1794,6 +1826,42 @@
     AWS is the only subprocessor that ever touches patient data.
   </p>
 </section>
+<style>
+#licensing{padding:120px var(--gutter,5vw);background:var(--warm-white,#FAF7F2);border-top:1px solid rgba(28,28,28,.12);}
+.lic-inner{max-width:1200px;margin:0 auto;}
+.lic-headline{font-family:var(--serif,'Newsreader',Georgia,serif);font-weight:300;font-size:clamp(36px,4.4vw,58px);line-height:1.06;margin:14px 0 20px;color:var(--ink,#1C1C1C);}
+.lic-headline em{font-style:italic;color:var(--deep-green,#2D4A3E);}
+.lic-econ{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:19px;font-weight:300;line-height:1.65;max-width:760px;color:var(--ink-70,#3A3A3A);margin:0 0 48px;}
+.lic-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.lic-card{background:#fff;border:1px solid rgba(28,28,28,.14);padding:40px;scroll-margin-top:96px;}
+.lic-name{font-family:var(--serif,'Newsreader',Georgia,serif);font-size:32px;font-weight:400;margin:0 0 10px;color:var(--ink,#1C1C1C);}
+.lic-who{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--clay,#B5651D);margin:0 0 22px;line-height:1.6;}
+.lic-price{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:18px;font-weight:300;line-height:1.65;color:var(--ink-70,#3A3A3A);margin:0 0 28px;}
+.lic-cta{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:15px;color:var(--deep-green,#2D4A3E);text-decoration:underline;}
+@media(max-width:900px){#licensing{padding:72px var(--gutter,5vw);}.lic-grid{grid-template-columns:1fr;}.lic-card{padding:28px;}}
+</style>
+<section id="licensing">
+  <div class="lic-inner">
+    <div class="chapter-label reveal">Licensing</div>
+    <h2 class="lic-headline reveal d1">Two ways to <em>license VLAP.</em></h2>
+    <p class="lic-econ reveal d2">A $300,000 VLAP license pays for itself at 133 avoided boarding stays a year, one per 375 covered members.</p>
+    <div class="lic-grid">
+      <div class="lic-card reveal" id="enterprise">
+        <p class="lic-name">VLAP Enterprise</p>
+        <p class="lic-who">Health plans, health systems, children&rsquo;s hospitals</p>
+        <p class="lic-price">$300,000 a year minimum for up to 50,000 members, then $0.50 per covered member per month, 5% annual escalator.</p>
+        <a href="/contact?subject=VLAP Enterprise" class="lic-cta">Talk to us about VLAP Enterprise</a>
+      </div>
+      <div class="lic-card reveal d1" id="api">
+        <p class="lic-name">VLAP API</p>
+        <p class="lic-who">EHR and clinical software companies, teletherapy platforms, crisis support organizations</p>
+        <p class="lic-price">$50,000 a year minimum.</p>
+        <a href="/contact?subject=VLAP API" class="lic-cta">Talk to us about the VLAP API</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <!-- ═══════════════════════════════════
      CHAPTER 03: THE FIVE DIMENSIONS
@@ -1806,7 +1874,7 @@
       Five ways<br>patients signal<br>what words<br><em>almost say.</em>
     </h2>
     <p class="dimensions-intro reveal d2">
- VLAP doesn't listen for clinical keywords. It listens for patterns, tonal, temporal, relational, and cultural, across 55 signals in seven dimensions that clinical instruments were never designed to read. The five dimensions below are illustrative, not exhaustive, each is a different way a patient tells the truth without using the language the system recognizes.
+ VLAP doesn't listen for clinical keywords. It listens for patterns, tonal, temporal, relational, and cultural, against a 55-signal taxonomy across seven dimensions that clinical instruments were never designed to read. The five dimensions below are illustrative, not exhaustive, each is a different way a patient tells the truth without using the language the system recognizes.
  </p>
     <p class="dimensions-note reveal d2">
       The dimensions below illustrate how VLAP reads culturally specific distress. The complete taxonomy, 55 signals across seven dimensions, is documented in the <a href="/technology">Technology deep-dive</a>.
@@ -1819,9 +1887,9 @@
     <div class="dim-left">
       <div class="dim-name">Emotional Valence Shift</div>
       <p class="dim-desc">
- Detects inversions, moments where the surface tone of an expression contradicts its emotional weight. People often communicate serious distress through affect that reads as light: humor, irony, exaggeration, or casual declaration. VLAP reads beneath the register.
+ Surfaces inversions, moments where the surface tone of an expression contradicts its emotional weight. People often communicate serious distress through affect that reads as light: humor, irony, exaggeration, or casual declaration. VLAP reads beneath the register.
  </p>
-      <span class="dim-tag">Tonal Inversion Detection</span>
+      <span class="dim-tag">Tonal Inversion Surfacing</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -1999,9 +2067,9 @@
     <div class="dim-left">
       <div class="dim-name">Temporal Distress Framing</div>
       <p class="dim-desc">
- Detects collapsed, fatalistic, or compressed future language, ways of speaking about time that signal a loss of forward imagination. This is one of VLAP's most clinically significant dimensions: the inability to envision a future is a well-documented precursor to crisis escalation, and it speaks in very specific vernacular.
+ Surfaces collapsed, fatalistic, or compressed future language, ways of speaking about time that signal a loss of forward imagination. This is one of VLAP's most clinically significant dimensions: the inability to envision a future is a well-documented precursor to crisis escalation, and it speaks in very specific vernacular.
  </p>
-      <span class="dim-tag">Future Horizon Collapse Detection</span>
+      <span class="dim-tag">Future Horizon Collapse Surfacing</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -2065,12 +2133,12 @@
       <div class="flow-stage">
         <div class="stage-dot"></div>
         <div class="stage-title">VLAP Processing</div>
-        <div class="stage-desc">Our own model and our own weights read the text across 55 signals in seven dimensions, on Vasl infrastructure. No patient text is sent to an outside AI.</div>
+        <div class="stage-desc">Our own model and our own weights read the text against a 55-signal taxonomy across seven dimensions, on Vasl infrastructure. No patient text is sent to an outside AI.</div>
       </div>
       <div class="flow-stage">
         <div class="stage-dot"></div>
         <div class="stage-title">Signal Generation</div>
-        <div class="stage-desc">VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients. A map of what the language is carrying, in context.</div>
+        <div class="stage-desc">VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients. A map of what the language is carrying, in context.</div>
       </div>
       <div class="flow-stage">
         <div class="stage-dot"></div>
@@ -2124,8 +2192,8 @@
   <div class="not-grid">
     <div class="not-item reveal">
       <div class="not-item-no">A diagnostic tool</div>
-      <div class="not-item-title">VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.</div>
-      <p class="not-item-body">VLAP produces a named signal with the words behind it. It is non-device clinical decision support under Section 3060 of the 21st Century Cures Act. A clinician is more prepared because of this platform. The distinction is the entire architecture.</p>
+      <div class="not-item-title">VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients.</div>
+      <p class="not-item-body">VLAP produces a named signal with the words behind it. VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides. A clinician is more prepared because of this platform. The distinction is the entire architecture.</p>
       <div class="not-item-contrast">What it is: a precision interpretation layer</div>
     </div>
 
@@ -2199,7 +2267,7 @@
         <div class="integrity-row-label">Health-System Data Validation</div>
         <div class="integrity-row-content">
           <div class="integrity-row-title">Built on health-system-grade data infrastructure.</div>
-          <div class="integrity-row-desc">Built on the HL7 FHIR R4 standard for EHR integration. We sign a business associate agreement before any patient data is shared, and HIPAA applies from the first record.</div>
+          <div class="integrity-row-desc">A FHIR R4 interface for your EHR workflow is available. We sign a business associate agreement before any patient data is shared, and HIPAA applies from the first record.</div>
         </div>
       </div>
 
@@ -2281,8 +2349,8 @@
   <div class="vrl-grid">
     <a href="/technology" class="vrl-item"><div class="vrl-item-title">the architecture VLAP runs on</div><div class="vrl-item-desc">PHI handling, access control, and the security model behind the signal layer.</div></a>
     <a href="/infrastructure" class="vrl-item"><div class="vrl-item-title">the infrastructure and data handling behind it</div><div class="vrl-item-desc">Hosting, encryption, and retention specifics for a compliance reviewer.</div></a>
-    <a href="/ai-model" class="vrl-item"><div class="vrl-item-title">DeBERTa-v3, the architecture behind VLAP</div><div class="vrl-item-desc">The language model that powers VLAP's signal detection.</div></a>
-    <a href="/dialect-bias-mental-health-screening" class="vrl-item"><div class="vrl-item-title">the research problem VLAP is built to answer</div><div class="vrl-item-desc">Why the same screening score can mean different things across dialects, and what that requires of a detection layer.</div></a>
+    <a href="/ai-model" class="vrl-item"><div class="vrl-item-title">DeBERTa-v3, the architecture behind VLAP</div><div class="vrl-item-desc">The language model that powers VLAP's signal surfacing.</div></a>
+    <a href="/dialect-bias-mental-health-screening" class="vrl-item"><div class="vrl-item-title">the research problem VLAP is built to answer</div><div class="vrl-item-desc">Why the same screening score can mean different things across dialects, and what that requires of a surfacing layer.</div></a>
   </div>
 </div>
 <!-- /LINKS:VASL -->
@@ -2302,7 +2370,7 @@
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -2333,7 +2401,6 @@
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -2437,6 +2504,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

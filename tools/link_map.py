@@ -24,20 +24,20 @@ LINKS = {
          "The path a student actually takes, from the first check-in text to a warm handoff."),
         ("vlap.html", "how VLAP reads distress signals",
          "The language layer behind every alert a counselor sees, what it flags and what it deliberately leaves alone."),
-        ("ai-model.html", "the model trained on everyday speech",
+        ("ai-model.html", "the model built on everyday speech",
          "VLAP, and why standard clinical NLP misses the way your students actually talk about distress."),
         ("outcomes.html", "pilot cohort outcomes and ROI",
          "Retention, symptom change, and the budget case for your board and grants office."),
         ("school-mental-health-rfp.html", "evaluating this against an RFP",
          "The same ten criteria a district procurement office checks, and where Vasl's answer to each one lives."),
     ],
-    "health-systems.html": [
+    "solutions.html": [
         ("platform.html", "the Vasl platform",
          "What happens after VLAP reads a reply, step by step, and who sees what."),
-        ("vlap.html", "VLAP's signal detection layer",
+        ("vlap.html", "VLAP's signal surfacing layer",
          "How language analysis surfaces risk to a human reviewer without ever assigning a diagnosis."),
-        ("ai-model.html", "VLAP's training approach",
-         "Why a model trained on standard clinical text underperforms with the members you're trying to retain."),
+        ("ai-model.html", "How VLAP was built",
+         "Why a model built on standard clinical text underperforms with the members you're trying to retain."),
         ("outcomes.html", "engagement and retention data",
          "30-day retention and symptom-change figures from pilot cohorts, benchmarked against digital health norms."),
         ("hedis-behavioral-health-cultural-fit.html", "how this connects to HEDIS measures",
@@ -56,7 +56,7 @@ LINKS = {
 
     # ---- Blog posts: single most relevant buyer page + vlap or ai-model ------
     "blog-bridging-chasm.html": [
-        ("health-systems.html", "what this means for health plans",
+        ("solutions.html", "what this means for health plans",
          "How the vocabulary and validation work described here translates into member retention for payers."),
         ("ai-model.html", "VLAP in full",
          "The architecture and vocabulary extension process behind the model this piece describes."),
@@ -67,16 +67,16 @@ LINKS = {
         ("for-organizations.html", "what this looks like for community organizations",
          "How Medicaid plans and health systems put VLAP to work."),
         ("vlap.html", "VLAP, the layer built to read for it",
-         "The signal-detection layer built to act on the argument this piece makes."),
+         "The signal-surfacing layer built to act on the argument this piece makes."),
     ],
     "blog-medicaid-populations.html": [
-        ("health-systems.html", "the health plan case for this approach",
+        ("solutions.html", "the health plan case for this approach",
          "How Medicaid-serving plans use Vasl to reach members standard outreach doesn't retain."),
         ("vlap.html", "the language layer behind engagement",
          "Why cultural and linguistic fit, more than access, is what actually drives retention."),
     ],
     "blog-mental-health-equity-crisis.html": [
-        ("health-systems.html", "what plans and health systems can do about it",
+        ("solutions.html", "what plans and health systems can do about it",
          "VLAP, Vasl Bridge and Vasl Keep inside the care you already deliver."),
         ("ai-model.html", "the model built to close the language gap",
          "VLAP's approach to the vocabulary and context problem this piece describes."),
@@ -84,7 +84,7 @@ LINKS = {
          "Why standard screening instruments score the same distress differently across groups and what that requires of a model."),
     ],
     "blog-other-diagnosis.html": [
-        ("health-systems.html", "how this shows up in a health system",
+        ("solutions.html", "how this shows up in a health system",
          "Why clinicians need a way to tell identity-based stress from pathology before it escalates."),
         ("vlap.html", "how VLAP is built to avoid this",
          "The signal taxonomy designed to separate cultural expression from clinical risk."),
@@ -93,12 +93,12 @@ LINKS = {
         ("for-organizations.html", "closing structural gaps at the community level",
          "How community organizations extend behavioral health reach without building a clinical team from scratch."),
         ("ai-model.html", "the model built for this population",
-         "What training a language model directly on underserved communities' speech patterns actually requires."),
+         "What building a language model directly on underserved communities' speech patterns actually requires."),
     ],
     "blog-crisis-without-solving.html": [
         ("for-organizations.html", "an implementation, not another report",
          "What Vasl actually deploys for community organizations, past the documentation stage."),
-        ("vlap.html", "the detection layer this argues for",
+        ("vlap.html", "the surfacing layer this argues for",
          "How VLAP turns language signal into an early, human-reviewed intervention point."),
     ],
 
@@ -135,7 +135,7 @@ LINKS = {
         ("outcomes.html", "what these numbers mean for stakeholders",
          "Cost and ROI implications of the retention and symptom data on this page."),
         ("vlap.html", "the signal layer behind the data",
-         "How VLAP's detection informs the clinical escalation figures reported here."),
+         "How VLAP's surfacing informs the clinical escalation figures reported here."),
         ("hedis-behavioral-health-cultural-fit.html", "how these figures map to HEDIS measures",
          "PHQ-8 and retention data, reframed against the specific behavioral health measures a payer reports on."),
     ],
@@ -155,7 +155,7 @@ LINKS = {
         ("vlap.html", "VLAP, the layer this architecture supports",
          "What the language analysis layer actually does with the data described here."),
         ("ai-model.html", "the model running inside this architecture",
-         "VLAP's training approach and current validation status."),
+         "How VLAP was built and current validation status."),
         ("dialect-bias-mental-health-screening.html", "why this architecture exists",
          "The dialect and cultural bias problem this whole stack is built to address."),
     ],
@@ -163,7 +163,7 @@ LINKS = {
         ("technology.html", "the full architecture and security model",
          "PHI boundaries, auditability, and human-in-the-loop escalation design."),
         ("vlap.html", "what runs on this infrastructure",
-         "The signal-detection layer this hosting and access model is built to support."),
+         "The signal-surfacing layer this hosting and access model is built to support."),
         ("research.html", "how this holds up under independent review",
          "The published results this infrastructure is built to support."),
     ],
@@ -173,14 +173,14 @@ LINKS = {
         ("infrastructure.html", "the infrastructure and data handling behind it",
          "Hosting, encryption, and retention specifics for a compliance reviewer."),
         ("ai-model.html", "DeBERTa-v3, the architecture behind VLAP",
-         "The language model that powers VLAP's signal detection."),
+         "The language model that powers VLAP's signal surfacing."),
         ("dialect-bias-mental-health-screening.html", "the research problem VLAP is built to answer",
-         "Why the same screening score can mean different things across dialects, and what that requires of a detection layer."),
+         "Why the same screening score can mean different things across dialects, and what that requires of a surfacing layer."),
     ],
 
     # ---- broader coverage: homepage, about, platform --------------------------
     "index.html": [
-        ("health-systems.html", "Vasl for health plans and systems",
+        ("solutions.html", "Vasl for health plans and systems",
          "VLAP inside the care you already deliver, priced against the measures you are scored on.",
          ("/bridge", "See Vasl Bridge →")),
         ("keep.html", "Vasl Keep",
@@ -198,13 +198,13 @@ LINKS = {
     ],
     "platform.html": [
         ("vlap.html", "VLAP in depth",
-         "Our own language model, with our own weights: 55 signals across seven dimensions, each with the words behind it."),
+         "Our own language model, with our own weights, and a 55-signal taxonomy across seven dimensions, each with the words behind it."),
         ("bridge.html", "Vasl Bridge",
          "A daily text from emergency discharge to the first follow-up visit."),
         ("keep.html", "Vasl Keep",
          "Eligible Medicaid members keep the coverage they qualify for. Each reply is sorted for a navigator."),
-        ("health-systems.html", "Health plans and systems",
-         "VLAP inside the care you already deliver. Built on the HL7 FHIR R4 standard for EHR integration."),
+        ("solutions.html", "Health plans and systems",
+         "VLAP inside the care you already deliver. A FHIR R4 interface for your EHR workflow is available."),
     ],
     "ai-model.html": [
         ("dialect-bias-mental-health-screening.html", "the bias problem this model addresses",
@@ -230,7 +230,7 @@ LINKS = {
     ],
     "dialect-bias-mental-health-screening.html": [
         ("vlap.html", "VLAP's signal taxonomy",
-         "How the detection layer built for this problem is actually structured."),
+         "How the surfacing layer built for this problem is actually structured."),
         ("ai-model.html", "VLAP's architecture",
          "The bidirectional model and vocabulary extension this piece describes in plain terms."),
         ("research.html", "the full research base",
@@ -239,7 +239,7 @@ LINKS = {
          "Differential item functioning, dialect bias, and related terms, defined plainly."),
     ],
     "hedis-behavioral-health-cultural-fit.html": [
-        ("health-systems.html", "Vasl for health plans",
+        ("solutions.html", "Vasl for health plans",
          "How the engagement model described here fits into a plan's broader behavioral health strategy."),
         ("outcomes.html", "engagement and retention data",
          "The pilot-cohort figures referenced throughout this page, with full methodology."),
@@ -267,4 +267,17 @@ LINKS = {
 # Per-page header override. Default is "Related Reading".
 HEADER_OVERRIDES = {
     "support.html": "Complete Help Center",
+}
+
+
+# Pages retired on 2026-12-04 (301s in infra/aws/site-pipeline/viewer-request.js):
+# school offers, the clinical-outcomes page, and the lexicon post whose headline
+# opened on suicide. Dropped as sources and as targets so no page links to them.
+RETIRED_PAGES = {
+    "for-schools.html", "school-mental-health-rfp.html", "clinical-outcomes.html",
+    "blog/what-a-suicide-risk-word-list-cant-hear.html",
+}
+LINKS = {
+    page: [link for link in links if link[0] not in RETIRED_PAGES]
+    for page, links in LINKS.items() if page not in RETIRED_PAGES
 }

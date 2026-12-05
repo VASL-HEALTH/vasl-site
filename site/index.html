@@ -921,23 +921,37 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -946,18 +960,32 @@
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -966,21 +994,20 @@
      OPENING (HERO, UNLABELLED)
 ════════════════════════════════════ -->
 <section id="hero">
-  <span class="hero-eyebrow reveal">Language Intelligence &middot; Healthcare &middot; Our Own Model</span>
+  <span class="hero-eyebrow reveal">Vasl Health</span>
   <h1 class="hero-headline reveal d1">
-    We built VLAP on the patients <br class="br-phone">every other tool gets wrong.<br>
-    That&rsquo;s why it works for everyone else.
-  </h1>
+    The language intelligence layer <br class="br-phone">for healthcare.
+    </h1>
   <div class="hero-left">
     <p class="hero-body reveal d2">
- Medicaid is white, Black and Brown, and it is mostly poor. It is white families in Appalachia and the rural South, Black patients in Detroit, Atlanta and Baltimore, and Brown patients in the Rio Grande Valley, East LA and the Bronx. These are the people healthcare&rsquo;s language tools misread most, because those tools were built on someone else&rsquo;s English.
+ Healthcare runs on language. VLAP turns patient messages, clinical notes and everyday conversations into signals a care team can act on, with the patient&rsquo;s own words behind every one.
  </p>
     <p class="hero-body reveal d2">
- We built VLAP on theirs. African American English, Appalachian and rural speech, Spanish and English in the same sentence: VLAP reads every one as it is said, never rewritten into textbook English first. Vasl owns every weight of the model, and VLAP beats the published tools head to head.
+ Our own model. Our own weights. Built for how patients actually talk, including the Black, Brown and rural white Appalachian patients who make up most of Medicaid and whom standard tools were never built around.
  </p>
     <div class="hero-actions reveal d3">
-      <a href="#ask" class="btn-dark">Talk to us about a pilot</a>
-      <a href="/about" class="btn-outline">Our mission</a>
+      <a href="/vlap" class="btn-dark">Explore VLAP</a>
+      <a href="/solutions" class="btn-outline">Explore solutions</a>
     </div>
   </div>
 
@@ -1005,25 +1032,15 @@
         <p class="mp-meant">"I'm asking someone to take this seriously."</p>
       </div>
     </div>
-    <div class="misread-pair">
-      <div>
-        <div class="mp-col-head">What was said</div>
-        <p class="mp-said">"been thinking about unaliving lately ngl."</p>
-      </div>
-      <div>
-        <div class="mp-col-head">What it meant</div>
-        <p class="mp-meant">What it was. Standard AI had no vocabulary for it. VLAP did.</p>
-      </div>
-    </div>
 
     <div class="hero-stats reveal d3">
       <div class="hs-item">
         <div class="hs-num">0.97 <em class="hs-vs">vs</em> 0.83</div>
-        <div class="hs-label">F1 on current or past substance use<br>in clinical notes, against 0.83 for a keyword rule. +0.14</div>
+        <div class="hs-label">Substance use in clinical notes<br>518 held-out University of Washington notes, against 0.83 for a keyword rule</div>
       </div>
       <div class="hs-item">
-        <div class="hs-num">0.83 <em class="hs-vs">vs</em> 0.65</div>
-        <div class="hs-label">suicide-attempt severity, against the<br>field&rsquo;s reference lexicon. +0.18</div>
+        <div class="hs-num">0.83</div>
+        <div class="hs-label">Social needs in hospital notes<br>n2c2 2022</div>
       </div>
     </div>
   </div>
@@ -1036,7 +1053,10 @@
   <div class="chapter-label reveal">ONE PATIENT. EVERY SIDE OF CARE.</div>
 
   <div class="voices-header">
-    <h2 class="outcomes-headline reveal d1">The same patient, seen by everyone responsible for her care.</h2>
+    <h2 class="outcomes-headline reveal d1">
+      Held-out benchmarks.<br>
+      <em>Named comparators.</em>
+    </h2>
   </div>
 
   <div class="outcomes-grid">
@@ -1055,7 +1075,7 @@
     <div class="outcome-item reveal d2">
       <div class="pl-who">For systems</div>
       <p class="pl-desc">Medicaid plans and health systems get the follow-up rates they are measured on, members who keep their coverage, and VLAP inside the care they already deliver.</p>
-      <a href="/health-systems" class="pl-link">Health Plans &amp; Systems</a>
+      <a href="/solutions" class="pl-link">Solutions</a>
     </div>
   </div>
 </section>
@@ -1118,7 +1138,7 @@
       <div class="ct-cell"><span class="ct-vasl"><strong>VLAP</strong>No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text.</span></div>
     </div>
     <div class="ct-row">
-      <div class="ct-cell"><span class="ct-metric">Risk detection</span></div>
+      <div class="ct-cell"><span class="ct-metric">Risk surfacing</span></div>
       <div class="ct-cell"><span class="ct-old">Keyword rules and published clinical lexicons</span></div>
       <div class="ct-cell"><span class="ct-vasl"><strong>0.83 vs 0.65</strong> against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity</span></div>
     </div>
@@ -1162,11 +1182,11 @@
 
   <div class="platform-header">
     <h2 class="platform-headline reveal d1">
-      One engine.<br>
-      Every <em>workflow.</em>
+      One engine. One platform.<br>
+      Many <em>clinical programs.</em>
     </h2>
     <p class="platform-intro reveal d2">
- VLAP is the platform. Healthcare is the market. Bridge and Keep are the beginning. Each layer has a distinct buyer and a distinct job, and every one of them runs on the same engine.
+ VLAP is the engine: clinical language intelligence Vasl built and owns, licensed on its own or inside Vasl&rsquo;s applications. The Vasl Platform is the infrastructure: member engagement, coaching, clinical queues and care team workflows, with VLAP reading every reply. Bridge and Keep are the applications: Bridge carries patients from emergency discharge to the first visit; Keep helps Medicaid members keep coverage they qualify for. Mental health is the clinical program that runs today, on the same engine and platform.
  </p>
   </div>
 
@@ -1175,7 +1195,7 @@
       <div class="pl-num">01</div>
       <div class="pl-who">The Language Engine</div>
       <div class="pl-name">VLAP</div>
-      <p class="pl-desc">Our own model, our own weights. Reads patient messages, text replies, clinician notes and scribe text, and flags 55 signals across seven dimensions with the words behind each.</p>
+      <p class="pl-desc">Our own model, our own weights. Reads patient messages, text replies, clinician notes and scribe text, and surfaces signals from a 55-signal taxonomy across seven dimensions with the words behind each.</p>
       <a href="/vlap" class="pl-link">VLAP</a>
     </div>
 
@@ -1200,7 +1220,7 @@
       <div class="pl-who">Plans, Systems &amp; Software</div>
       <div class="pl-name">VLAP Licensing</div>
       <p class="pl-desc">VLAP Enterprise for Medicaid plans and health systems. VLAP by API for teletherapy, crisis lines and clinical software.</p>
-      <a href="/health-systems" class="pl-link">Health Plans &amp; Systems</a>
+      <a href="/solutions" class="pl-link">Solutions</a>
     </div>
   </div>
 </section>
@@ -1215,15 +1235,14 @@
   <div class="intel-grid">
     <div class="intel-left">
       <h2 class="intel-headline reveal d1">
-        Built to understand<br>
-        how patients<br>
-        <em>actually talk.</em>
+        Language coverage<br>
+        <em>is the moat.</em>
       </h2>
       <p class="intel-body reveal d2">
- Most AI reads clinical English. Language-based depression models are over three times less predictive for Black users (Rai et al., PNAS 2024). No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It reads 55 signals across seven dimensions, from behavioral health risk to substance use and social needs, and knows the difference between cultural expression and a call for help.
+ Models built on textbook English misread the people who need care most. In a 2024 PNAS study, language-based depression models were over three times less predictive for Black users. VLAP was adapted on 120 million tokens of real first-person writing. Vasl builds its own clinical language data for African American English and rural Appalachian speech because none exists anywhere else.
  </p>
       <p class="intel-body reveal d2" style="margin-top:16px;">
- VLAP never diagnoses. It never labels a patient. It gives the clinicians and care teams responsible for them context they&rsquo;d otherwise miss, with the exact words behind every flag. The clinician decides.
+ VLAP never makes a diagnosis. It never labels a patient. It gives the clinicians and care teams responsible for them context they&rsquo;d otherwise miss, with the exact words behind every flag. The clinician decides.
  </p>
 
       <div class="intel-stats reveal d3">
@@ -1246,7 +1265,6 @@
       </div>
 
       <a href="/vlap" class="intel-cta reveal d4">Full technical overview, VLAP</a>
-      <a href="/blog/what-a-suicide-risk-word-list-cant-hear" class="intel-cta reveal d4" style="margin-top:14px;">New research, what a suicide-risk word list can&rsquo;t hear</a>
     </div>
 
     <div class="intel-right reveal d2">
@@ -1258,14 +1276,6 @@
           </div>
           <div class="st-utterance">"idk why i even try anymore tbh, can't keep doing this no more fr."</div>
           <div class="st-interp">Indirect hopelessness expressed through AAVE construction. "No more fr" is an authenticity escalator. Standard NLP classifies as informal text, no signal generated. VLAP reads: sustained distress beneath a vernacular frame.</div>
-        </div>
-
-        <div class="st-item">
-          <div class="st-codes">
-            <span class="st-code">SHA-02</span>
-          </div>
-          <div class="st-utterance">"been thinking about unaliving lately ngl."</div>
-          <div class="st-interp">"Unaliving" is an online coded term for self-harm ideation, developed specifically to avoid content filters. It does not exist in standard NLP training data. It exists in VLAP's vocabulary. "Ngl" (not gonna lie) is an authenticity marker, not casual language. High-risk signal, surfaced immediately for clinical supervisor review.</div>
         </div>
 
         <div class="st-item">
@@ -1323,7 +1333,7 @@
       <div class="medicaid-block reveal d3">
         <div class="mb-label">Priced Against the Measure</div>
         <div class="mb-num">$0.50</div>
-        <div class="mb-desc">per covered member per month for Vasl Bridge or Vasl Keep. Health systems pay $150 per patient enrolled in Bridge, plus $150 per completed seven-day visit. Vasl bills the partner and never bills Medicaid.</div>
+        <div class="mb-desc">per covered member per month for Vasl Bridge, or $0.80 bundled with VLAP. Vasl Keep is priced per plan. Health systems pay $150 per patient enrolled in Bridge, plus $150 per completed seven-day visit. Vasl bills the partner and never bills Medicaid.</div>
         <div class="mb-note">One avoided boarding stay ($2,264; J. of Hospital &amp; Healthcare Admin., 2025) pays for eight enrollments and seven completed visits.</div>
       </div>
     </div>
@@ -1342,15 +1352,15 @@
       </div>
 
       <div class="school-item reveal">
-        <div class="si-label">VLAP Inside Your Workflow</div>
-        <div class="si-title">Patient messages, notes and scribe text, read where your clinicians already work.</div>
-        <p class="si-body">Built on the HL7 FHIR R4 standard for EHR integration. A flagged signal with the exact words behind it, delivered into the workflow you already run. No new screen to learn.</p>
+        <div class="si-label">Integration</div>
+        <div class="si-title">Plugs into what you run.</div>
+        <p class="si-body">FHIR R4 &middot; VLAP API &middot; SMS with no app. The FHIR R4 interface and the VLAP API are available today. Patient text never goes to an outside AI company.</p>
       </div>
 
       <div class="school-item reveal">
-        <div class="si-label">Compliance Stack</div>
-        <div class="si-title">HIPAA &middot; BAA &middot; Non-Device Clinical Decision Support</div>
-        <p class="si-body">Built for protected health information from the start. We sign a business associate agreement before any patient data is shared. Patient text is read by VLAP on Vasl infrastructure and never sent to an outside AI company. VLAP is non-device clinical decision support under the 21st Century Cures Act, Section 3060.</p>
+        <div class="si-label">Compliance</div>
+        <div class="si-title">Built to clear review.</div>
+        <p class="si-body">Vasl operates under the HIPAA Privacy and Security Rules and signs a business associate agreement with every customer that shares protected health information. De-identified data and reviewer decisions improve VLAP unless the customer opts out. Identified data never leaves Vasl&rsquo;s AWS account. VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides.</p>
       </div>
     </div>
   </div>
@@ -1369,7 +1379,7 @@
       Our patients <em>aren&rsquo;t on it.</em>
     </h2>
     <p class="outcomes-intro reveal d2">
-      In 2026, MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, the field&rsquo;s reference standard for risk language. We measured VLAP against it.
+      Every number is measured on held-out data against a comparator anyone can name.
     </p>
   </div>
 
@@ -1377,28 +1387,26 @@
     <div class="outcome-item reveal">
       <div class="oi-num">0.97</div>
       <div class="oi-label">Current or past substance use in clinical notes</div>
-      <p class="oi-desc">Current or past substance use in clinical notes: F1 0.97, against 0.83 for a keyword rule, on held-out clinical notes labeled by human annotators.</p>
+      <p class="oi-desc">518 held-out University of Washington notes, against 0.83 for a keyword rule.</p>
       <span class="oi-note">Held-out test</span>
     </div>
 
     <div class="outcome-item reveal d1">
       <div class="oi-num">0.83</div>
       <div class="oi-label">Social needs in hospital notes</div>
-      <p class="oi-desc">Social needs in hospital notes: F1 0.83 on the n2c2 2022 benchmark.</p>
+      <p class="oi-desc">n2c2 2022.</p>
       <span class="oi-note">Higher is better</span>
     </div>
 
     <div class="outcome-item reveal d2">
       <div class="oi-num">0.83</div>
       <div class="oi-label">Suicide-attempt severity</div>
-      <p class="oi-desc">Suicide-attempt severity: 0.83, against 0.65 for the MIT, Child Mind Institute and Crisis Text Line lexicon (area under the curve, held-out first-person posts).</p>
+      <p class="oi-desc">Against 0.65 for the MIT Suicide Risk Lexicon.</p>
       <span class="oi-note">Same corpus, same split</span>
     </div>
   </div>
 
-  <p class="reveal d3" style="margin-top:32px;font-size:13px;font-weight:300;color:var(--ink-50);max-width:640px;">Suicide-attempt severity, chunk level, n_pos 307, held-out test split.</p>
-
-  <p class="reveal d3" style="margin-top:28px;font-size:18px;font-weight:300;line-height:1.72;color:var(--ink-70);max-width:720px;">The language our patients use isn&rsquo;t on the field&rsquo;s map. VLAP was built to read it and surfaces what it finds for a clinician&rsquo;s review.</p>
+  <p class="reveal d3" style="margin-top:32px;font-size:15px;font-weight:300;color:var(--ink-50);max-width:640px;">Held-out benchmarks against named comparators. <a href="/research" style="color:inherit;">Full scorecard on Research.</a></p>
 
   <a href="https://vlap.gotovasl.com/" class="oi-live reveal d3">Try it live &rarr;</a>
 </section>
@@ -1414,11 +1422,11 @@
       <div class="chapter-label muted reveal">Chapter 06, The Work Starts Here</div>
       <h2 class="ask-headline reveal d1">Bring VLAP to your patients</h2>
       <p class="ask-body reveal d2">
-        We don't do generic demos. Every pilot is set up around your population, your workflow and the measure you are scored on. Tell us who you serve and we'll run VLAP on your own patients' text with you.
+        Nobody built the instrument because nobody in the room spoke the language. We do.
       </p>
       <div class="ask-actions reveal d3">
-        <a href="/contact" class="btn-light">Talk to us about a pilot</a>
-        <a href="/about" class="btn-ghost-light">Our mission</a>
+        <a href="/contact" class="btn-light">Talk to us</a>
+        <a href="/solutions" class="btn-ghost-light">Explore solutions</a>
       </div>
     </div>
 
@@ -1475,7 +1483,7 @@
 <div class="vrl-wrap">
   <div class="vrl-head">Related Reading</div>
   <div class="vrl-grid">
-    <div class="vrl-pair"><a href="/health-systems" class="vrl-item"><div class="vrl-item-title">Vasl for health plans and systems</div><div class="vrl-item-desc">VLAP inside the care you already deliver, priced against the measures you are scored on.</div></a><a href="/bridge" class="vrl-sub">See Vasl Bridge →</a></div>
+    <div class="vrl-pair"><a href="/solutions" class="vrl-item"><div class="vrl-item-title">Vasl for health plans and systems</div><div class="vrl-item-desc">VLAP inside the care you already deliver, priced against the measures you are scored on.</div></a><a href="/bridge" class="vrl-sub">See Vasl Bridge →</a></div>
     <a href="/keep" class="vrl-item"><div class="vrl-item-title">Vasl Keep</div><div class="vrl-item-desc">Eligible Medicaid members keep the coverage they qualify for, one text at a time.</div></a>
     <a href="/vlap" class="vrl-item"><div class="vrl-item-title">VLAP, the language engine</div><div class="vrl-item-desc">Our own model, our own weights. A named signal with the exact words behind it.</div></a>
   </div>
@@ -1497,7 +1505,7 @@
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -1528,7 +1536,6 @@
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -1632,6 +1639,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

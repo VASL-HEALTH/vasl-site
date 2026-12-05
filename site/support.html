@@ -556,23 +556,37 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -581,18 +595,32 @@
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -702,7 +730,7 @@
     <a href="/help/compliance" class="category-item reveal d2">
       <div class="cat-label">06</div>
       <div class="cat-name">Compliance & Privacy</div>
-      <p class="cat-desc">HIPAA compliance, WCAG accessibility, BAA execution, and privacy policy.</p>
+      <p class="cat-desc">HIPAA, WCAG accessibility, BAA execution, and privacy policy.</p>
       <div class="cat-count">7 articles</div>
     </a>
   </div>
@@ -738,7 +766,7 @@
       </div>
       <div class="article-body">
         <div class="article-title">Understanding VLAP, The Vasl Language Analysis Platform</div>
-        <div class="article-desc">How VLAP flags 55 signals across seven dimensions and surfaces interpretive context to licensed clinicians. What it does, what it doesn't do, and who sees its output.</div>
+        <div class="article-desc">How VLAP surfaces signals from a 55-signal taxonomy across seven dimensions and surfaces interpretive context to licensed clinicians. What it does, what it doesn't do, and who sees its output.</div>
       </div>
       <div class="article-arrow">&rarr;</div>
     </a>
@@ -785,7 +813,7 @@
         <span class="article-time">7 min read</span>
       </div>
       <div class="article-body">
-        <div class="article-title">HIPAA Compliance, Technical Safeguards and BAA Execution</div>
+        <div class="article-title">HIPAA, Technical Safeguards and BAA Execution</div>
         <div class="article-desc">How Vasl Health implements HIPAA technical safeguards across all platform components. Covers PHI handling, the in-memory VLAP processing architecture, BAA requirements, and audit logging.</div>
       </div>
       <div class="article-arrow">&rarr;</div>
@@ -811,7 +839,7 @@
   <div class="faq-list">
     <div class="faq-item reveal">
       <div class="faq-q">How does VLAP differ from other mental health AI platforms?</div>
-      <p class="faq-a">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It flags 55 signals across seven dimensions, each with the words behind it, and surfaces that context to licensed clinicians before sessions, not to members, not to administrators. Standard platforms apply general sentiment models to diverse populations. VLAP was built from inside the communities it reads.</p>
+      <p class="faq-a">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. It surfaces signals from a 55-signal taxonomy across seven dimensions, each with the words behind it, and surfaces that context to licensed clinicians before sessions, not to members, not to administrators. Standard platforms apply general sentiment models to diverse populations. VLAP was built from inside the communities it reads.</p>
       <span class="faq-tag">VLAP, Vasl Language Analysis Platform</span>
     </div>
 
@@ -823,7 +851,7 @@
 
     <div class="faq-item reveal">
       <div class="faq-q">What are the system requirements for using Vasl Health?</div>
-      <p class="faq-a">Vasl Health is a web-based platform that runs in any modern browser, Chrome, Firefox, Safari, or Edge, with no software installation required. We recommend a stable internet connection. For clinicians viewing VLAP signal data, we recommend a device with a screen wide enough to use the two-column session context view comfortably, a tablet in landscape or a laptop minimum.</p>
+      <p class="faq-a">Vasl Health is a web-based platform that runs in any modern browser, Chrome, Firefox, Safari, or Edge, with no software installation required. We recommend a stable internet connection. For clinicians viewing VLAP signal data, we recommend a device with a screen wide enough to use the two-column session context view comfortably, a tablet held horizontally or a laptop minimum.</p>
     </div>
 
     <div class="faq-item reveal">
@@ -850,7 +878,7 @@
 
     <div class="faq-item reveal">
       <div class="faq-q">How does the crisis response protocol work?</div>
-      <p class="faq-a">When VLAP detects signals or signal combinations that meet High-risk escalation criteria under VLAP's escalation rules, those signals are surfaced to Vasl's licensed clinical supervisor team for human review, with a 90-minute response SLA. A licensed clinician reviews the signal context and determines the appropriate response. No automated action is taken by the platform. For members in acute crisis, the 988 Suicide and Crisis Lifeline is integrated and directly accessible. Human clinical staff initiate all crisis responses, the platform identifies and surfaces, humans decide and act.</p>
+      <p class="faq-a">When VLAP surfaces signals or signal combinations that meet High-risk escalation criteria under VLAP's escalation rules, those signals are surfaced to Vasl's licensed clinical supervisor team for human review, with a 90-minute response SLA. A licensed clinician reviews the signal context and determines the appropriate response. No automated action is taken by the platform. For members in acute crisis, the 988 Suicide and Crisis Lifeline is integrated and directly accessible. Human clinical staff initiate all crisis responses, the platform identifies and surfaces, humans decide and act.</p>
       <span class="faq-tag">Human-in-the-loop &middot; 988 Integration</span>
     </div>
   </div>
@@ -901,7 +929,7 @@
           <div class="ch-label">Clinical Urgent</div>
           <div class="ch-right">
             <div class="ch-title">For urgent clinical situations</div>
-            <div class="ch-detail">Mark email subject: URGENT, CLINICAL. Same-day response guaranteed.</div>
+            <div class="ch-detail">Mark email subject: URGENT, CLINICAL.</div>
             <a href="mailto:clinical@gotovasl.com?subject=URGENT CLINICAL" class="ch-link">clinical@gotovasl.com</a>
           </div>
         </div>
@@ -1002,7 +1030,7 @@
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -1033,7 +1061,6 @@
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -1228,6 +1255,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

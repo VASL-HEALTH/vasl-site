@@ -487,23 +487,37 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about" class="is-active">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -512,18 +526,32 @@
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -608,7 +636,7 @@
       <p class="person-bio">Rodney Bell is the Co-Founder &amp; CEO of Vasl Health, a culturally intelligent behavioral health company that works with Medicaid plans and health systems to close the gap between underserved patients and the support systems that have historically failed them. Vasl Health was founded with a clear mission: to make mental-health support radically accessible, culturally grounded, and genuinely responsive to the lived experiences of BIPOC, LGBTQIA+, immigrant, rural, and first-generation patients and members.</p>
       <blockquote class="person-pull">
         <p>"I grew up watching people in my community communicate distress in ways the systems around them didn't recognize, not because the signals weren't there, but because they weren't culturally legible. In my work across health care, mental health, and community-based programs, I saw the same pattern repeat: Black, Brown, rural, immigrant, and multilingual patients were expressing early emotional shifts long before crisis, but systems weren't built to understand them.</p>
-        <p>I founded Vasl to change that. We've built VLAP, our own language model with our own weights. It flags 55 signals across seven dimensions with the words behind each, scores 0.83 against 0.65 for MIT's Suicide Risk Lexicon on suicide-attempt severity, and reaches 0.97 F1 on current or past substance use in clinical notes.</p>
+        <p>I founded Vasl to change that. We've built VLAP, our own language model with our own weights. It surfaces signals from a 55-signal taxonomy across seven dimensions with the words behind each, scores 0.83 against 0.65 for MIT's Suicide Risk Lexicon on suicide-attempt severity, and reaches 0.97 F1 on current or past substance use in clinical notes.</p>
         <p>My story is tied to this work. I've spent my career designing culturally grounded systems, building programs that honor the lived experiences of the people they serve, and translating community insight into scalable solutions. Vasl is the culmination of that journey, a platform built with and for the communities that shaped me."</p>
       </blockquote>
       <p class="person-bio">Before launching Vasl, Rodney served as Managing Principal at Anthem Capital Partners in Los Angeles and spent several years as an Investment Banker at UBS Securities in Boston. His work and insights have been featured in the Wall Street Journal and other national publications, and he has delivered keynote addresses at the Harvard-MIT Roundtable and the Southern California Venture Forum. Rodney studied at Harvard University and Howard University.</p>
@@ -768,7 +796,7 @@
       <em>these communities.</em>
     </h2>
     <p class="section-intro on-green reveal d2">
- The clinical leadership team does not provide therapy to Vasl members. They provide the clinical architecture, oversight, and expertise that makes every element of the platform clinically sound, from the VLAP signal taxonomy to the coaching training framework to the warm handoff protocol. Their decades of practice within the specific communities Vasl serves are what the platform's clinical credibility is built on.
+ The clinical leadership team does not provide therapy to Vasl members. They provide the clinical architecture, oversight, and expertise that makes every element of the platform clinically sound, from the VLAP signal taxonomy to the coaching development framework to the warm handoff protocol. Their decades of practice within the specific communities Vasl serves are what the platform's clinical credibility is built on.
  </p>
   </div>
 
@@ -787,7 +815,7 @@
 
     <div class="person-mid">
       <div class="person-section-label">Role at Vasl</div>
-      <p class="person-bio">Dr. Williams is the head of data science for VLAP v2. That means he owns the architecture that determines whether the model's clinical signal detection actually works in real clinical settings, in the messy reality of physician notes, billing data, and the gap between what gets documented and what a clinician actually sees.</p>
+      <p class="person-bio">Dr. Williams is the head of data science for VLAP v2. That means he owns the architecture that determines whether the model's clinical signal surfacing actually works in real clinical settings, in the messy reality of physician notes, billing data, and the gap between what gets documented and what a clinician actually sees.</p>
       <p class="person-bio">Dr. Williams came to Vasl from Fordham University, where he led data strategy and governance across the entire university system. Before that: a faculty line at Stony Brook leading research and advanced-data activities across health professions and medicine. Before that: fifteen years building digital health tools that touched 8M+ members, patient-reported outcome measures now used millions of times across 30+ states, data products that helped early-stage companies raise $15M+. He earned a PhD from Duke. A postdoctoral fellowship in pain genetics at Maryland. Ten years writing Python in production health systems.</p>
       <p class="person-bio">Dr. Williams matters to Vasl because he is a nurse-scientist who became a data expert. He didn't learn clinical work from papers. He learned it in hospitals, in research labs, in the conversations between data teams and the clinicians who have to live with what the models produce. He can smell when a result looks good on paper but breaks in practice.</p>
       <blockquote class="person-pull">"The validation you need isn't the one that gets published. It's the one that changes how a clinician sits with a young person who's struggling."</blockquote>
@@ -800,7 +828,7 @@
         <div class="pdi-value">PhD, Duke University, data science and research methodology</div>
       </div>
       <div class="person-detail-item">
-        <div class="pdi-label">Training</div>
+        <div class="pdi-label">Development</div>
         <div class="pdi-value">Postdoctoral fellowship, University of Maryland, pain genetics and clinical data analysis</div>
       </div>
       <div class="person-detail-item">
@@ -838,7 +866,7 @@
     <div class="person-mid">
       <div class="person-section-label">Clinical Role at Vasl</div>
       <p class="person-bio">As Chief Clinical Director, Dr. Johnson provides the evidence-based clinical framework that governs the Vasl platform's treatment model, ensuring every element, from the care sequencing to the VLAP signal taxonomy to the coaching intervention protocols, is grounded in validated clinical science. Her specialization in neuropsychology and cognitive behavioral therapy gives Vasl's model its clinical rigor.</p>
-      <p class="person-bio">Dr. Johnson's practice spans the full lifespan, individual sessions, group therapy, and comprehensive psychological assessment, across diverse populations. Her neuropsychological expertise is particularly relevant to how Vasl's platform understands the relationship between language, cognition, and emotional state: the clinical basis for why language-based signal detection is a valid proxy for behavioral health risk.</p>
+      <p class="person-bio">Dr. Johnson's practice spans the full lifespan, individual sessions, group therapy, and comprehensive psychological assessment, across diverse populations. Her neuropsychological expertise is particularly relevant to how Vasl's platform understands the relationship between language, cognition, and emotional state: the clinical basis for why language-based signal surfacing is a valid proxy for behavioral health risk.</p>
       <blockquote class="person-pull">"Evidence-based care and culturally responsive care are not in tension. The evidence is clear: culturally matched care produces better outcomes. Building that into the platform architecture is simply good clinical science."</blockquote>
     </div>
 
@@ -877,8 +905,8 @@
 
     <div class="person-mid">
       <div class="person-section-label">Clinical Role at Vasl</div>
-      <p class="person-bio">As Chief Medical Officer, Dr. Bruce provides the clinical authority and oversight framework for the Vasl platform, from the VLAP signal taxonomy design to the clinical escalation protocols to the coaching training standards. Her 30 years of practice specializing in culturally competent care for BIPOC and LGBTQ+ communities is the foundation on which Vasl's clinical model is built.</p>
-      <p class="person-bio">As founder of PBA Psychology Group, Dr. Bruce has spent decades developing clinical approaches to racial trauma, identity-based stress, and the specific distress presentations that standard clinical instruments consistently misread in communities of color. That body of practice is what makes the VLAP signal taxonomy clinically grounded in decades of direct clinical observation of exactly what the platform is built to detect.</p>
+      <p class="person-bio">As Chief Medical Officer, Dr. Bruce provides the clinical authority and oversight framework for the Vasl platform, from the VLAP signal taxonomy design to the clinical escalation protocols to the coaching development standards. Her 30 years of practice specializing in culturally competent care for BIPOC and LGBTQ+ communities is the foundation on which Vasl's clinical model is built.</p>
+      <p class="person-bio">As founder of PBA Psychology Group, Dr. Bruce has spent decades developing clinical approaches to racial trauma, identity-based stress, and the specific distress presentations that standard clinical instruments consistently misread in communities of color. That body of practice is what makes the VLAP signal taxonomy clinically grounded in decades of direct clinical observation of exactly what the platform is built to surface.</p>
       <blockquote class="person-pull">"The gap between what standard clinical tools measure and what BIPOC and LGBTQ+ youth are actually communicating is not a data problem. It's a presence problem. The tools were built by people who weren't in the room."</blockquote>
     </div>
 
@@ -898,7 +926,7 @@
       </div>
       <div class="person-detail-item">
         <div class="pdi-label">Role at Vasl</div>
-        <div class="pdi-value">Chief Medical Officer, clinical architecture, VLAP signal taxonomy oversight, clinical escalation protocol design, coaching training standards</div>
+        <div class="pdi-value">Chief Medical Officer, clinical architecture, VLAP signal taxonomy oversight, clinical escalation protocol design, coaching development standards</div>
       </div>
     </div>
   </div>
@@ -918,7 +946,7 @@
 
     <div class="person-mid">
       <div class="person-section-label">Clinical Role at Vasl</div>
-      <p class="person-bio">As Clinical Officer, Dr. Nishiyama provides clinical operational oversight, translating the platform's clinical architecture into the day-to-day protocols, training frameworks, and quality standards that govern how the Vasl care model functions in deployment. Her work bridges the gap between clinical theory and clinical practice at scale.</p>
+      <p class="person-bio">As Clinical Officer, Dr. Nishiyama provides clinical operational oversight, translating the platform's clinical architecture into the day-to-day protocols, development frameworks, and quality standards that govern how the Vasl care model functions in deployment. Her work bridges the gap between clinical theory and clinical practice at scale.</p>
       <p class="person-bio">Dr. Nishiyama's clinical practice focuses on trauma-informed care and anxiety disorders, with deep specialization in the specific presentations that diverse cultural backgrounds produce. Her work with immigrant and diaspora communities, where distress manifests through cultural norms around stoicism, family loyalty, and collectivist values rather than through the language of Western clinical instruments, has directly shaped the VLAP Cultural Context Modifier (CCM) signal dimension.</p>
       <blockquote class="person-pull">"The most important clinical skill is knowing what you're not hearing. For many of the youth Vasl serves, the real communication is in the frame around what they say, not in what they say directly."</blockquote>
     </div>
@@ -939,7 +967,7 @@
       </div>
       <div class="person-detail-item">
         <div class="pdi-label">Role at Vasl</div>
-        <div class="pdi-value">Clinical Officer, operational protocols, coaching training oversight, clinical quality standards, CCM signal dimension development</div>
+        <div class="pdi-value">Clinical Officer, operational protocols, coaching development oversight, clinical quality standards, CCM signal dimension development</div>
       </div>
     </div>
   </div>
@@ -996,7 +1024,7 @@
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -1027,7 +1055,6 @@
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -1130,6 +1157,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

@@ -171,23 +171,37 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about" class="is-active">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -196,18 +210,32 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -243,7 +271,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
   <div class="article-content ac">
 <p>&ldquo;Everything is fine now actually, I&rsquo;m so over it lol.&rdquo;</p>
 
-<p>Read that sentence the way a standard sentiment model reads it and you get a positive score. Read it after two weeks of the same member writing about not sleeping, not eating with their family, and not seeing the point of going to work, and it means something else. A sudden positive shift that follows sustained distress is one of the patterns clinicians are trained to take seriously. In VLAP&rsquo;s taxonomy it is HOP-07, a farewell and disengagement pattern. The &ldquo;lol&rdquo; is a distancing marker, not a laugh.</p>
+<p>Read that sentence the way a standard sentiment model reads it and you get a positive score. Read it after two weeks of the same member writing about not sleeping, not eating with their family, and not seeing the point of going to work, and it means something else. A sudden positive shift that follows sustained distress is one of the patterns clinicians are taught to take seriously. In VLAP&rsquo;s taxonomy it is HOP-07, a farewell and disengagement pattern. The &ldquo;lol&rdquo; is a distancing marker, not a laugh.</p>
 
 <p>Now imagine the generic model is wired to act on its own output. The member&rsquo;s status gets marked as improved. Their check-in cadence drops. The dashboard turns green. Nobody made a bad decision, because nobody made a decision at all. The software did, on a reading of the language that was wrong in exactly the direction that costs the most.</p>
 
@@ -257,9 +285,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 
 <p>A model that reads language and produces a score is a measuring instrument. A model that reads language, produces a score, and then sends a message, changes a care plan, or notifies a third party is an actor. The second kind of system inherits every blind spot of the first and adds consequences on top. When the blind spots fall on a specific population, the consequences do too.</p>
 
-<p>For Black, Latino, and LGBTQ+ patients, the blind spots are well documented. Roughly 23% of VLAP&rsquo;s training corpus would be processed as unknown tokens by a standard BERT-family model without our extended vocabulary. That is a quarter of the language that standard models are structurally unable to read. A member who writes &ldquo;been thinking about unaliving lately ngl&rdquo; is using a euphemism that online communities developed specifically to get past content filters. A generic model has never seen the word. It classifies the sentence as neutral or ambiguous and moves on.</p>
+<p>For Black, Latino, and LGBTQ+ patients, the blind spots are well documented. Roughly 23% of VLAP&rsquo;s development corpus would be processed as unknown tokens by a standard BERT-family model without our extended vocabulary. That is a quarter of the language that standard models are structurally unable to read. A member who writes &ldquo;been thinking about unaliving lately ngl&rdquo; is using a euphemism that online communities developed specifically to get past content filters. A generic model has never seen the word. It classifies the sentence as neutral or ambiguous and moves on.</p>
 
-<p>Pre-disclosure minimization works the same way. &ldquo;It&rsquo;s not that deep but lowkey been struggling since the new job started&rdquo; opens with a hedge. Generic models weight the hedge and lower the concern. In the communities we work with, that hedge is often the sign that a real disclosure is coming, because help-seeking carries stigma and people test the ground before they step on it. VLAP is trained to read the minimization as the signal, not as evidence against one.</p>
+<p>Pre-disclosure minimization works the same way. &ldquo;It&rsquo;s not that deep but lowkey been struggling since the new job started&rdquo; opens with a hedge. Generic models weight the hedge and lower the concern. In the communities we work with, that hedge is often the sign that a real disclosure is coming, because help-seeking carries stigma and people test the ground before they step on it. VLAP is built to read the minimization as the signal, not as evidence against one.</p>
 
 <p>Put those gaps together with automation and you get a predictable failure. The system under-reads distress in exactly the populations where the risk is climbing. Black youth suicide rose 29.4% between 2018 and 2023 while white youth suicide fell 14.8%.<sup>1</sup> A model that misses a quarter of the language, then acts confidently on its under-reading, widens that gap. Or it over-reads cultural expression as pathology and escalates a patient to an employer or a relative for talking the way their friends talk. Both failures are worse when no human stands between the model and the outcome.</p>
 
@@ -308,19 +336,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 
 <p>On suicide-attempt severity, VLAP scores 0.83 ROC-AUC against 0.65 for MIT&rsquo;s Suicide Risk Lexicon, on the same corpus and the same split. Sensitivity is the share of real high-distress signals the model surfaces when they are present. We tuned for it on purpose. In the self-harm and hopelessness categories, and for the signal combinations that trigger high-risk review, we accept more false positives in exchange for fewer missed crisis signals.</p>
 
-<p>That tradeoff is only responsible because a clinician sits at the end of it. A false positive that lands in front of a trained reviewer costs a few minutes of their attention. They read the context, recognize that &ldquo;I&rsquo;m dead tired&rdquo; was about a double shift, and move on. The same false positive wired to an automated action costs the member something: an unwanted phone call, a referral they did not need, a flag in a record, a reason not to write honestly next time. Remove the human and you have to tune the model the other way to avoid those harms. Tune it the other way and you miss more of the signals that matter most.</p>
+<p>That tradeoff is only responsible because a clinician sits at the end of it. A false positive that lands in front of a skilled reviewer costs a few minutes of their attention. They read the context, recognize that &ldquo;I&rsquo;m dead tired&rdquo; was about a double shift, and move on. The same false positive wired to an automated action costs the member something: an unwanted phone call, a referral they did not need, a flag in a record, a reason not to write honestly next time. Remove the human and you have to tune the model the other way to avoid those harms. Tune it the other way and you miss more of the signals that matter most.</p>
 
 <p>So the clinician is not a safety disclaimer bolted onto a model that would otherwise run on its own. The clinician is what makes the model&rsquo;s best setting usable. We could only build for sensitivity because we were never going to let the output act alone.</p>
 
 <p>The same logic applies to bias. False-positive and false-negative rates are tracked by demographic subgroup in every inference batch, and a model version must meet minimum parity thresholds across Black, Latino, LGBTQ+, first-generation, and limited-English-proficiency subgroups before it is deployed. If a systematic disparity shows up, it does not go into a quarterly report. It triggers a mandatory model review that suspends the affected signal category. We treat that as an operational gate, not a metric. But no gate catches everything, and the clinician reading a profile is the last place a cultural misreading can be stopped before it reaches a patient. Every signal profile carries cultural interpretation notes for that reason. The model&rsquo;s job is to translate. The clinician&rsquo;s job is to judge whether the translation fits the person in front of them.</p>
 
-<p>None of this makes the work easier for us. A fully automated product would be cheaper to run, simpler to sell, and easier to scale on a slide. It would also put a model trained on community language in the position of making clinical calls about the community it learned from, with nobody accountable for the call. We were not willing to build that, and I do not think the Medicaid plans, health systems, and members we work with would accept it if they saw it clearly.</p>
+<p>None of this makes the work easier for us. A fully automated product would be cheaper to run, simpler to sell, and easier to scale on a slide. It would also put a model built on community language in the position of making clinical calls about the community it learned from, with nobody accountable for the call. We were not willing to build that, and I do not think the Medicaid plans, health systems, and members we work with would accept it if they saw it clearly.</p>
 
 <p>What we built instead is narrower and, I think, more useful. VLAP reads the language standard tools were never designed to read, translates it into context a clinician can use, and hands it to that clinician with the reasoning attached. It flags. It does not decide.</p>
 
 <p>That is the line, and we do not plan to move it. No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. The pipeline will keep ending where it ends now: with a licensed clinician, the full context, and a decision that belongs to them.</p>
 
-<p style="font-size:13px;font-family:var(--mono);color:var(--dust);margin-top:8px;">1, CDC, MMWR 74(35);550 to 553, &ldquo;Differences in Suicide Rates by Race, Ethnicity and Age Group, 2018 to 2023&rdquo; (Sept. 2025). VLAP results are from held-out test data, same corpus, same split; see <a href="/clinical-outcomes">Clinical Outcomes</a>.</p>
+<p style="font-size:13px;font-family:var(--mono);color:var(--dust);margin-top:8px;">1, CDC, MMWR 74(35);550 to 553, &ldquo;Differences in Suicide Rates by Race, Ethnicity and Age Group, 2018 to 2023&rdquo; (Sept. 2025). VLAP results are from held-out test data, same corpus, same split; see <a href="/research">Research</a>.</p>
 
   </div>
   <aside class="article-sidebar">
@@ -363,7 +391,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
   <div class="vrl-head">Related Reading</div>
   <div class="vrl-grid">
     <a href="/ai-model" class="vrl-item"><div class="vrl-item-title">the seven-step pipeline</div><div class="vrl-item-desc">Consent gate, PII removal, signal profile, and the human review step where every VLAP pipeline ends.</div></a>
-    <a href="/health-systems" class="vrl-item"><div class="vrl-item-title">VLAP as decision support</div><div class="vrl-item-desc">How health systems deploy the same clinician-only governance inside existing EHR workflows.</div></a>
+    <a href="/solutions#health-systems" class="vrl-item"><div class="vrl-item-title">VLAP as decision support</div><div class="vrl-item-desc">How health systems deploy the same clinician-only governance inside existing EHR workflows.</div></a>
   </div>
 </div>
 <!-- /LINKS:VASL -->
@@ -383,7 +411,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -414,7 +442,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 <script>
@@ -503,6 +530,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

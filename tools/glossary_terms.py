@@ -15,7 +15,7 @@ TERMS = [
     ("AAVE", "aave",
      "African American Vernacular English, a rule-governed dialect of English with its own "
      "grammar, phonology, and vocabulary, spoken by many Black Americans alongside or instead of "
-     "Mainstream American English. Standard clinical language models are trained almost entirely "
+     "Mainstream American English. Standard clinical language models are built almost entirely "
      "on Mainstream American English, so they systematically misread AAVE, not because the "
      "dialect is imprecise, but because the model was never taught it."),
     ("Behavioral health equity", "behavioral-health-equity",
@@ -33,7 +33,7 @@ TERMS = [
      "Words or phrases a community develops, often deliberately, to communicate sensitive meaning "
      "without triggering automated moderation or drawing unwanted attention. “Unaliving” "
      "is the most widely cited example. Coded language evolves continuously, which is why a "
-     "one-time vocabulary update can't keep a detection system current."),
+     "one-time vocabulary update can't keep a surfacing system current."),
     ("Crisis support", "crisis-support",
      "The highest-acuity layer of a behavioral health system, activated when a member may be at "
      "imminent risk. Vasl surfaces signals that may warrant crisis support to a human, a coach, "
@@ -42,7 +42,7 @@ TERMS = [
     ("Cultural humility", "cultural-humility",
      "An ongoing practice of self-reflection about one's own cultural assumptions, paired with "
      "genuine curiosity about someone else's, rather than a credential earned once. In clinical "
-     "training it's often contrasted with “cultural competence,” which can imply a fixed "
+     "education it’s often contrasted with “cultural competence,” which can imply a fixed "
      "body of knowledge is sufficient."),
     ("Cultural idioms of distress", "cultural-idioms-of-distress",
      "Culturally specific ways of expressing or experiencing psychological pain that don't map "
@@ -56,7 +56,7 @@ TERMS = [
      "The distinction matters because retrofitting tends to preserve the original model's blind "
      "spots."),
     ("Dialect bias", "dialect-bias",
-     "Systematic misreading of meaning, tone, or severity by a system trained primarily on one "
+     "Systematic misreading of meaning, tone, or severity by a system built primarily on one "
      "dialect when it encounters another. In clinical NLP, dialect bias can cause identical "
      "distress language to be scored differently depending on which dialect it's expressed in. "
      "See differential item functioning."),
@@ -75,8 +75,8 @@ TERMS = [
      "higher one, for example, from a peer community moderator to a coach, or from a coach to a "
      "licensed clinician, with clear criteria for when and how the handoff happens."),
     ("False negative", "false-negative",
-     "An instance where a detection system fails to flag a genuine signal of distress. In "
-     "screening and detection contexts, false negatives are generally treated as the more serious "
+     "An instance where a surfacing system fails to flag a genuine signal of distress. In "
+     "screening and surfacing contexts, false negatives are generally treated as the more serious "
      "error type, since they mean a person who needed support wasn't identified. Sensitivity is "
      "the metric most directly tied to minimizing false negatives."),
     ("FQHC", "fqhc",
@@ -119,8 +119,8 @@ TERMS = [
      "it over time. IET is a two-part measure precisely because starting treatment and remaining "
      "in it are different challenges with different drop-off points."),
     ("Large language model", "large-language-model",
-     "A machine learning model trained on large volumes of text to represent and generate "
-     "language. General-purpose large language models are trained predominantly on internet text "
+     "A machine learning model built on large volumes of text to represent and generate "
+     "language. General-purpose large language models are built predominantly on internet text "
      "that underrepresents culturally specific and dialect-marked language, the starting problem "
      "VLAP was built to address."),
     ("Linguistic masking", "linguistic-masking",
@@ -133,7 +133,7 @@ TERMS = [
      "health contexts, where the cost of misreading meaning is higher than in most other NLP "
      "applications."),
     ("Peer support specialist", "peer-support-specialist",
-     "A trained facilitator, often with lived experience relevant to the population served, who "
+     "A credentialed facilitator, often with lived experience relevant to the population served, who "
      "supports peer community spaces and provides connection that does not require licensure. "
      "Peer support sits at the access layer of a care continuum, the relationship that exists "
      "before a clinical need is identified."),
@@ -162,9 +162,9 @@ TERMS = [
      "over a defined period. Vasl reports 30-day retention because early disengagement is the "
      "point at which most behavioral health interventions lose their ability to help."),
     ("Sensitivity", "sensitivity",
-     "In detection and screening contexts, the proportion of true positive cases a system "
+     "In surfacing and screening contexts, the proportion of true positive cases a system "
      "correctly identifies, the inverse of the false negative rate. High sensitivity is "
-     "prioritized in early-detection contexts because the cost of missing a genuine signal "
+     "prioritized in early-surfacing contexts because the cost of missing a genuine signal "
      "generally outweighs the cost of a false alarm reviewed and dismissed by a human."),
     ("Teletherapy", "teletherapy",
      "Licensed mental health therapy delivered remotely, typically by video or phone, by a "

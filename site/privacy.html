@@ -150,23 +150,37 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -175,18 +189,32 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -270,9 +298,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 
       <div class="section-sub">Platform Improvement</div>
       <ul class="doc-ul">
-        <li class="doc-li">Enhance VLAP cultural responsiveness and signal detection accuracy</li>
+        <li class="doc-li">Enhance VLAP cultural responsiveness and signal surfacing accuracy</li>
         <li class="doc-li">Develop new features based on user needs</li>
-        <li class="doc-li">Improve crisis detection and clinical escalation capabilities</li>
+        <li class="doc-li">Improve crisis surfacing and clinical escalation capabilities</li>
         <li class="doc-li">Optimize platform performance and reliability</li>
       </ul>
 
@@ -295,14 +323,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
       <p class="doc-p">Strict role-based access controls govern who can access which data within the platform. VLAP signal data is accessible only to the assigned coach (simplified AI Client Insights summary) and assigned licensed clinician (full dimensional profile). Multi-factor authentication is required for all clinical staff accounts. Regular access reviews are conducted quarterly.</p>
 
       <div class="section-sub">Monitoring and Testing</div>
-      <p class="doc-p">24/7 security monitoring and intrusion detection are in place. Regular penetration testing, vulnerability assessments, and security audits are conducted by third-party security professionals. All results are reviewed by our security team and material findings are remediated within documented SLAs.</p>
+      <p class="doc-p">24/7 security monitoring and intrusion surfacing are in place. Regular penetration testing, vulnerability assessments, and security audits are conducted by third-party security professionals. All results are reviewed by our security team and material findings are remediated within documented SLAs.</p>
     </div>
 
     <div class="doc-section">
       <span class="section-anchor" id="compliance"></span>
       <h2 class="section-heading">4. Compliance Standards</h2>
 
-      <div class="section-sub">HIPAA Compliance</div>
+      <div class="section-sub">HIPAA</div>
       <p class="doc-p">Vasl operates under the HIPAA Privacy and Security Rules and signs a business associate agreement with every customer that shares protected health information. Business Associate Agreements (BAAs) are required for all healthcare partner deployments and available upon request. Protected Health Information (PHI) is handled according to HIPAA Privacy and Security Rule requirements. Audit logs and access controls meet HIPAA Security Rule technical safeguard requirements. VLAP's in-memory processing architecture is a HIPAA technical safeguard: verbatim member language is not retained after signal profile generation.</p>
 
       <div class="section-sub">FERPA Compliance</div>
@@ -316,7 +344,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
       <p class="doc-p">Vasl Health does not sell, rent, or trade personal information to third parties for marketing or commercial purposes. We may share information only in the following specific circumstances:</p>
 
       <div class="section-sub">Emergency Situations</div>
-      <p class="doc-p">If we detect imminent risk of harm through VLAP signal detection or direct member communication, our licensed clinical supervisor team initiates human review and may contact emergency services or designated contacts as required by law and our duty of care. Automated action is never taken in response to a clinical signal, human clinical judgment initiates every response.</p>
+      <p class="doc-p">If we surface imminent risk of harm through VLAP signal surfacing or direct member communication, our licensed clinical supervisor team initiates human review and may contact emergency services or designated contacts as required by law and our duty of care. Automated action is never taken in response to a clinical signal, human clinical judgment initiates every response.</p>
 
       <div class="section-sub">Service Providers</div>
       <p class="doc-p">Trusted vendors who help us operate our platform, including cloud hosting, payment processing, and customer support providers, operate under strict data protection agreements and are prohibited from using member data for any purpose other than providing services to Vasl Health.</p>
@@ -391,7 +419,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
       <span class="section-anchor" id="contact-privacy"></span>
       <h2 class="section-heading">10. Contact</h2>
       <p class="doc-p">For general privacy questions: <a href="mailto:privacy@gotovasl.com">privacy@gotovasl.com</a>response within 48 hours.</p>
-      <p class="doc-p">For HIPAA compliance questions: <a href="mailto:hipaa@gotovasl.com">hipaa@gotovasl.com</a></p>
+      <p class="doc-p">For HIPAA questions: <a href="mailto:hipaa@gotovasl.com">hipaa@gotovasl.com</a></p>
       <p class="doc-p">For FERPA compliance questions: <a href="mailto:ferpa@gotovasl.com">ferpa@gotovasl.com</a></p>
       <p class="doc-p">Vasl Health PBC is a Delaware Public Benefit Corporation.</p>
     </div>
@@ -415,7 +443,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -446,7 +474,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 <script>
@@ -535,6 +562,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

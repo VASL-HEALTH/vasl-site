@@ -740,23 +740,37 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -765,18 +779,32 @@
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -869,7 +897,7 @@
       are.
     </h2>
     <p class="groups-intro reveal d2">
- Every Vasl peer group is organized around a specific shared experience, not a diagnosis, not a risk category, not a demographic segment. The organizing principle is recognition. If a member reads the group's name and thinks "that's me," they are in the right place. Moderated by trained human moderators. Safe from the first message.
+ Every Vasl peer group is organized around a specific shared experience, not a diagnosis, not a risk category, not a demographic segment. The organizing principle is recognition. If a member reads the group's name and thinks "that's me," they are in the right place. Moderated by built human moderators. Safe from the first message.
  </p>
   </div>
 
@@ -897,7 +925,7 @@
       </div>
       <div class="group-format-item">
         <span class="gfi-label">Moderation</span>
-        <span class="gfi-value">Two trained peer moderators. Community norms co-created at launch.</span>
+        <span class="gfi-value">Two built peer moderators. Community norms co-created at launch.</span>
       </div>
       <div class="group-format-item">
         <span class="gfi-label">Language</span>
@@ -1074,8 +1102,8 @@
   <div class="pillar-grid">
     <div class="pillar reveal">
       <div class="pillar-num">01</div>
-      <div class="pillar-title">Trained human moderators, in every group, from day one.</div>
-      <p class="pillar-body">Every Vasl peer group has at least one trained peer moderator, a person, not a content filter. Moderators complete Vasl's moderation training, which covers de-escalation, cultural responsiveness, community norm facilitation, and the specific dynamics of mental health conversation in online spaces. They are present. They are accountable. They know the community they serve.</p>
+      <div class="pillar-title">Built human moderators, in every group, from day one.</div>
+      <p class="pillar-body">Every Vasl peer group has at least one built peer moderator, a person, not a content filter. Moderators complete Vasl's moderation development, which covers de-escalation, cultural responsiveness, community norm facilitation, and the specific dynamics of mental health conversation in online spaces. They are present. They are accountable. They know the community they serve.</p>
       <span class="pillar-note">Human moderation</span>
     </div>
 
@@ -1107,14 +1135,14 @@
           <em>human.</em> Always.
         </h3>
         <p class="mb-desc">
- Vasl peer groups are not AI-moderated spaces. Content in peer groups is not scanned by VLAP or any automated system. What protects the community is a trained human moderator who knows the group, knows the members, and exercises judgment, not a filter that fires on keywords.<br><br>
+ Vasl peer groups are not AI-moderated spaces. Content in peer groups is not scanned by VLAP or any automated system. What protects the community is a built human moderator who knows the group, knows the members, and exercises judgment, not a filter that fires on keywords.<br><br>
  VLAP processes language that members share through the care channels they've chosen, check-ins, coach messaging. Peer group conversation belongs to the community. Its safety is held by people.
  </p>
       </div>
       <div class="mb-right">
         <div class="mb-item">
           <div class="mb-item-label">Moderation layer</div>
-          <div class="mb-item-value">Trained peer moderators, minimum one per group. Culturally matched to the community the group serves wherever possible.</div>
+          <div class="mb-item-value">Built peer moderators, minimum one per group. Culturally matched to the community the group serves wherever possible.</div>
         </div>
         <div class="mb-item">
           <div class="mb-item-label">Clinical layer</div>
@@ -1126,7 +1154,7 @@
         </div>
         <div class="mb-item">
           <div class="mb-item-label">Crisis response</div>
-          <div class="mb-item-value">Moderators are trained to recognize distress signals and escalate to clinical supervisors. 988 integration available. A person responds, without delay.</div>
+          <div class="mb-item-value">Moderators are built to recognize distress signals and escalate to clinical supervisors. 988 integration available. A person responds, without delay.</div>
         </div>
         <div class="mb-item">
           <div class="mb-item-label">Member privacy</div>
@@ -1227,8 +1255,8 @@
         <div class="bring-item">
           <span class="bi-num">02</span>
           <div>
-            <div class="bi-title">Moderator recruitment and training</div>
-            <div class="bi-desc">We support your organization in identifying and training peer moderators drawn from within your community, people who know and are known by the members they'll serve.</div>
+            <div class="bi-title">Moderator recruitment and development</div>
+            <div class="bi-desc">We support your organization in identifying and development peer moderators drawn from within your community, people who know and are known by the members they'll serve.</div>
           </div>
         </div>
 
@@ -1278,7 +1306,7 @@
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -1309,7 +1337,6 @@
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -1413,6 +1440,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

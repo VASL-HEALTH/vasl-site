@@ -33,7 +33,13 @@
 // TWO COPIES, KEPT IDENTICAL. The function is Terraform-managed in
 // VASL-PLATFORM infra/aws/static-sites/functions/viewer-request.js. This file
 // is the source of record for the site repo; they must match byte for byte.
-var RETIRED = {};
+var RETIRED = {
+  '/for-schools': '/',
+  '/school-mental-health-rfp': '/',
+  '/clinical-outcomes': '/research',
+  '/health-systems': '/solutions#health-systems',
+  '/blog/what-a-suicide-risk-word-list-cant-hear': '/research'
+};
 
 // Carry the query string across a redirect, so /support?subject=Pricing keeps
 // its subject when it lands on /contact. A viewer-request function gets the

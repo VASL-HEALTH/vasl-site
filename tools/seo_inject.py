@@ -57,8 +57,8 @@ NOINDEX = {
 # ~150 chars, buyer-facing, no diagnostic claims.
 MISSING_DESC = {
     "ai-model.html": (
-        "VLAP is the language model behind Vasl, trained on how Black, Latino, "
-        "and first-generation patients actually describe distress. Detection, not diagnosis."
+        "VLAP is the language model behind Vasl, built on how Black, Latino, "
+        "and first-generation patients actually describe distress. Surfacing, not diagnosis."
     ),
     "platform.html": (
         "Vasl Bridge, Vasl Keep and VLAP for Medicaid plans and health systems: daily check-ins, "
@@ -82,7 +82,6 @@ POST_DATES = {
     # article:author, the BlogPosting block and the BreadcrumbList, because every
     # one of those is gated on membership here. The two newest posts were absent,
     # so running this generator stripped all of it back off them.
-    "blog/what-a-suicide-risk-word-list-cant-hear.html": "2026-10-12",
     "blog-human-is-the-system.html": "2026-10-02",
     "blog-missing-infrastructure.html": "2026-09-08",
     "blog-healing-great-divide.html": "2026-05-01",

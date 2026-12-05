@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Standard clinical NLP misreads AAVE, rural speech and queer vernacular. VLAP is trained on them directly, with a community-annotated language library, 55 signals across seven dimensions and no diagnostic output.">
-<title>VLAP: AI Trained on How Patients Actually Speak</title>
+<meta name="description" content="Standard clinical NLP misreads AAVE, rural speech and queer vernacular. VLAP is built on them directly, with a community-annotated language library, a 55-signal taxonomy across seven dimensions and no diagnostic output.">
+<title>VLAP: AI Built on How Patients Actually Speak</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
 <!-- SEO:VASL -->
@@ -12,8 +12,8 @@
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
-<meta property="og:title" content="VLAP: AI Trained on How Patients Actually Speak">
-<meta property="og:description" content="Standard clinical NLP misreads AAVE, rural speech and queer vernacular. VLAP is trained on them directly, with a community-annotated language library, 55 signals across seven dimensions and no diagnostic output.">
+<meta property="og:title" content="VLAP: AI Built on How Patients Actually Speak">
+<meta property="og:description" content="Standard clinical NLP misreads AAVE, rural speech and queer vernacular. VLAP is built on them directly, with a community-annotated language library, a 55-signal taxonomy across seven dimensions and no diagnostic output.">
 <meta property="og:url" content="https://gotovasl.com/ai-model">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,8 @@
 <meta property="og:image:alt" content="Vasl Health, Language Is Care">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VLAP: AI Trained on How Patients Actually Speak">
-<meta name="twitter:description" content="Standard clinical NLP misreads AAVE, rural speech and queer vernacular. VLAP is trained on them directly, with a community-annotated language library, 55 signals across seven dimensions and no diagnostic output.">
+<meta name="twitter:title" content="VLAP: AI Built on How Patients Actually Speak">
+<meta name="twitter:description" content="Standard clinical NLP misreads AAVE, rural speech and queer vernacular. VLAP is built on them directly, with a community-annotated language library, a 55-signal taxonomy across seven dimensions and no diagnostic output.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -891,23 +891,37 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -916,18 +930,32 @@
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
@@ -940,19 +968,19 @@
     <span class="gap-kicker reveal">Chapter 01, The Gap</span>
     <h1 class="gap-headline reveal d1">
       Standard AI was<br>
-      trained on the<br>
+      built on the<br>
       wrong <em>language.</em><br>
       We fixed that.
     </h1>
     <p class="gap-body reveal d2">
- Every major NLP model in clinical use was trained predominantly on majority-White internet text. That corpus doesn't contain AAVE. It doesn't contain queer vernacular. It doesn't contain the coded language Black, Brown, LGBTQ+, rural and Medicaid members use to describe pain. The gap between what the model was trained on and who it's supposed to serve is not a fine-tuning problem. It's an architecture problem. VLAP, our clinical language model, a fine-tuned BERT-family transformer, is the answer.
+ Every major NLP model in clinical use was built predominantly on majority-White internet text. That corpus doesn't contain AAVE. It doesn't contain queer vernacular. It doesn't contain the coded language Black, Brown, LGBTQ+, rural and Medicaid members use to describe pain. The gap between what the model was built on and who it's supposed to serve is not a fine-tuning problem. It's an architecture problem. VLAP, our clinical language model, a fine-tuned BERT-family transformer, is the answer.
  </p>
     <div class="gap-actions reveal d3">
       <a href="#spec" class="btn-dark">Request Technical Spec</a>
       <a href="#model" class="btn-outline">See the model</a>
     </div>
     <p class="gap-body reveal d3" style="margin-top:16px;font-size:13px;">
-      This page covers the model at a glance. For the full architecture, training methodology, and security documentation, see the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
+      This page covers the model at a glance. For the full architecture, build methodology, and security documentation, see the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
     </p>
   </div>
 
@@ -960,7 +988,7 @@
     <div class="model-id">
       <div class="mid-label">Underlying Model Architecture</div>
       <div class="mid-name">VLAP</div>
-      <div class="mid-desc">A fine-tuned BERT-family transformer model trained on culturally-specific mental health language corpora drawn from Black, Latino, LGBTQ+, and Medicaid patients in urban and rural communities. The foundational layer of the Vasl Language Analysis Platform.</div>
+      <div class="mid-desc">A fine-tuned BERT-family transformer model built on culturally-specific mental health language corpora drawn from Black, Latino, LGBTQ+, and Medicaid patients in urban and rural communities. The foundational layer of the Vasl Language Analysis Platform.</div>
     </div>
 
     <div class="model-stats">
@@ -991,23 +1019,23 @@
     <div class="model-left">
       <h2 class="model-headline reveal d1">
         Not fine-tuned<br>on culture.<br>
-        <em>Trained from<br>inside it.</em>
+        <em>Built from<br>inside it.</em>
       </h2>
       <p class="model-body reveal d2">
  No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. This is not a demographic filter applied to a standard model. The cultural specificity is in the weights.
  </p>
       <blockquote class="model-pull reveal d3">
-        "A model trained on the wrong language will always be measuring the wrong thing. No fine-tuning fixes a training set."
+        "A model built on the wrong language will always be measuring the wrong thing. No fine-tuning fixes a development set."
       </blockquote>
 
       <div class="training-block reveal d3">
-        <div class="tb-header">Training Corpus, VLAP V1</div>
+        <div class="tb-header">Development corpus, VLAP V1</div>
         <div class="tb-row">
           <div class="tb-label">Base architecture</div>
           <div class="tb-value">BERT-family transformer, fine-tuned on domain-specific corpora with culturally extended vocabulary layer</div>
         </div>
         <div class="tb-row">
-          <div class="tb-label">Training samples</div>
+          <div class="tb-label">Annotated samples</div>
           <div class="tb-value">Mental health language corpora drawn from Black, Latino, LGBTQ+, and Medicaid patients in urban and rural communities, curated, annotated, and reviewed by community-embedded clinical staff</div>
         </div>
         <div class="tb-row">
@@ -1016,7 +1044,7 @@
         </div>
         <div class="tb-row">
           <div class="tb-label">Annotation method</div>
-          <div class="tb-value">Signal labels assigned by licensed clinicians with cultural competency training, not crowdsourced, not automated. Inter-annotator agreement validated above clinical threshold before inclusion</div>
+          <div class="tb-value">Signal labels assigned by licensed clinicians with cultural competency education, not crowdsourced, not automated. Inter-annotator agreement validated above clinical threshold before inclusion</div>
         </div>
         <div class="tb-row">
           <div class="tb-label">Bias monitoring</div>
@@ -1079,7 +1107,7 @@
       <em>Zero diagnostic<br>outputs.</em>
     </h2>
     <p class="tax-intro reveal d2">
- The VLAP Distress Signal Taxonomy (v2.0) defines every signal VLAP is trained to detect. Each signal has a clinical definition and a community-language annotation. The rows below are examples. None produce a score or a diagnosis. All surface as interpretive context for a licensed clinician who decides what to do with them. Full clinical notes, escalation rules, and validation status for every signal are documented in the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
+ The VLAP Distress Signal Taxonomy (v2.0) defines every signal VLAP is built to surface. Each signal has a clinical definition and a community-language annotation. The rows below are examples. None produce a score or a diagnosis. All surface as interpretive context for a licensed clinician who decides what to do with them. Full clinical notes, escalation rules, and validation status for every signal are documented in the <a href="/technology" style="color:var(--clay);text-decoration:underline;">Technology deep-dive</a>.
     </p>
   </div>
 
@@ -1090,7 +1118,7 @@
       <div class="tax-name">Hopelessness & Futility</div>
     </div>
     <div class="tax-row-mid">
-      <p class="tax-desc">The Beck Hopelessness Scale and Columbia Suicide Severity Rating Scale both identify hopelessness as the strongest independent predictor of suicidal ideation. Generic NLP models perform adequately on Standard American English expressions of hopelessness (HOP-01). VLAP&rsquo;s differentiation is in detecting culturally coded and vernacular expressions of futility (HOP-02 through HOP-09) that generic models systematically misclassify as frustration or hyperbole.</p>
+      <p class="tax-desc">The Beck Hopelessness Scale and Columbia Suicide Severity Rating Scale both identify hopelessness as the strongest independent predictor of suicidal ideation. Generic NLP models perform adequately on Standard American English expressions of hopelessness (HOP-01). VLAP&rsquo;s differentiation is in surfacing culturally coded and vernacular expressions of futility (HOP-02 through HOP-09) that generic models systematically misclassify as frustration or hyperbole.</p>
       <div class="tax-signals">
         <div class="tax-signal"><span class="tax-signal-code">HOP-01</span><span class="tax-signal-desc">Explicit future negation (“there's no point anymore”)</span></div>
         <div class="tax-signal"><span class="tax-signal-code">HOP-02</span><span class="tax-signal-desc">Ambiguous future self-erasure (“I won't be here when that happens”)</span></div>
@@ -1155,7 +1183,7 @@
       <div class="tax-name">Minimization & Disclosure Suppression</div>
     </div>
     <div class="tax-row-mid">
-      <p class="tax-desc">CCM signals are the category most specific to Vasl&rsquo;s target population and most absent from generic NLP training data. They represent culturally conditioned patterns of downplaying distress before disclosing it, a documented phenomenon in Black, Latino, and LGBTQIA+ communities where mental health help-seeking carries stigma. Generic models classify CCM signals as low risk. VLAP treats them as pre-disclosure markers that warrant gentle engagement prompts and session logging.</p>
+      <p class="tax-desc">CCM signals are the category most specific to Vasl&rsquo;s target population and most absent from generic NLP source data. They represent culturally conditioned patterns of downplaying distress before disclosing it, a documented phenomenon in Black, Latino, and LGBTQIA+ communities where mental health help-seeking carries stigma. Generic models classify CCM signals as low risk. VLAP treats them as pre-disclosure markers that warrant gentle engagement prompts and session logging.</p>
       <div class="tax-signals">
         <div class="tax-signal"><span class="tax-signal-code">CCM-01</span><span class="tax-signal-desc">Classic minimization opener (“it's probably not a big deal but...”)</span></div>
         <div class="tax-signal"><span class="tax-signal-code">CCM-02</span><span class="tax-signal-desc">AAVE minimization constructions (“lowkey been struggling lately”)</span></div>
@@ -1289,7 +1317,7 @@
       <em>consistently misses.</em>
     </h2>
     <p class="catches-sub reveal d2">
- These aren't edge cases. They're the language of the communities VLAP was built to serve. Standard sentiment analysis fails on all four, not because of a tuning problem, but because the training data never contained them. Each example below is a composite drawn from real signal categories in the taxonomy.
+ These aren't edge cases. They're the language of the communities VLAP was built to serve. Standard sentiment analysis fails on all four, not because of a tuning problem, but because the source data never contained them. Each example below is a composite drawn from real signal categories in the taxonomy.
  </p>
   </div>
 
@@ -1323,7 +1351,7 @@
       <div class="sp-body">
         <div class="sp-label">Member utterance, composite</div>
         <div class="sp-utterance">"been thinking about unaliving lately ngl."</div>
-        <div class="sp-interp">"Unaliving" is an online-community euphemism for self-harm ideation, developed specifically to avoid content moderation filters. It is in the VLAP vocabulary. Standard NLP models have never encountered it. The token does not exist in their training data.</div>
+        <div class="sp-interp">"Unaliving" is an online-community euphemism for self-harm ideation, developed specifically to avoid content moderation filters. It is in the VLAP vocabulary. Standard NLP models have never encountered it. The token does not exist in their source data.</div>
         <div class="sp-standard">Standard NLP: unknown token, utterance classified as ambiguous or neutral.</div>
         <div class="sp-weight">
           <span class="sp-weight-label">Signal weight</span>
@@ -1417,8 +1445,8 @@
       <div class="pipe-dot"></div>
       <div class="pipe-step-num">Step 03, PII Removal</div>
       <div class="pipe-step-name">All identifying information is stripped before the model sees a single word.</div>
-      <p class="pipe-step-desc">Microsoft Presidio, an enterprise-grade PII detection and removal system, scrubs all personally identifiable information from the text before it reaches the inference layer. Names, locations, phone numbers, account references, and identifying context are removed. The model never processes a member's identity, only their language.</p>
-      <div class="pipe-step-tech">Microsoft Presidio &middot; Named entity recognition &middot; Regex + ML detection &middot; Output verified before passing</div>
+      <p class="pipe-step-desc">Microsoft Presidio, an enterprise-grade PII identification and removal system, scrubs all personally identifiable information from the text before it reaches the inference layer. Names, locations, phone numbers, account references, and identifying context are removed. The model never processes a member's identity, only their language.</p>
+      <div class="pipe-step-tech">Microsoft Presidio &middot; Named entity recognition &middot; Regex + ML surfacing &middot; Output verified before passing</div>
       <span class="pipe-step-tag">Identity-blind inference</span>
     </div>
 
@@ -1426,8 +1454,8 @@
       <div class="pipe-dot"></div>
       <div class="pipe-step-num">Step 04, Tokenization & Vocabulary Matching</div>
       <div class="pipe-step-name">The extended vocabulary layer activates, reading language that standard models cannot.</div>
-      <p class="pipe-step-desc">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. This is where standard NLP fails: it encounters tokens like "unaliving" or constructions like "can't keep doing this no more fr" and has no representation for them. VLAP has trained representations for all of them.</p>
-      <div class="pipe-step-tech">Extended BERT-family tokenizer &middot; Community-annotated language library &middot; Cultural register detection active</div>
+      <p class="pipe-step-desc">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text. This is where standard NLP fails: it encounters tokens like "unaliving" or constructions like "can't keep doing this no more fr" and has no representation for them. VLAP has built representations for all of them.</p>
+      <div class="pipe-step-tech">Extended BERT-family tokenizer &middot; Community-annotated language library &middot; Cultural register surfacing active</div>
       <span class="pipe-step-tag">Cultural vocabulary</span>
     </div>
 
@@ -1435,7 +1463,7 @@
       <div class="pipe-dot"></div>
       <div class="pipe-step-num">Step 05, Inference</div>
       <div class="pipe-step-name">VLAP classifies signals across all clinical categories.</div>
-      <p class="pipe-step-desc">The model runs inference across the full VLAP Distress Signal Taxonomy, evaluating the input against all 55 signals across seven dimensions simultaneously. CCM modifiers adjust signal weights based on cultural register, minimization patterns, and code-switching context. VLAP produces signal scores for a clinician to review. It never diagnoses or labels patients.</p>
+      <p class="pipe-step-desc">The model runs inference across the full VLAP Distress Signal Taxonomy, evaluating the input against the 55-signal taxonomy across seven dimensions. CCM modifiers adjust signal weights based on cultural register, minimization patterns, and code-switching context. VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients.</p>
       <div class="pipe-step-tech">VLAP V1 &middot; CCM weighting active</div>
       <span class="pipe-step-tag">Non-diagnostic output</span>
     </div>
@@ -1474,7 +1502,7 @@
       <em>traded away.</em>
     </h2>
     <p class="principles-sub reveal d2">
- These are the non-negotiable constraints that governed every architectural decision in VLAP, from training data selection through deployment. If a design choice conflicted with any of these, the design changed. Not the principle.
+ These are the non-negotiable constraints that governed every architectural decision in VLAP, from source data selection through deployment. If a design choice conflicted with any of these, the design changed. Not the principle.
  </p>
   </div>
 
@@ -1571,10 +1599,10 @@
         </div>
 
         <div class="compliance-item">
-          <div class="ci-name">Not a Medical Device</div>
+          <div class="ci-name">Clinical Decision Support</div>
           <div class="ci-right">
             <div class="ci-title">Clinical decision support software. All outputs require clinician review before any action.</div>
-            <div class="ci-desc">VLAP is classified as clinical decision support software, not a medical device under current FDA guidance. All model outputs require licensed clinician review and determination before any clinical action is taken. The model does not diagnose, prescribe, or direct care.</div>
+            <div class="ci-desc">VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides. All model outputs require licensed clinician review and determination before any clinical action is taken. The model does not diagnose, prescribe, or direct care.</div>
           </div>
         </div>
       </div>
@@ -1597,7 +1625,7 @@
         decision <em>documented.</em>
       </h2>
       <p class="spec-body reveal d2">
-        The VLAP V1 Technical Specification covers model architecture, training data methodology, API contract, signal taxonomy definitions, bias monitoring protocols, and deployment acceptance criteria. It exists because any clinical partner deploying this platform deserves to understand exactly what they're deploying.
+        The VLAP V1 Technical Specification covers model architecture, source data methodology, API contract, signal taxonomy definitions, bias monitoring protocols, and deployment acceptance criteria. It exists because any clinical partner deploying this platform deserves to understand exactly what they're deploying.
       </p>
       <div class="spec-actions reveal d3">
         <a href="/contact?subject=VLAP Technical Spec Request" class="btn-light">Request Technical Spec</a>
@@ -1610,14 +1638,14 @@
         <div class="spec-toc-item">
           <span class="stoc-num">§01</span>
           <div>
-            <div class="stoc-title">Model Architecture & Base Training</div>
+            <div class="stoc-title">Model Architecture & Base build</div>
             <div class="stoc-pages">Pages 1 to 6 &middot; BERT-family architecture &middot; Fine-tuning methodology</div>
           </div>
         </div>
         <div class="spec-toc-item">
           <span class="stoc-num">§02</span>
           <div>
-            <div class="stoc-title">Training Corpus & Annotation Methodology</div>
+            <div class="stoc-title">Development corpus & Annotation Methodology</div>
             <div class="stoc-pages">Pages 7 to 12 &middot; Inter-annotator agreement &middot; Community review process</div>
           </div>
         </div>
@@ -1646,7 +1674,7 @@
           <span class="stoc-num">§06</span>
           <div>
             <div class="stoc-title">Deployment Acceptance Criteria & Clinical Onboarding</div>
-            <div class="stoc-pages">Pages 33 to 37 &middot; Partner requirements &middot; Clinical staff training &middot; Go-live criteria</div>
+            <div class="stoc-pages">Pages 33 to 37 &middot; Partner requirements &middot; Clinical staff education &middot; Go-live criteria</div>
           </div>
         </div>
       </div>
@@ -1696,7 +1724,7 @@
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -1727,7 +1755,6 @@
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -1849,6 +1876,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}

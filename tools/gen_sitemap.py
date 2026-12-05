@@ -28,7 +28,7 @@ OUT = SITE / "sitemap.xml"
 PRIORITY = {
     "index.html": ("1.0", "weekly"),
     "for-schools.html": ("0.9", "monthly"),
-    "health-systems.html": ("0.9", "monthly"),
+    "solutions.html": ("0.9", "monthly"),
     "for-organizations.html": ("0.9", "monthly"),
     "platform.html": ("0.9", "monthly"),
     "bridge.html": ("0.9", "monthly"),

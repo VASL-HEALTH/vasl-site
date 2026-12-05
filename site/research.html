@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on current or past substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta name="description" content="How Vasl measures VLAP: 0.97 F1 on current or past substance use in clinical notes, 0.83 on attempt severity against 0.65 for a published lexicon, and how we handle claims we cannot yet support.">
 <title>Research &amp; Evidence Base | Vasl Health</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
 <meta property="og:title" content="Research &amp; Evidence Base | Vasl Health">
-<meta property="og:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on current or past substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta property="og:description" content="How Vasl measures VLAP: 0.97 F1 on current or past substance use in clinical notes, 0.83 on attempt severity against 0.65 for a published lexicon, and how we handle claims we cannot yet support.">
 <meta property="og:url" content="https://gotovasl.com/research">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Research &amp; Evidence Base | Vasl Health">
-<meta name="twitter:description" content="How Vasl measures VLAP: 0.83 vs 0.65 against MIT's Suicide Risk Lexicon on suicide-attempt severity, 0.97 F1 on current or past substance use in clinical notes, and how we handle claims we cannot yet support.">
+<meta name="twitter:description" content="How Vasl measures VLAP: 0.97 F1 on current or past substance use in clinical notes, 0.83 on attempt severity against 0.65 for a published lexicon, and how we handle claims we cannot yet support.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -263,23 +263,37 @@ section{padding:130px var(--gutter);position:relative;}
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo-lockup.svg" alt="Vasl Health" width="160" height="40"></a>
   <ul class="nav-links">
-    <li><a href="/platform">Platform</a></li>
     <li><a href="/vlap">VLAP</a></li>
+    <li><a href="/platform">Platform</a></li>
     <li class="vh-sol">
       <button type="button" class="vh-sol-btn" id="vh-sol-btn" aria-expanded="false" aria-controls="vh-sol-menu">Solutions<svg class="vh-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.2"></path></svg></button>
       <span class="vh-sol-bridge" aria-hidden="true"></span>
       <div class="vh-sol-menu" id="vh-sol-menu" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
       </div>
     </li>
+    <li><a href="/research" class="is-active">Research</a></li>
     <li><a href="/about">About</a></li>
   </ul>
   <button class="ham-btn" id="ham-btn" aria-label="Menu" aria-expanded="false" aria-controls="vh-sheet">
     <span></span><span></span><span></span>
   </button>
-  <a href="/contact" class="nav-cta">Talk to Us</a>
+  <a href="/contact" class="nav-cta">Talk to us</a>
 </nav>
 
 <div class="vh-sheet" id="vh-sheet" hidden>
@@ -288,33 +302,47 @@ section{padding:130px var(--gutter);position:relative;}
     <button type="button" class="vh-close" id="vh-close" aria-label="Close menu"><span></span><span></span></button>
   </div>
   <div class="vh-sheet-body">
-    <a href="/platform">Platform</a>
     <a href="/vlap">VLAP</a>
+    <a href="/platform">Platform</a>
     <button type="button" class="vh-sheet-sol" aria-expanded="false" aria-controls="vh-sheet-sub">Solutions<svg class="vh-chev" width="14" height="14" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1"></path></svg></button>
     <div class="vh-sheet-sub" id="vh-sheet-sub" hidden>
-        <a href="/health-systems"><span class="vh-sm-name">Health Plans &amp; Systems</span><span class="vh-sm-line">VLAP inside the care you already deliver.</span></a>
-        <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span><span class="vh-sm-line">A text every day from emergency discharge to the first visit.</span></a>
-        <a href="/keep"><span class="vh-sm-name">Vasl Keep</span><span class="vh-sm-line">Eligible Medicaid members keep the coverage they qualify for.</span></a>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By customer</div>
+          <a href="/solutions#health-plans"><span class="vh-sm-name">Health plans</span></a>
+          <a href="/solutions#health-systems"><span class="vh-sm-name">Health systems</span></a>
+          <a href="/solutions#behavioral-health"><span class="vh-sm-name">Behavioral health &amp; SUD</span></a>
+          <a href="/solutions#care-management"><span class="vh-sm-name">Care management</span></a>
+          <a href="/solutions#technology-partners"><span class="vh-sm-name">Technology partners</span></a>
+        </div>
+        <div class="vh-sm-col">
+          <div class="vh-sm-group">By product</div>
+          <a href="/vlap#enterprise"><span class="vh-sm-name">VLAP Enterprise</span></a>
+          <a href="/vlap#api"><span class="vh-sm-name">VLAP API</span></a>
+          <a href="/bridge"><span class="vh-sm-name">Vasl Bridge</span></a>
+          <a href="/keep"><span class="vh-sm-name">Vasl Keep</span></a>
+          <a href="/platform"><span class="vh-sm-name">Vasl Platform</span></a>
+        </div>
     </div>
+    <a href="/research">Research</a>
     <a href="/about">About</a>
   </div>
   <div class="vh-sheet-foot">
-    <a href="/contact" class="vh-sheet-cta">Talk to Us</a>
+    <a href="/contact" class="vh-sheet-cta">Talk to us</a>
   </div>
 </div>
 
 <!-- HERO -->
 <section id="hero">
   <div>
-    <span class="hero-kicker reveal">Research & Clinical Validation</span>
+    <span class="hero-kicker reveal">Research</span>
     <h1 class="hero-headline reveal d1">
       Evidence in<br>
       progress. <em>Honest</em><br>
       about where we are.
     </h1>
-    <p class="hero-body reveal d2">Vasl&rsquo;s research asks how Black, Brown, LGBTQ+, rural and Medicaid patients describe distress in the words they actually use. It is early, and that is the honest description of where we are. We have two measured results on held-out test data: 0.83 vs 0.65 ROC-AUC against MIT&rsquo;s Suicide Risk Lexicon on suicide-attempt severity, and 0.97 F1 on current or past substance use in clinical notes. We have a clinical advisory relationship with Johns Hopkins. Peer-reviewed publication is in progress. That's what we know. It's enough to build on.</p>
+    <p class="hero-body reveal d2">Every number on this site comes from the scorecard below: held-out test data, a named comparator, the test set, its size and the interval. Current or past substance use in clinical notes scores 0.97 F1 against 0.83 for a keyword rule; social needs in hospital notes scores 0.83 on n2c2 2022. We have a clinical advisory relationship with Johns Hopkins. Peer-reviewed publication is in progress.</p>
     <div class="hero-actions reveal d3">
-      <a href="#active" class="btn-dark">Measured Results</a>
+      <a href="#scorecard" class="btn-dark">The scorecard</a>
       <a href="mailto:research@gotovasl.com" class="btn-ghost">Research inquiries</a>
     </div>
   </div>
@@ -324,8 +352,8 @@ section{padding:130px var(--gutter);position:relative;}
       <div class="ss-item">
         <span class="ss-status ss-active">Measured</span>
         <div class="ss-right">
-          <div class="ss-title">Suicide-Attempt Severity, VLAP vs MIT&rsquo;s Lexicon</div>
-          <div class="ss-desc">0.83 vs 0.65 ROC-AUC against MIT&rsquo;s Suicide Risk Lexicon. Same corpus, same split, held-out test.</div>
+          <div class="ss-title">Social Needs in Hospital Notes</div>
+          <div class="ss-desc">0.83 strict micro F1 on the n2c2 2022 benchmark, University of Washington notes.</div>
         </div>
       </div>
       <div class="ss-item">
@@ -354,13 +382,45 @@ section{padding:130px var(--gutter);position:relative;}
 </section>
 
 <!-- ACTIVE RESEARCH -->
+<style>
+#scorecard{padding:110px var(--gutter,5vw);border-top:1px solid rgba(28,28,28,.12);}
+.sc-inner{max-width:1280px;margin:0 auto;}
+.sc-headline{font-family:var(--serif,'Newsreader',Georgia,serif);font-weight:300;font-size:clamp(34px,4vw,52px);line-height:1.08;margin:14px 0 18px;color:var(--ink,#1C1C1C);}
+.sc-headline em{font-style:italic;color:var(--deep-green,#2D4A3E);}
+.sc-sub{font-size:17px;font-weight:300;line-height:1.65;max-width:760px;color:var(--ink-70,#3A3A3A);margin:0 0 36px;}
+.sc-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(28,28,28,.12);}
+.sc-table{border-collapse:collapse;width:100%;min-width:980px;font-size:14px;line-height:1.5;background:#fff;}
+.sc-table th{font-family:var(--mono,'IBM Plex Mono',monospace);font-size:10px;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:var(--clay,#B5651D);padding:14px 16px;border-bottom:1px solid rgba(28,28,28,.16);white-space:nowrap;}
+.sc-table td{padding:14px 16px;border-bottom:1px solid rgba(28,28,28,.08);vertical-align:top;color:var(--ink-70,#3A3A3A);font-weight:300;}
+.sc-table td:first-child{font-weight:500;color:var(--ink,#1C1C1C);}
+.sc-note{font-size:14px;font-weight:300;color:var(--ink-50,#6B6B6B);margin:16px 0 0;max-width:820px;line-height:1.6;}
+@media(max-width:780px){#scorecard{padding:72px var(--gutter,5vw);}}
+</style>
+<section id="scorecard">
+  <div class="sc-inner">
+    <div class="chapter-label reveal">Scorecard</div>
+    <h2 class="sc-headline reveal d1">Held-out benchmarks, <em>named comparators.</em></h2>
+    <p class="sc-sub reveal d2">One row per result. Served says whether production scores live text with that model today.</p>
+    <div class="sc-wrap reveal d2">
+    <table class="sc-table">
+      <thead><tr><th>Signal</th><th>Task</th><th>Test set</th><th>n</th><th>Comparator</th><th>Result</th><th>CI</th><th>Served</th></tr></thead>
+      <tbody>
+      <tr><td>Substance use</td><td>Current or past use, per note</td><td>n2c2 2022 SHAC test, University of Washington notes, held out</td><td>518</td><td>Keyword rule, 0.83</td><td>F1 0.97</td><td>0.96 to 0.99, per note</td><td>No</td></tr>
+      <tr><td>Social needs</td><td>Social determinants extraction</td><td>n2c2 2022 SHAC test, University of Washington notes</td><td>518</td><td>Official benchmark scorer</td><td>F1 0.83</td><td>Not computed</td><td>No</td></tr>
+      <tr><td>Social needs, unseen hospital</td><td>Unseen hospital, before tuning on its notes</td><td>n2c2 2022 subtask B, University of Washington notes</td><td>2,010</td><td>Official benchmark scorer</td><td>F1 0.67</td><td>Not computed</td><td>No</td></tr>
+      <tr><td>Suicide-attempt severity</td><td>Attempt vs other severity classes</td><td>RSD-15K fixed test split, adult posts</td><td>4,419</td><td>Suicide Risk Lexicon v1.0, 0.65; keyword rule, 0.56</td><td>ROC-AUC 0.83</td><td>0.79 to 0.86, per user</td><td>No</td></tr>
+      <tr><td>Suicide-attempt severity, short messages</td><td>Same task at text-message length</td><td>RSD-15K fixed test split, cut to 160 characters</td><td>2,842</td><td>Suicide Risk Lexicon v1.0, 0.60; keyword rule, 0.54</td><td>ROC-AUC 0.82</td><td>0.78 to 0.87, per user</td><td>No</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="sc-note">Intervals are 95% percentile bootstraps. Substance use intervals are per note because the notes carry no patient key; severity intervals are clustered by user.</p>
+  </div>
+</section>
+
 <section id="active">
   <div class="chapter-label reveal">Chapter 01, Measured Results</div>
   <div class="active-header">
-    <h2 class="active-headline reveal d1">
-      Two measured<br>
-      <em>results.</em>
-    </h2>
+    <h2 class="active-headline reveal d1">The results,<br><em>in detail.</em></h2>
     <p class="active-sub reveal d2">Both are measured, not projected. Each was scored on held-out test data against the reference a reviewer would choose, and each names its corpus, its split and what it was compared against. These two results underpin every VLAP accuracy claim on this site.</p>
   </div>
 
@@ -373,7 +433,7 @@ section{padding:130px var(--gutter);position:relative;}
     </div>
     <div class="sr-right">
       <div class="sr-title">Suicide-Attempt Severity, VLAP vs MIT&rsquo;s Suicide Risk Lexicon</div>
-      <p class="sr-desc">In 2026, MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, the field&rsquo;s reference standard for risk language. We measured VLAP against it, scoring both on the same corpus, the same split, the same way. VLAP reached 0.83 ROC-AUC on suicide-attempt severity. The lexicon reached 0.65. The first write-up is on our blog: <a href="/blog/what-a-suicide-risk-word-list-cant-hear" style="color:var(--deep-green);text-decoration:none;border-bottom:1px solid rgba(45,74,62,0.3)">what a suicide-risk word list can&rsquo;t hear</a>.</p>
+      <p class="sr-desc">In 2026, MIT&rsquo;s McGovern Institute, the Child Mind Institute and Crisis Text Line published the Suicide Risk Lexicon, the field&rsquo;s reference standard for risk language. We measured VLAP against it, scoring both on the same corpus, the same split, the same way. VLAP reached 0.83 ROC-AUC on suicide-attempt severity. The lexicon reached 0.65. The first write-up is on our blog: what a suicide-risk word list can&rsquo;t hear.</p>
       <div class="sr-details">
         <div class="srd-item">
           <div class="srd-label">Reference</div>
@@ -478,7 +538,7 @@ section{padding:130px var(--gutter);position:relative;}
       </div>
       <div class="fp-body">
         <div class="fp-relationship">Senior Medical Advisor, Clinical Validation Oversight</div>
-        <p class="fp-desc"><strong>Panagis Galiatsatos, MD, MHS</strong>, Assistant Professor of Medicine at Johns Hopkins University School of Medicine, serves as Vasl Health's Senior Medical Advisor. Dr. Galiatsatos provides clinical oversight on VLAP's signal detection methodology, accuracy validation approach, non-diagnostic output framing, and the clinical governance of the platform's care coordination model. Active involvement, not nominal affiliation.</p>
+        <p class="fp-desc"><strong>Panagis Galiatsatos, MD, MHS</strong>, Assistant Professor of Medicine at Johns Hopkins University School of Medicine, serves as Vasl Health's Senior Medical Advisor. Dr. Galiatsatos provides clinical oversight on VLAP's signal surfacing methodology, accuracy validation approach, non-diagnostic output framing, and the clinical governance of the platform's care coordination model. Active involvement, not nominal affiliation.</p>
       </div>
       <span class="fp-badge">Advisory</span>
     </div>
@@ -502,7 +562,7 @@ section{padding:130px var(--gutter);position:relative;}
     <div class="appr-item reveal d1">
       <div class="ai-num">02</div>
       <div class="ai-title">Community engagement is design, not consultation</div>
-      <p class="ai-body">The VLAP training corpus was built in partnership with the communities whose language it reads, not assembled from web-scraped data and checked with communities afterward. Vocabulary candidates were community-sourced. Annotation protocols were reviewed by clinicians with documented community competency. Research priorities are informed by community needs. This is the structural difference between studying a community and studying with it.</p>
+      <p class="ai-body">The VLAP development corpus was built in partnership with the communities whose language it reads, not assembled from web-scraped data and checked with communities afterward. Vocabulary candidates were community-sourced. Annotation protocols were reviewed by clinicians with documented community competency. Research priorities are informed by community needs. This is the structural difference between studying a community and studying with it.</p>
     </div>
     <div class="appr-item reveal">
       <div class="ai-num">03</div>
@@ -562,7 +622,7 @@ section{padding:130px var(--gutter);position:relative;}
       <div class="cr-item">
         <div class="cr-label">What We Bring</div>
         <div class="cr-title">Model, results, and community</div>
-        <p class="cr-body">VLAP, our own language model with our own weights, and its clinical signal taxonomy: 55 signals across seven dimensions (Taxonomy v2.0). Measured results on held-out clinical benchmarks. Community relationships built through years of co-design. Built on the HL7 FHIR R4 standard for EHR integration.</p>
+        <p class="cr-body">VLAP, our own language model with our own weights, and its clinical signal taxonomy: 55 signals across seven dimensions (Taxonomy v2.0). Measured results on held-out clinical benchmarks. Community relationships built through years of co-design. A FHIR R4 interface for your EHR workflow is available.</p>
       </div>
       <div class="cr-item">
         <div class="cr-label">What We're Looking For</div>
@@ -596,7 +656,6 @@ section{padding:130px var(--gutter);position:relative;}
 <div class="vrl-wrap">
   <div class="vrl-head">Related Reading</div>
   <div class="vrl-grid">
-    <a href="/clinical-outcomes" class="vrl-item"><div class="vrl-item-title">clinical outcomes data</div><div class="vrl-item-desc">The outcomes a pilot measures, and the methodology behind them.</div></a>
     <a href="/about" class="vrl-item"><div class="vrl-item-title">who reviews this research</div><div class="vrl-item-desc">The clinical governance structure that reviews every claim before it's published.</div></a>
   </div>
 </div>
@@ -617,7 +676,7 @@ section{padding:130px var(--gutter);position:relative;}
     </div>
     <div class="fs-col">
       <div class="fs-head">Solutions</div>
-      <a href="/health-systems">Health Plans &amp; Systems</a>
+      <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
@@ -648,7 +707,6 @@ section{padding:130px var(--gutter);position:relative;}
   </div>
   <div class="footer-bottom">
     <div class="footer-copy">&copy; 2026 Vasl Health PBC. All rights reserved.</div>
-    <div class="footer-contact">Vasl Health PBC &middot; 8 Market Place, Suite 300, Baltimore, MD 21202 &middot; <a href="mailto:support@gotovasl.com">support@gotovasl.com</a></div>
   </div>
 </footer>
 
@@ -751,6 +809,14 @@ body.vh-locked{overflow:hidden;}
 .ham-btn{display:none;flex-direction:column;gap:5px;background:none;border:none;
   cursor:pointer;padding:6px;margin-left:8px;}
 .ham-btn span{display:block;width:22px;height:1.5px;background:var(--ink,#1C1C1C);}
+.vh-sol-menu{width:560px;}
+.vh-sol-menu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;}
+.vh-sm-col{display:flex;flex-direction:column;}
+.vh-sm-col+.vh-sm-col{border-left:1px solid var(--rule,rgba(28,28,28,.12));}
+.vh-sm-group{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:11px;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6B6B6B);padding:18px 24px 6px;}
+.vh-sol-menu .vh-sm-name{font-size:18px;}
+.vh-sheet-sub .vh-sm-group{padding:16px 24px 4px;}
 @media(min-width:781px){.vh-sheet{display:none;}}
 @media(max-width:780px){
   .ham-btn{display:flex;}
