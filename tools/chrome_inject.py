@@ -42,6 +42,7 @@ SKIP = IGNORE | {"404.html"}
 # ---------------------------------------------------------------------------
 SOLUTION_GROUPS = [
     ("By customer", [
+        ("/solutions/medicaid", "Medicaid MCOs"),
         ("/solutions#health-plans", "Health plans"),
         ("/solutions#health-systems", "Health systems"),
         ("/solutions#behavioral-health", "Behavioral health &amp; SUD"),
@@ -65,6 +66,7 @@ FOOTER_COLS = [
         ("/platform", "Platform"),
         ("/vlap", "VLAP"),
         ("/technology", "Technology"),
+        ("/language", "Language"),
         # Points at the live VLAP taxonomy surface (vlap.gotovasl.com), not
         # the retired /demo.html hop. Same tab, deliberately: it is part of
         # the product story, not an outbound citation.
@@ -74,6 +76,10 @@ FOOTER_COLS = [
         ("/solutions", "Solutions"),
         ("/bridge", "Vasl Bridge"),
         ("/keep", "Vasl Keep"),
+        ("/programs", "Programs"),
+        ("/solutions/medicaid", "Medicaid MCOs"),
+        ("/solutions/health-systems", "Health systems"),
+        ("/partnerships", "Partnerships"),
         ("/contact?subject=Pricing", "Talk to us about pricing"),
     ]),
     ("Company", [
@@ -108,6 +114,7 @@ ACTIVE_PLATFORM = {"platform.html"}
 ACTIVE_VLAP = {"vlap.html"}
 ACTIVE_SOLUTIONS = {
     "solutions.html", "bridge.html", "keep.html", "for-organizations.html",
+    "programs.html", "partnerships.html", "solutions/medicaid.html", "solutions/health-systems.html",
 }
 ACTIVE_RESEARCH = {"research.html"}
 ACTIVE_ABOUT = {"about.html", "team.html", "blog.html"}
