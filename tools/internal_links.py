@@ -35,7 +35,7 @@ STYLE = """<style>
 .vrl-item:hover .vrl-item-title{color:var(--clay);}
 .vrl-item-desc{font-size:13px;font-weight:300;color:var(--ink-70);line-height:1.6;}
 .vrl-pair{display:flex;flex-direction:column;gap:14px;}
-.vrl-sub{align-self:flex-start;font-family:var(--mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--deep-green,#2D4A3E);text-decoration:none;padding-top:10px;border-top:1px solid var(--chalk);}
+.vrl-sub{align-self:flex-start;font-family:var(--mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--deep-green,#2d5f4f);text-decoration:none;padding-top:10px;border-top:1px solid var(--chalk);}
 .vrl-sub:hover{color:var(--ink);}
 @media(max-width:680px){.vrl-pair{gap:6px;}.vrl-sub{border-top:none;padding-top:0;min-height:44px;display:flex;align-items:center;}}
 </style>"""
