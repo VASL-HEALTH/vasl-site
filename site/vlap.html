@@ -1563,7 +1563,7 @@
     </h1>
 
     <p class="intro-body reveal d2">
- The Vasl Language Analysis Platform reads patient messages, check-ins and clinical notes and surfaces clinically relevant signals, with the exact sentence behind each one.
+ VLAP (Vasl Language Analysis Platform) reads patient messages, check-ins and clinical notes, and surfaces clinically relevant signals with the exact sentence behind each one.
  </p>
 
     <div class="intro-tag-row reveal d3">
@@ -1867,17 +1867,17 @@
      CHAPTER 03: THE FIVE DIMENSIONS
 ════════════════════════════════════ -->
 <section id="dimensions">
-  <div class="chapter-label reveal">Chapter 03, The Five Dimensions</div>
+  <div class="chapter-label reveal">Chapter 03, Five of the Seven Dimensions</div>
 
   <div class="dimensions-header">
     <h2 class="dimensions-headline reveal d1">
       Five ways<br>patients signal<br>what words<br><em>almost say.</em>
     </h2>
     <p class="dimensions-intro reveal d2">
- VLAP doesn't listen for clinical keywords. It listens for patterns, tonal, temporal, relational, and cultural, against a 55-signal taxonomy across seven dimensions that clinical instruments were never designed to read. The five dimensions below are illustrative, not exhaustive, each is a different way a patient tells the truth without using the language the system recognizes.
+ VLAP doesn't listen for clinical keywords. It listens for patterns, tonal, temporal, relational, and cultural, against a 55-signal taxonomy across seven dimensions that clinical instruments were never designed to read. The five shown below are illustrative, not exhaustive, each is a different way a patient tells the truth without using the language the system recognizes.
  </p>
     <p class="dimensions-note reveal d2">
-      The dimensions below illustrate how VLAP reads culturally specific distress. The complete taxonomy, 55 signals across seven dimensions, is documented in the <a href="/technology">Technology deep-dive</a>.
+      The seven dimensions: Substance use, Hopelessness, Isolation, Trauma, Minimization and disclosure suppression, Protective factor erosion, Self-harm. The five below illustrate how VLAP reads them in the words patients use. A separate model reads unmet social needs in clinical notes: housing, food and transportation. The complete taxonomy, 55 signals, is documented in the <a href="/technology">Technology deep-dive</a>.
     </p>
   </div>
 
@@ -1885,11 +1885,11 @@
   <div class="dimension-row reveal">
     <div class="dim-num-large">01</div>
     <div class="dim-left">
-      <div class="dim-name">Emotional Valence Shift</div>
+      <div class="dim-name">Minimization and Disclosure Suppression</div>
       <p class="dim-desc">
- Surfaces inversions, moments where the surface tone of an expression contradicts its emotional weight. People often communicate serious distress through affect that reads as light: humor, irony, exaggeration, or casual declaration. VLAP reads beneath the register.
+ Surfaces minimization and suppressed disclosure: moments where a patient downplays what they are carrying, or wraps serious distress in humor, irony, exaggeration or a casual declaration. VLAP reads beneath the register.
  </p>
-      <span class="dim-tag">Tonal Inversion Surfacing</span>
+      <span class="dim-tag">Minimization Surfacing</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -1912,15 +1912,15 @@
         </div>
         <div class="signal-example">
           <div class="signal-ex-label">Utterance</div>
-          <div class="signal-utterance">"It's giving unalive energy out here ngl."</div>
+          <div class="signal-utterance">"it's not that deep but lowkey been struggling since winter started."</div>
           <div class="signal-interpretation">
             <span class="signal-arrow">&rarr;</span>
-            <div class="signal-interp-text">Euphemistic framing of self-harm ideation using vernacular distancing. "Ngl" (not gonna lie) often signals a pivot toward honesty the speaker is testing.</div>
+            <div class="signal-interp-text">Pre-disclosure minimization. "It's not that deep but" is a hedge before authentic disclosure. Standard models reduce signal weight at the minimization phrase. VLAP increases it: the hedge is the signal.</div>
           </div>
           <div class="signal-tokens">
-            <span class="token-chip">giving</span>
-            <span class="token-chip">unalive</span>
-            <span class="token-chip">ngl</span>
+            <span class="token-chip">not that deep but</span>
+            <span class="token-chip">lowkey</span>
+            <span class="token-chip">since winter started</span>
           </div>
         </div>
       </div>
@@ -1931,7 +1931,7 @@
   <div class="dimension-row reveal">
     <div class="dim-num-large">02</div>
     <div class="dim-left">
-      <div class="dim-name">Social Withdrawal Markers</div>
+      <div class="dim-name">Isolation</div>
       <p class="dim-desc">
  Identifies linguistic patterns associated with voluntary disengagement from community, connection, and belonging. Withdrawal often precedes escalation but its language is coded, and frequently read as attitude rather than distress.
  </p>
@@ -1976,11 +1976,11 @@
   <div class="dimension-row reveal">
     <div class="dim-num-large">03</div>
     <div class="dim-left">
-      <div class="dim-name">Hypervigilance Signals</div>
+      <div class="dim-name">Trauma</div>
       <p class="dim-desc">
- Reads coded alertness language common in people navigating unsafe, unpredictable, or high-threat environments. Hypervigilance often presents as competence, not distress and gets read as maturity, independence, or toughness. VLAP flags the pattern beneath the posture.
+ Surfaces language shaped by trauma, including the coded alertness common in people living with unsafe, unpredictable or high-threat environments. A trauma response often presents as competence, not distress, and gets read as maturity, independence or toughness. VLAP flags the pattern beneath the posture.
  </p>
-      <span class="dim-tag">Environmental Threat Response</span>
+      <span class="dim-tag">Trauma Response Surfacing</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -2021,11 +2021,11 @@
   <div class="dimension-row reveal">
     <div class="dim-num-large">04</div>
     <div class="dim-left">
-      <div class="dim-name">Cultural Coping Idioms</div>
+      <div class="dim-name">Protective Factor Erosion</div>
       <p class="dim-desc">
- Recognizes humor, spiritual framing, deflection, and collective identity language as active coping strategies, not symptoms of avoidance or lack of insight. This dimension was built specifically to prevent the misreading of cultural resilience as clinical resistance.
+ Reads whether the things that protect a person, faith, culture, a trusted adult or a peer network among them, are still there or are being lost. A lost protective factor raises risk even when nothing else in the message sounds like distress. VLAP surfaces the loss for the clinician.
  </p>
-      <span class="dim-tag">Resilience vs. Avoidance Differentiation</span>
+      <span class="dim-tag">Protective Factor Loss</span>
     </div>
     <div class="dim-right">
       <div class="signal-panel">
@@ -2035,26 +2035,26 @@
         </div>
         <div class="signal-example">
           <div class="signal-ex-label">Utterance</div>
-          <div class="signal-utterance">"God got me. That's all I'm saying."</div>
+          <div class="signal-utterance">"Don't really pray anymore."</div>
           <div class="signal-interpretation">
             <span class="signal-arrow">&rarr;</span>
-            <div class="signal-interp-text">Spiritual coping as conversational closure. Can signal genuine faith-based resilience or a shutdown of further disclosure. Context and frequency across sessions is the differentiator.</div>
+            <div class="signal-interp-text">Loss of faith or a spiritual anchor. Where faith is a primary coping resource and social network, losing it removes both at once. Generic models do not read this as a clinical signal.</div>
           </div>
           <div class="signal-tokens">
-            <span class="token-chip">God got me</span>
-            <span class="token-chip">that's all I'm saying</span>
+            <span class="token-chip">don't really</span>
+            <span class="token-chip">pray anymore</span>
           </div>
         </div>
         <div class="signal-example">
           <div class="signal-ex-label">Utterance</div>
-          <div class="signal-utterance">"I'm built different. This ain't even a thing to me."</div>
+          <div class="signal-utterance">"I feel like I'm losing my culture."</div>
           <div class="signal-interpretation">
             <span class="signal-arrow">&rarr;</span>
-            <div class="signal-interp-text">Collective identity-based deflection. "Built different" is both a genuine cultural pride marker and a distress minimizer. VLAP reads both simultaneously, the clinician decides which is primary.</div>
+            <div class="signal-interp-text">Cultural disconnection. Strong cultural identity is a documented protective factor. When a patient describes it slipping away, VLAP surfaces the loss for the clinician.</div>
           </div>
           <div class="signal-tokens">
-            <span class="token-chip">built different</span>
-            <span class="token-chip">ain't even a thing</span>
+            <span class="token-chip">losing</span>
+            <span class="token-chip">my culture</span>
           </div>
         </div>
       </div>
@@ -2065,7 +2065,7 @@
   <div class="dimension-row reveal">
     <div class="dim-num-large">05</div>
     <div class="dim-left">
-      <div class="dim-name">Temporal Distress Framing</div>
+      <div class="dim-name">Hopelessness</div>
       <p class="dim-desc">
  Surfaces collapsed, fatalistic, or compressed future language, ways of speaking about time that signal a loss of forward imagination. This is one of VLAP's most clinically significant dimensions: the inability to envision a future is a well-documented precursor to crisis escalation, and it speaks in very specific vernacular.
  </p>
@@ -2366,6 +2366,7 @@
       <a href="/platform">Platform</a>
       <a href="/vlap">VLAP</a>
       <a href="/technology">Technology</a>
+      <a href="/language">Language</a>
       <a href="https://vlap.gotovasl.com/">Signal Taxonomy</a>
     </div>
     <div class="fs-col">
@@ -2373,6 +2374,10 @@
       <a href="/solutions">Solutions</a>
       <a href="/bridge">Vasl Bridge</a>
       <a href="/keep">Vasl Keep</a>
+      <a href="/programs">Programs</a>
+      <a href="/solutions/medicaid">Medicaid plans</a>
+      <a href="/solutions/health-systems">Health systems</a>
+      <a href="/partnerships">Partnerships</a>
       <a href="/contact?subject=Pricing">Talk to us about pricing</a>
     </div>
     <div class="fs-col">
