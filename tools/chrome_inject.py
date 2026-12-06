@@ -44,7 +44,7 @@ SOLUTION_GROUPS = [
     ("By customer", [
         ("/solutions/medicaid", "Medicaid MCOs"),
         ("/solutions#health-plans", "Health plans"),
-        ("/solutions#health-systems", "Health systems"),
+        ("/solutions/health-systems", "Health systems"),
         ("/solutions#behavioral-health", "Behavioral health &amp; SUD"),
         ("/solutions#care-management", "Care management"),
         ("/solutions#technology-partners", "Technology partners"),
@@ -55,6 +55,9 @@ SOLUTION_GROUPS = [
         ("/bridge", "Vasl Bridge"),
         ("/keep", "Vasl Keep"),
         ("/platform", "Vasl Platform"),
+        ("/programs", "Clinical programs"),
+        ("/language", "Language data"),
+        ("/partnerships", "Partnerships"),
     ]),
 ]
 
