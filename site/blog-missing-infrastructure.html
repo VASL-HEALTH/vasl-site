@@ -272,7 +272,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 <div class="article-body-wrap">
   <div class="article-content ac">
     
-<p>Black youth suicide rose 29.4% between 2018 and 2023. White youth suicide fell 14.8% over the same period.<sup>1</sup> Those two numbers sat next to each other in a CDC report, and the surfacing systems deployed in clinics, emergency departments and Medicaid plans during those five years were built and validated on everyone except the population where the rate was climbing fastest.</p>
+<p>Language-based depression models were over three times less predictive for Black users than for white users.<sup>1</sup> Only 31.2% of young people on Medicaid attend a follow-up within seven days of a mental health emergency visit. The surfacing systems deployed in clinics, emergency departments and Medicaid plans were built and validated on everyone except the people they were most likely to miss.</p>
 
 <p>The instinct is to call this an awareness problem, more education, better outreach, a poster in the counselor&rsquo;s office. It is not an awareness problem. Awareness does not change what a language model was built on. The gap is data, specifically a corpus pairing African American Language (AAL) with behavioral-health distress labels, annotated by people who speak the language and built to recognize clinical risk inside it. We looked for that corpus before we built one. It does not exist in any public repository. We checked systematically, not casually, searched the standard NLP dataset registries, the academic corpora indexed for clinical and social-science research, and the commercial vendors who license behavioral-health source data. Nothing pairs the two.</p>
 
@@ -299,14 +299,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 
 <p>Every module that gets added follows the same rule: VLAP surfaces distress signals for a clinician&rsquo;s independent review. It does not monitor continuously in the background, it does not escalate on its own, and it does not diagnose. A clinician reads what the model surfaces and decides what happens next. That constraint is the reason the taxonomy had to be built by clinicians in the first place, and the reason the corpus took as long as it did.</p>
 
-<p style="font-size:13px;font-family:var(--mono);color:var(--dust);margin-top:8px;">1, CDC, MMWR 74(35);550 to 553, &ldquo;Differences in Suicide Rates by Race, Ethnicity and Age Group, 2018 to 2023&rdquo; (Sept. 2025)</p>
+<p style="font-size:13px;font-family:var(--mono);color:var(--dust);margin-top:8px;">1, Rai et al., &ldquo;Key language markers of depression on social media depend on race,&rdquo; PNAS 121(14), March 2024. Follow-up rate: Hoffmann et al., Pediatrics, 2023</p>
 
   </div>
   <aside class="article-sidebar">
     <div class="as-section">
       <div class="as-label">Key Data Points</div>
-      <div class="as-stat"><div class="as-stat-num">+29.4%</div><div class="as-stat-label">Rise in Black youth (ages 10 to 24) suicide rate, 2018 to 2023</div><div class="as-stat-caveat">CDC, MMWR 74(35);550 to 553</div></div>
-<div class="as-stat"><div class="as-stat-num">&minus;14.8%</div><div class="as-stat-label">Change in white youth (ages 10 to 24) suicide rate over the same period</div><div class="as-stat-caveat">CDC, MMWR 74(35);550 to 553</div></div>
+      <div class="as-stat"><div class="as-stat-num">3&times;</div><div class="as-stat-label">Language-based depression models were over three times less predictive for Black users</div><div class="as-stat-caveat">Rai et al., PNAS, 2024</div></div>
+<div class="as-stat"><div class="as-stat-num">31.2%</div><div class="as-stat-label">Young people on Medicaid with a follow-up within seven days of a mental health emergency visit</div><div class="as-stat-caveat">Hoffmann et al., Pediatrics, 2023</div></div>
 <div class="as-stat"><div class="as-stat-num">55 / 7</div><div class="as-stat-label">VLAP signals across seven dimensions</div><div class="as-stat-caveat">Vasl taxonomy v2.0</div></div>
 
     </div>
@@ -325,7 +325,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
     <div class="cta-headline">See Vasl Health<br>in <em>action.</em></div>
     <p class="cta-body">Book a 45-minute call with an implementation lead. We come prepared with context specific to your organization and population.</p>
   </div>
-  <a href="/contact" class="cta-btn">Talk to us about a pilot &rarr;</a>
+  <a href="/contact" class="cta-btn">Discuss a partnership &rarr;</a>
 </div>
 
 <!-- LINKS:VASL -->
@@ -405,6 +405,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px var(--gutter);d
 </script>
 <style id="vasl-design-tokens">
 /* Site footer (same as every other page). */
+footer{display:block;}
 .footer-logo span{ color: var(--clay); font-style: italic; }
 .footer-nav a{ font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(250,250,248,0.32); text-decoration: none; transition: color 0.2s; }
 .footer-nav a:hover{ color: var(--warm-white); }
