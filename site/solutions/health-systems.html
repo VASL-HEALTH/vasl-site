@@ -76,7 +76,7 @@ section{padding:130px var(--gutter);position:relative;}
 .btn-ghost-light::after{content:'\2192';}
 
 /* HERO */
-#hero{padding-top:133px;padding-bottom:120px;background:var(--warm-white);border-bottom:1px solid var(--chalk);display:grid;grid-template-columns:1fr 1fr;gap:0 80px;align-items:start;}
+#hero{padding-top:133px;padding-bottom:72px;background:var(--warm-white);border-bottom:1px solid var(--chalk);display:grid;grid-template-columns:1fr 1fr;gap:0 80px;align-items:start;}
 .hero-kicker{font-family:var(--mono);font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--dust);margin-bottom:36px;display:block;}
 .hero-headline{font-family:var(--serif);font-size:clamp(42px,5vw,60px);font-weight:300;line-height:1.05;letter-spacing:-0.03em;color:var(--ink);margin-bottom:36px;}
 .hero-headline em{font-style:italic;color:var(--clay);}
@@ -278,9 +278,9 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
 <style>
 /* Solutions page: buyer rows and the pricing block. Tokens come from the page :root. */
 #hero{min-height:auto;}
-.sol-section{padding:96px var(--gutter,5vw);border-top:1px solid var(--rule,rgba(28,28,28,.12));}
+.sol-section{padding:56px var(--gutter,5vw);border-top:1px solid var(--rule,rgba(28,28,28,.12));}
 .sol-section:nth-of-type(even){background:var(--warm-white,#FAF7F2);}
-.sol-head{max-width:1200px;margin:0 auto 36px;}
+.sol-head{max-width:1200px;margin:0 auto 20px;}
 .sol-head h2{font-family:var(--serif,'Newsreader',Georgia,serif);font-weight:300;font-size:clamp(34px,4vw,52px);line-height:1.08;margin:12px 0 0;color:var(--ink,#1C1C1C);}
 .sol-head h2 em{font-style:italic;color:var(--deep-green,#2D4A3E);}
 .sol-rows{max-width:1200px;margin:0 auto;}
@@ -296,7 +296,7 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,247,242,0.08);pa
 .price-terms{font-family:var(--sans,'IBM Plex Sans',sans-serif);font-size:17px;font-weight:300;line-height:1.65;color:var(--ink-soft,#3A3A3A);margin:0;}
 .price-terms a{color:var(--deep-green,#2D4A3E);}
 @media(max-width:900px){
-  .sol-section{padding:64px var(--gutter,5vw);}
+  .sol-section{padding:40px var(--gutter,5vw);}
   .sol-row{grid-template-columns:1fr;gap:8px;padding:24px 0;}
   .price-grid{grid-template-columns:1fr;}
 }
@@ -693,5 +693,53 @@ body.vh-locked{overflow:hidden;}
 })();
 </script>
 <!-- /CHROME:VASL -->
+<style id="vasl-design-system">
+/* Vasl Health design system (November 2026): tokens.json and layout rules. */
+:root{
+  --paper:#f4f0e8;--ds-green:#2d5f4f;--ds-green-dark:#244c3f;--ds-clay:#a37346;--ds-gold:#d4a574;
+  --ds-sage:#8fae9f;--ds-rule:#c7bda9;--ds-ink:#332c26;--ds-muted:#6b6259;--ds-light:#d9d1c5;--ds-white:#fafaf8;
+  --warm-white:#f4f0e8;--parchment:#f4f0e8;--ink:#332c26;--deep-green:#2d5f4f;--clay:#a37346;--dust:#6b6259;--chalk:#c7bda9;
+  --rule:#c7bda9;--ink-soft:#332c26;
+}
+body{background:var(--paper);color:var(--ds-ink);}
+nav{background:rgba(244,240,232,0.94);}
+#hero{background:var(--paper);border-bottom:2px solid var(--ds-green);}
+.hero-headline{color:var(--ds-ink);}
+.hero-headline em{color:var(--ds-clay);}
+.hero-body{color:var(--ds-ink);font-weight:400;}
+.hr-label{font-family:var(--mono);color:var(--ds-muted);letter-spacing:.167em;display:flex;align-items:center;gap:8px;}
+.hr-label::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--ds-gold);flex:none;}
+.hr-text{color:var(--ds-ink);font-weight:400;}
+.hr-item{border-color:var(--ds-rule)!important;}
+/* Sections: paper, opened by a 2pt rule cycling green, clay, sage. */
+.sol-section{background:var(--paper)!important;border-top:2px solid var(--ds-green);}
+.sol-section:nth-of-type(3n+2){border-top-color:var(--ds-clay);}
+.sol-section:nth-of-type(3n+3){border-top-color:var(--ds-sage);}
+.chapter-label{color:var(--ds-muted);font-weight:400;letter-spacing:.167em;}
+.chapter-label::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--ds-gold);flex:none;}
+.chapter-label::after{display:none;}
+.sol-head h2{color:var(--ds-ink);}
+.sol-head h2 em{color:var(--ds-clay);}
+/* Rows as a table: green rule under the head, hairlines between rows. */
+.sol-rows{border-top:1.6px solid var(--ds-green);}
+.sol-row{border-top:1px solid var(--ds-rule);}
+.sol-row:first-child{border-top:none;}
+.sol-row:last-child{border-bottom:1px solid var(--ds-rule);}
+.sol-buyer{color:var(--ds-ink);}
+.sol-products{font-family:var(--mono);font-weight:400;letter-spacing:.167em;color:var(--ds-clay);font-size:11px;}
+.sol-text{color:var(--ds-ink);font-weight:400;}
+/* No cards: prices sit on the page under a rule. */
+.price-card{background:transparent!important;border:none!important;border-top:2px solid var(--ds-green)!important;padding:24px 0 0!important;}
+.price-card:nth-child(2n){border-top-color:var(--ds-clay)!important;}
+.price-name{color:var(--ds-ink);}
+.price-who{color:var(--ds-muted);}
+.price-terms{color:var(--ds-ink);}
+/* Closing page: dark green, once. */
+#cta{background:var(--ds-green-dark);}
+.cta-headline{color:var(--ds-white);font-weight:400;}
+.cta-headline em{color:var(--ds-gold);}
+.cta-body{color:var(--ds-light);}
+.btn-dark{background:var(--ds-green);border-color:var(--ds-green);}
+</style>
 </body>
 </html>
