@@ -1852,17 +1852,33 @@
   <div class="lic-inner">
     <div class="chapter-label reveal">Licensing</div>
     <h2 class="lic-headline reveal d1">Two ways to <em>license VLAP.</em></h2>
-    <p class="lic-econ reveal d2">A $300,000 VLAP license pays for itself at 133 avoided boarding stays a year, one per 375 covered members.</p>
+    <p class="lic-econ reveal d2">VLAP runs on your own members&rsquo; text. Vasl owns the model and the weights, patient text stays in Vasl&rsquo;s AWS account and is never sent to an outside AI company, and every signal arrives with the sentence that produced it. The clinician decides every time.</p>
     <div class="lic-grid">
       <div class="lic-card reveal" id="enterprise">
         <p class="lic-name">VLAP Enterprise</p>
-        <p class="lic-who">Health plans, health systems, children&rsquo;s hospitals</p>
+        <p class="lic-who">Medicaid managed care organizations, health plans, health systems</p>
+        <p class="lic-who">What it reads</p>
+        <p class="lic-price">Care manager notes, member and portal messages, text message replies, intake and discharge notes. EHR text arrives through FHIR R4; anything else through the API.</p>
+        <p class="lic-who">What it surfaces</p>
+        <p class="lic-price">55 signals across seven dimensions: substance use, hopelessness, isolation, trauma, minimization and disclosure suppression, protective factor erosion and self-harm. A separate model reads unmet social needs in clinical notes: housing, food and transportation.</p>
+        <p class="lic-who">How your teams see it</p>
+        <p class="lic-price">A review queue for clinicians and care managers, each flag with the exact sentence behind it; an unflagged sample review, so reviewers see what VLAP passed over; population reporting; a fairness view by language group; and an audit log of every access. Flags can also go back into the EHR as FHIR Observation and Flag resources.</p>
+        <p class="lic-who">Measured</p>
+        <p class="lic-price">Current or past substance use in clinical notes labeled by human annotators: 0.97, against 0.83 for a keyword rule. Social needs in hospital notes: 0.83 F1 (n2c2 2022).</p>
+        <p class="lic-who">Pricing</p>
         <p class="lic-price">$300,000 a year minimum for up to 50,000 members, then $0.50 per covered member per month, 5% annual escalator.</p>
-        <a href="/contact?subject=VLAP Enterprise" class="lic-cta">Talk to us about VLAP Enterprise</a>
+        <a href="/contact?subject=VLAP Enterprise" class="lic-cta">Request a VLAP Enterprise briefing</a>
       </div>
       <div class="lic-card reveal d1" id="api">
         <p class="lic-name">VLAP API</p>
-        <p class="lic-who">EHR and clinical software companies, teletherapy platforms, crisis support organizations</p>
+        <p class="lic-who">Clinical software, teletherapy and crisis support organizations</p>
+        <p class="lic-who">What it does</p>
+        <p class="lic-price">Send patient text, get signals back with the sentence behind each one. Documented REST endpoints and a FHIR R4 interface, so VLAP sits inside your product rather than beside it.</p>
+        <p class="lic-who">Built for</p>
+        <p class="lic-price">Electronic health record and clinical software companies, teletherapy platforms and crisis support organizations that want language intelligence their own users can act on.</p>
+        <p class="lic-who">Same engine</p>
+        <p class="lic-price">The same model, the same 55 signals and the same evidence trail as VLAP Enterprise. Patient text is never sent to an outside AI company.</p>
+        <p class="lic-who">Pricing</p>
         <p class="lic-price">$50,000 a year minimum.</p>
         <a href="/contact?subject=VLAP API" class="lic-cta">Talk to us about the VLAP API</a>
       </div>
@@ -2691,5 +2707,6 @@ body.vh-locked{overflow:hidden;}
 })();
 </script>
 <!-- /CHROME:VASL -->
+<style id="vlap-licensing-tight">#licensing{padding:64px var(--gutter,5vw)!important;}.lic-econ{margin-bottom:32px!important;}.lic-card .lic-who{margin:18px 0 6px!important;}.lic-card .lic-who:first-of-type{margin-top:0!important;}.lic-card .lic-price{margin:0 0 4px!important;font-size:16px!important;}.lic-card .lic-cta{display:inline-block;margin-top:18px;}</style>
 </body>
 </html>
