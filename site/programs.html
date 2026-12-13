@@ -326,11 +326,15 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,250,248,0.08);pa
     </div>
     <div class="hr-item">
       <div class="hr-label">Substance use</div>
-      <div class="hr-text">Use signal benchmarked (0.97 vs 0.83 keyword rule); other signals implemented</div>
+      <div class="hr-text">Use signal at 0.97 against 0.83 for a keyword rule. Other signals built.</div>
     </div>
     <div class="hr-item">
       <div class="hr-label">Co-occurring conditions</div>
       <div class="hr-text">Implemented</div>
+    </div>
+    <div class="hr-item">
+      <div class="hr-label">Social needs</div>
+      <div class="hr-text">0.83 F1 on the n2c2 2022 benchmark</div>
     </div>
   </div>
 </section>
@@ -344,22 +348,66 @@ footer{background:var(--charcoal);border-top:1px solid rgba(250,250,248,0.08);pa
     <div class="sol-row reveal">
       <div class="sol-buyer">Mental health</div>
       <div class="sol-products">Running on the platform</div>
-      <p class="sol-text">Hopelessness, isolation, trauma, minimization, protective factor erosion. Vasl Bridge after mental health emergency visits; coach, clinician, supervisor. FUM.</p>
+      <p class="sol-text">VLAP reads for hopelessness, isolation, trauma, minimization and the loss of protective factors. Vasl Bridge follows people after a mental health emergency visit, with a coach, a clinician and a supervisor. Measured by FUM.</p>
     </div>
     <div class="sol-row reveal">
       <div class="sol-buyer">Substance use</div>
-      <div class="sol-products">Use signal benchmarked (0.97 vs 0.83 keyword rule); other signals implemented</div>
-      <p class="sol-text">Current or past use; craving, withdrawal, treatment barriers, readiness, overdose language. Substance Use Recovery; Vasl Bridge after substance use emergency visits; peer recovery specialist, clinician, content reviewer. FUA, IET.</p>
+      <div class="sol-products">0.97 against 0.83 for a keyword rule</div>
+      <p class="sol-text">VLAP reads for current or past use, craving, withdrawal, treatment barriers, readiness and overdose. The Substance Use Recovery program, below, runs Vasl Bridge after a substance use emergency visit with a peer recovery specialist, a clinician and a content reviewer. Measured by FUA and IET.</p>
     </div>
     <div class="sol-row reveal">
       <div class="sol-buyer">Co-occurring conditions</div>
       <div class="sol-products">Implemented</div>
-      <p class="sol-text">Both programs on one record, each role limited by program and consent. Either workflow; both teams. FUM, FUA.</p>
+      <p class="sol-text">Both programs on one record, with each role limited by program and by the person's consent. Either workflow, both teams. Measured by FUM and FUA.</p>
     </div>
     <div class="sol-row reveal">
       <div class="sol-buyer">Social needs</div>
-      <div class="sol-products">Benchmarked (0.83 F1, n2c2 2022)</div>
-      <p class="sol-text">Housing, food and transportation needs in clinical notes. Care management; Vasl Keep barrier queue; navigator, care manager. Visit completion.</p>
+      <div class="sol-products">0.83 F1 on the n2c2 2022 benchmark</div>
+      <p class="sol-text">VLAP reads clinical notes for housing, food and transportation needs. Navigators and care managers work them from the Vasl Keep barrier queue. Measured by completed visits.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sol-section" id="substance-use-recovery">
+  <div class="sol-head">
+    <div class="chapter-label reveal">Substance Use Recovery</div>
+    <h2 class="reveal d1">Substance Use Recovery <em>program</em></h2>
+  </div>
+  <div class="sol-rows">
+    <div class="sol-row reveal">
+      <div class="sol-buyer">Who it serves</div>
+      <div class="sol-products">Adults 18 and older</div>
+      <p class="sol-text">People leaving an emergency department after an overdose or a substance use visit, and people in recovery who want support between visits.</p>
+    </div>
+    <div class="sol-row reveal">
+      <div class="sol-buyer">How it works</div>
+      <div class="sol-products">Vasl Bridge, powered by VLAP</div>
+      <p class="sol-text">A text from discharge, no app. The person opts in by replying YES. VLAP reads every reply for use, craving, withdrawal, overdose and treatment barriers, and the care team sees the sentence behind each flag.</p>
+    </div>
+    <div class="sol-row reveal">
+      <div class="sol-buyer">Who acts</div>
+      <div class="sol-products">Peer recovery specialist, navigator, clinician</div>
+      <p class="sol-text">A peer recovery specialist reaches out the same day. A navigator books the ride to the visit. A clinician reviews what VLAP flags and decides what happens next.</p>
+    </div>
+    <div class="sol-row reveal">
+      <div class="sol-buyer">Safety</div>
+      <div class="sol-products">Approved wording only</div>
+      <p class="sol-text">When someone writes about an overdose or danger, Bridge replies at once with 911, the SAMHSA National Helpline and naloxone guidance, using wording the organization has approved, and alerts the care team. The organization's care team owns the response.</p>
+    </div>
+    <div class="sol-row reveal">
+      <div class="sol-buyer">Goals</div>
+      <div class="sol-products">Chosen by the person</div>
+      <p class="sol-text">Harm reduction and abstinence are both supported. The person sets the goal, and the team works toward it.</p>
+    </div>
+    <div class="sol-row reveal">
+      <div class="sol-buyer">Measures</div>
+      <div class="sol-products">FUA, IET</div>
+      <p class="sol-text">Follow-up within 7 and 30 days of an emergency visit for substance use, and initiation and engagement in treatment.</p>
+    </div>
+    <div class="sol-row reveal">
+      <div class="sol-buyer">See it</div>
+      <div class="sol-products"><a href="https://demo.gotovasl.com/substance-use" style="color:var(--deep-green,#2d5f4f);">Walk through Darnell's first week</a></div>
+      <p class="sol-text">The text after discharge, the peer who reaches out, the ride to his visit.</p>
     </div>
   </div>
 </section>
