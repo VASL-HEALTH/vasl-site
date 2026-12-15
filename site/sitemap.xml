@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://gotovasl.com/bridge</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,13 +20,13 @@
   </url>
   <url>
     <loc>https://gotovasl.com/platform</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://gotovasl.com/solutions</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -99,6 +99,12 @@
   <url>
     <loc>https://gotovasl.com/blog-missing-infrastructure</loc>
     <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gotovasl.com/blog-one-rule-two-calendars</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -230,7 +236,7 @@
   </url>
   <url>
     <loc>https://gotovasl.com/programs</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
