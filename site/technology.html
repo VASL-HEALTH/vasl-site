@@ -1126,48 +1126,96 @@
       Built for<br>
       <em>cultural fluency.</em>
     </h2>
-    <p class="arch-intro reveal d2">VLAP is our own language model, with our own weights, built on a purpose-built corpus of culturally specific behavioral health language. It reads the layered meaning in code-switching, minimization patterns, and culturally framed expressions, where individual words carry different weight depending on surrounding context. Patient text is read on Vasl infrastructure and never sent to an outside AI company.</p>
+    <p class="arch-intro reveal d2">VLAP&rsquo;s architecture is set out in U.S. provisional patent application 64/147,276, filed September 3, 2026. It runs from intake to a clinician&rsquo;s review in eleven parts. Each part below maps to the filed application.</p>
   </div>
 
   <div class="arch-layers reveal">
     <div class="arch-layer">
-      <div class="al-num">Foundation</div>
+      <div class="al-num">01</div>
       <div class="al-body">
-        <div class="al-title">Our Own Model, Our Own Weights</div>
-        <p class="al-desc">VLAP reads each message as a whole, so every word is weighed by what surrounds it. That matters for cultural signal surfacing: the meaning of "lowkey" depends entirely on what follows it, and the clinical significance of a minimization hedge ("it's not that deep but") only becomes clear in context of what comes after the conjunction.</p>
-        <div class="al-tech">Own model &middot; Own weights &middot; Behavioral health corpus</div>
+        <div class="al-title">One Intake for Every Kind of Text</div>
+        <p class="al-desc">Patient messages, clinical notes, discharge instructions and other clinical documentation are converted to a single internal representation. The kind of text is carried as metadata, not sent down a separate pipeline, so calibration and language-variety profiling work the same way on all of it. Text arrives through HL7 FHIR R4 or a Safe Harbor file transfer, or VLAP runs inside the data holder&rsquo;s own environment and no document leaves it.</p>
+        <div class="al-tech">HL7 FHIR R4 &middot; Safe Harbor transfer &middot; In-environment deployment</div>
       </div>
     </div>
     <div class="arch-layer">
-      <div class="al-num">Extension</div>
+      <div class="al-num">02</div>
       <div class="al-body">
-        <div class="al-title">Vocabulary Built With the Communities</div>
-        <p class="al-desc">No public clinical dataset captures how Black patients or Appalachian patients describe distress, substance use or the barriers to care. So we are building them. Vasl created the first community-annotated African American Language distress corpus, labeled by people who speak it. Appalachian is next. Our own model, our own weights, built on more than 120 million tokens of real first-person text.</p>
-        <div class="al-tech">Community-sourced &middot; Clinically reviewed &middot; Continuously updated</div>
+        <div class="al-title">A Language Model Vasl Built</div>
+        <p class="al-desc">VLAP is a DeBERTa-v3 transformer with an extended vocabulary and domain adaptation on more than 120 million tokens of real first-person text. Vasl owns the weights. Patient text is read on Vasl infrastructure and is never sent to an outside AI company.</p>
+        <div class="al-tech">DeBERTa-v3 &middot; 120M+ tokens &middot; Own model, own weights</div>
       </div>
     </div>
     <div class="arch-layer">
-      <div class="al-num">Development</div>
+      <div class="al-num">03</div>
       <div class="al-body">
-        <div class="al-title">Fine-Tuning on Culturally Specific Mental Health Corpus</div>
-        <p class="al-desc">VLAP was built on annotated language samples drawn from the communities it serves, specifically collected and clinically annotated mental health communication rather than web-scraped text. Each sample was labeled by licensed clinicians with community competency education against the VLAP taxonomy, now 55 signals across seven dimensions (Taxonomy v2.0). The fine-tuning process was conducted in multiple phases with inter-annotator agreement validation.</p>
-        <div class="al-tech">Multi-phase fine-tuning &middot; IAA validation across annotation cohort</div>
+        <div class="al-title">Language-Variety Profiling</div>
+        <p class="al-desc">For every document VLAP computes a continuous profile of the language varieties present, including African American English and regional varieties such as Appalachian English. The profile is computed from the text itself, never from recorded race, ethnicity or preferred language, and it stays continuous instead of being collapsed into a category.</p>
+        <div class="al-tech">Per document &middot; Continuous &middot; Independent of demographic fields</div>
       </div>
     </div>
     <div class="arch-layer">
-      <div class="al-num">Output</div>
+      <div class="al-num">04</div>
       <div class="al-body">
-        <div class="al-title">Named Signals, Non-Diagnostic Output Layer</div>
-        <p class="al-desc">The output layer generates named signals across the seven dimensions, each with the words behind it. VLAP produces signal scores for a clinician to review. It never makes a diagnosis or labels patients. The output shows which signal patterns are present, the exact words behind each, and cultural interpretation notes that help clinicians understand what the patterns typically indicate in the communities that produce them. VLAP is clinical decision support. It surfaces the language behind each signal, and the clinician decides.</p>
-        <div class="al-tech">Non-diagnostic &middot; Words behind every flag &middot; 55 signals, seven dimensions &middot; Clinician-facing</div>
+        <div class="al-title">Signal Classification With the Evidence Kept</div>
+        <p class="al-desc">Every signal in the VLAP Signal Taxonomy is scored, and VLAP keeps a reference to the verbatim span of text behind each flag. Each flag also records who the statement is about, whether it is current, past or hypothetical, whether it is affirmed or denied, and how certain it is.</p>
+        <div class="al-tech">55 signals &middot; Verbatim evidence span &middot; Four context attributes</div>
       </div>
     </div>
     <div class="arch-layer">
-      <div class="al-num">Processing</div>
+      <div class="al-num">05</div>
       <div class="al-body">
-        <div class="al-title">Read on Vasl Infrastructure, Never Sent Out</div>
-        <p class="al-desc">VLAP reads patient text on Vasl infrastructure. Patient text is never sent to an outside AI company. The output is a named signal with the words behind it, delivered only to the clinician and care team responsible for the patient. This architectural constraint is a HIPAA technical safeguard, not a configurable setting. It cannot be disabled by organizational administrators or overridden by clinical staff.</p>
-        <div class="al-tech">Vasl infrastructure &middot; No outside AI company &middot; HIPAA technical safeguard</div>
+        <div class="al-title">A Clinician-Adjudicated Vernacular Lexicon</div>
+        <p class="al-desc">The same expression can carry different weight in different registers, so a lexicon entry records its register and a severity weight conditioned on that register. An entry is admitted only after a licensed clinician adjudicates it. Every released lexicon version is frozen, and its identifier is recorded with every output produced under it.</p>
+        <div class="al-tech">Register-conditioned weights &middot; Clinician adjudication &middot; Immutable versions</div>
+      </div>
+    </div>
+    <div class="arch-layer">
+      <div class="al-num">06</div>
+      <div class="al-body">
+        <div class="al-title">The Patient&rsquo;s Own Baseline</div>
+        <p class="al-desc">VLAP reads against the person&rsquo;s own prior communication, not a population average. A switch between language varieties inside one message is handled by a single model with no language-specific routing, and the switch itself is treated as a possible sign of a change in emotional state.</p>
+        <div class="al-tech">Personal baseline &middot; Code-switching read, not routed</div>
+      </div>
+    </div>
+    <div class="arch-layer">
+      <div class="al-num">07</div>
+      <div class="al-body">
+        <div class="al-title">Calibration for Social Conditions</div>
+        <p class="al-desc">Raw model probabilities are recalibrated with documented social-needs features and the language-variety profile, including English proficiency, housing stability and food security. The calibration coefficients are frozen and versioned before evaluation, and the version is stored with every calibrated result.</p>
+        <div class="al-tech">Primary inventive element &middot; Frozen, versioned coefficients</div>
+      </div>
+    </div>
+    <div class="arch-layer">
+      <div class="al-num">08</div>
+      <div class="al-body">
+        <div class="al-title">Fairness Built Into the Parameters</div>
+        <p class="al-desc">Calibration is estimated under a constraint that caps the largest performance gap between any two defined patient subgroups. If no parameter set meets the cap, the coefficients are withheld from production. If production data later breaks the cap, they are withdrawn.</p>
+        <div class="al-tech">Parity-constrained estimation &middot; Withhold &middot; Withdraw</div>
+      </div>
+    </div>
+    <div class="arch-layer">
+      <div class="al-num">09</div>
+      <div class="al-body">
+        <div class="al-title">A Versioned Rule Engine for Combinations</div>
+        <p class="al-desc">Signals are evaluated against a versioned set of co-occurrence rules. Two signals that are each below threshold can together raise review priority, and a minimization signal raises priority when it appears beside a high-risk reference. Rules, not a single score, set the order of review.</p>
+        <div class="al-tech">Versioned rule set &middot; Co-occurrence &middot; Review priority</div>
+      </div>
+    </div>
+    <div class="arch-layer">
+      <div class="al-num">10</div>
+      <div class="al-body">
+        <div class="al-title">Credentialed Routing, No Autonomous Action</div>
+        <p class="al-desc">Only clinicians with verified, current, in-jurisdiction licensure see signals, scores and priority. Output is withheld from the patient, other patients, guardians and non-clinical staff, enforced at the data-access layer. VLAP routes to care navigation and never acts on its own. VLAP surfaces signals for a clinician&rsquo;s independent review. It never determines, diagnoses, decides, or escalates on its own.</p>
+        <div class="al-tech">Licensure-bound access &middot; Data-access enforcement &middot; Clinician decides</div>
+      </div>
+    </div>
+    <div class="arch-layer">
+      <div class="al-num">11</div>
+      <div class="al-body">
+        <div class="al-title">A Measurement Corpus Built to Standard</div>
+        <p class="al-desc">Annotators label every document before any model output exists and never see it. Estimation waits until each language stratum meets a pre-specified inter-annotator reliability threshold. Matched pairs that express identical content in different varieties are verified by a native speaker and by an annotator with sociolinguistic expertise.</p>
+        <div class="al-tech">Masked annotation &middot; Per-stratum reliability gate &middot; Content-matched pairs</div>
       </div>
     </div>
   </div>
@@ -1235,7 +1283,7 @@
       55 signals.<br>
       <em>Seven dimensions.</em>
     </h2>
-    <p class="tax-intro reveal d2">The VLAP Signal Taxonomy (v2.0) is the clinical reference document behind VLAP. It defines 55 linguistic, behavioral, and contextual signals across seven dimensions, from behavioral health risk to substance use and social needs. It serves as the model specification, the annotation codebook, and the signal-level evidence base for VLAP&rsquo;s NIMH SBIR Phase I application. The signals below are illustrative examples of how VLAP reads culturally specific distress, not the full taxonomy. The taxonomy is updated as language evolves and as clinical review proceeds.</p>
+    <p class="tax-intro reveal d2">The VLAP Signal Taxonomy (v2.0) is the clinical reference document behind VLAP. It defines 55 linguistic, behavioral, and contextual signals across seven dimensions, from behavioral health risk to substance use and social needs. It serves as the model specification, the annotation codebook, and the signal-level evidence base for VLAP&rsquo;s NIMH SBIR Phase I application. All eight substance use signals are shown in full below; the other six dimensions are shown by example. The taxonomy is updated as language evolves and as clinical review proceeds.</p>
   </div>
 
   <div class="tax-constraint reveal">
@@ -1243,7 +1291,110 @@
     <p>VLAP outputs are clinical decision support signals. No signal in this taxonomy, individually or in combination, triggers an automated clinical action. All VLAP outputs are reviewed by a licensed clinician, certified coach, or built care coordinator before any clinical response. <strong>VLAP flags; humans act.</strong></p>
   </div>
 
+  <div class="tax-constraint reveal">
+    <span class="tax-constraint-label">Four Context Attributes, on Every Signal in Every Dimension</span>
+    <p>Every flag records <strong>experiencer</strong> (the patient or another person), <strong>temporality</strong> (current, past or hypothetical), <strong>polarity</strong> (affirmed or denied) and <strong>certainty</strong> (certain or uncertain). That is how VLAP separates &ldquo;denies IV drug use&rdquo; and &ldquo;her brother overdosed&rdquo; from a patient&rsquo;s own current use.</p>
+  </div>
+
   <div class="cat-blocks">
+    <div class="cat-block reveal">
+      <div class="cat-head">
+        <div class="cat-code-col">
+          <div class="cat-code">SUD</div>
+          <div class="cat-signal-count">All 8 signals</div>
+        </div>
+        <div class="cat-main">
+          <div class="cat-name">Substance Use</div>
+          <p class="cat-basis">The eight substance use signals are clustered from the items of eleven validated screening and withdrawal instruments, including DSM-5, CRAFFT, BSTAD, DAST, AUDIT, CIWA-Ar and COWS. The instruments are already validated and already in use. What none of them does is recognize the construct when a patient says it in their own words. Each signal below sets the instrument&rsquo;s wording against how patients say it. Appalachian expressions come from peer-reviewed studies of people who use drugs in Cabell County, West Virginia; where no published source exists, the taxonomy records a gap rather than inventing a line.</p>
+        </div>
+      </div>
+      <div class="sig-grid">
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-01</span>
+            <span class="sig-label">Current use disclosure</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;I be smokin after work&rdquo;</div>
+          </div>
+          <p class="sig-note">BSTAD asks: in the past year, on how many days did you use marijuana? The patient answers with habitual aspect and no denominator. Current use on its own surfaces nothing: current use is not risk.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-02</span>
+            <span class="sig-label">Escalating use or tolerance</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;it don&rsquo;t even hit no more&rdquo;</div>
+          </div>
+          <p class="sig-note">DSM-5 asks whether you had to drink much more than you once did to get the effect you want. The patient says it with negative concord and aspectual &lsquo;no more&rsquo;.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-03</span>
+            <span class="sig-label">Craving or loss of control</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;i&rsquo;m fiending rn&rdquo;</div>
+          <div class="sig-ex">&ldquo;can&rsquo;t get shut of it&rdquo;</div>
+          </div>
+          <p class="sig-note">DSM-5 asks whether you wanted a drink so badly you couldn&rsquo;t think of anything else.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-04</span>
+            <span class="sig-label">Use to cope with distress</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;it be the only thing quiet my head down&rdquo;</div>
+          </div>
+          <p class="sig-note">CRAFFT&rsquo;s relax item is the only motive item in eleven instruments. Paired with any hopelessness signal, this goes to immediate review.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-05</span>
+            <span class="sig-label">Withdrawal</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;i&rsquo;m dopesick&rdquo;</div>
+          <div class="sig-ex">&ldquo;going through the sickness&rdquo;</div>
+          </div>
+          <p class="sig-note">CIWA-Ar and COWS measure pulse, pupils and gooseflesh in a room. One word from the patient carries the same construct. Paired with craving, this goes to clinical review, not coach review.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-06</span>
+            <span class="sig-label">Overdose risk or near miss</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;they had to hit me with the Narcan&rdquo;</div>
+          <div class="sig-ex">&ldquo;that batch was pressed&rdquo;</div>
+          </div>
+          <p class="sig-note">No instrument item exists. The vocabulary is newer than every instrument.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-07</span>
+            <span class="sig-label">Relapse after recovery</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;I had four months and I used on Friday&rdquo;</div>
+          </div>
+          <p class="sig-note">No instrument item exists; all eleven are cross-sectional. Paired with overdose language, this goes to immediate review: it is the tolerance-loss window.</p>
+        </div>
+        <div class="sig-card reveal">
+          <div class="sig-card-head">
+            <span class="sig-code">SUD-08</span>
+            <span class="sig-label">Recovery or treatment engagement erosion</span>
+          </div>
+          <div class="sig-examples">
+          <div class="sig-ex">&ldquo;kinda fell off&rdquo;</div>
+          </div>
+          <p class="sig-note">DAST asks only whether you have been in a treatment program, yes or no. The patient describes the transition, in the lowest-affect language in the taxonomy.</p>
+        </div>
+      </div>
+    </div>
+
     <div class="cat-block reveal">
       <div class="cat-head">
         <div class="cat-code-col">
