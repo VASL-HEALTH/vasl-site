@@ -815,7 +815,7 @@
       </div>
       <div class="article-body">
         <div class="article-title">HIPAA, Technical Safeguards and BAA Execution</div>
-        <div class="article-desc">How Vasl Health implements HIPAA technical safeguards across all platform components. Covers PHI handling, the in-memory VLAP processing architecture, BAA requirements, and audit logging.</div>
+        <div class="article-desc">How Vasl Health implements HIPAA technical safeguards across all platform components. Covers PHI handling, how VLAP reads and protects what members write, BAA requirements, and audit logging.</div>
       </div>
       <div class="article-arrow">&rarr;</div>
     </a>
@@ -868,7 +868,7 @@
 
     <div class="faq-item reveal">
       <div class="faq-q">How is member data protected and secured?</div>
-      <p class="faq-a">Vasl Health implements full HIPAA technical safeguards across all platform components. VLAP processes member language in-memory and does not store verbatim content after signal profile generation. Data is encrypted in transit and at rest. VLAP signal context is accessible only to the licensed clinician assigned to that member, not to coaches, org administrators, or Vasl team members outside the clinical supervisory function. BAA required for all organizational deployments. Individual member records are never shared with org administrators or staff under any circumstances.</p>
+      <p class="faq-a">Vasl Health implements full HIPAA technical safeguards across all platform components. What members write is kept, encrypted in transit and at rest, as part of the member's record, and is never sent to an outside AI company. The assigned clinician sees VLAP signals and the words behind them. A coach sees less unless the member's consent allows more. BAA required for all organizational deployments. Authorized administrators can open records only within their own organization, and every read is logged.</p>
       <span class="faq-tag">HIPAA &middot; BAA</span>
     </div>
 

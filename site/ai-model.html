@@ -1480,8 +1480,8 @@
       <div class="pipe-dot"></div>
       <div class="pipe-step-num">Step 06, Clinical Output Generation</div>
       <div class="pipe-step-name">Structured interpretive context is formatted for the clinician and only the clinician.</div>
-      <p class="pipe-step-desc">The dimensional signal profile is structured into an interpretive context package, signal codes, community-language annotations, confidence indicators, and session history context and delivered into the clinician's workflow. The raw text is discarded at this point. What the clinician receives is context, not content. The member's words do not persist in the system.</p>
-      <div class="pipe-step-tech">Delivered in the clinician&rsquo;s workflow &middot; Raw text discarded &middot; Signal profile retained for 90 days &middot; Audit log: 6 years</div>
+      <p class="pipe-step-desc">The dimensional signal profile is structured into an interpretive context package, signal codes, community-language annotations, confidence indicators, and session history context and delivered into the clinician's workflow. The clinician receives the signal and the exact words behind it, so every flag can be checked against what the member said.</p>
+      <div class="pipe-step-tech">Delivered in the clinician&rsquo;s workflow &middot; Exact words shown &middot; Encrypted at rest &middot; Audit log: 6 years</div>
       <span class="pipe-step-tag">Clinician-only delivery</span>
     </div>
 
@@ -1545,13 +1545,13 @@
   <div class="principle-row reveal">
     <div class="pr-num">03</div>
     <div class="pr-left">
-      <div class="pr-title">Zero raw text storage. The member's words don't live in the system.</div>
-      <p class="pr-body">Member language is processed in-memory through the VLAP pipeline and discarded at the point of clinical output generation. What persists is the dimensional signal profile, not the text that generated it. The member's words are not in a database. The meaning the model extracted from them is, in a de-identified form that serves only the care relationship it was created in.</p>
+      <div class="pr-title">The member's words stay with Vasl. No outside AI company sees them.</div>
+      <p class="pr-body">VLAP reads member language on Vasl's own infrastructure. What a member writes is kept, encrypted, as part of the member's record, so a clinician can see the words behind every signal. It never leaves Vasl's AWS account in identified form.</p>
     </div>
     <div class="pr-right">
       <div class="pr-technical">
         <div class="pr-tech-label">Technical Implementation</div>
-        <div class="pr-tech-text">In-memory processing pipeline. Raw text buffer cleared at Step 06 output generation. Signal profile retention: 90 days, tied to member care record. Audit log retention: 6 years per HIPAA requirement. No raw text in backup systems, model retraining pipelines, or analytics infrastructure.</div>
+        <div class="pr-tech-text">Encrypted in transit and at rest. Retention set by the partner organization's records policy. Audit log retention: 6 years. De-identified data and reviewer decisions improve VLAP unless the customer opts out.</div>
       </div>
     </div>
   </div>

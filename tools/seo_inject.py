@@ -47,7 +47,6 @@ NOINDEX = {
     "for-schools.html",
     "for-families.html",
     "school-mental-health-rfp.html",
-    "peer-groups.html",
     "terms.html",
     "privacy.html",
     "baa.html",
