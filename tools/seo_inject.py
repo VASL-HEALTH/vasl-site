@@ -47,7 +47,6 @@ NOINDEX = {
     "for-schools.html",
     "for-families.html",
     "school-mental-health-rfp.html",
-    "peer-groups.html",
     "terms.html",
     "privacy.html",
     "baa.html",
@@ -65,8 +64,8 @@ MISSING_DESC = {
         "culturally matched coaching, licensed therapy, and crisis support in one system."
     ),
     "peer-groups.html": (
-        "Moderated peer community groups where youth show up as themselves, the relationship "
-        "that exists before a crisis does, staffed by facilitators from their own communities."
+        "Patients leave the emergency department already in a support community. No app "
+        "to download, nothing to choose, and a care team that hears them."
     ),
     "vlap.html": (
         "VLAP is Vasl's language analysis layer: 47 culturally specific distress signals across "

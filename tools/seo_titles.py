@@ -41,9 +41,9 @@ REWRITES = {
     "vlap.html": (None, None),
     "ai-model.html": ('VLAP: AI Trained on How Patients Actually Speak', None),
     "peer-groups.html": (
-        "Moderated Peer Support Groups for Youth | Vasl Health",
-        "Facilitated peer groups where youth show up as themselves, the relationship "
-        "that exists before a crisis does, run by people from their own communities.",
+        "Support Communities From the Day of Discharge | Vasl Health",
+        "Patients leave the emergency department already in a support community. No app "
+        "to download, nothing to choose, and a care team that hears them.",
     ),
     "teletherapy.html": (
         "Warm Handoff to Culturally Matched Licensed Care | Vasl Health",
