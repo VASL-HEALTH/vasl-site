@@ -53,6 +53,7 @@ SOLUTION_GROUPS = [
         ("/vlap#enterprise", "VLAP Enterprise"),
         ("/vlap#api", "VLAP API"),
         ("/bridge", "Vasl Bridge"),
+        ("/peer-groups", "Support communities"),
         ("/keep", "Vasl Keep"),
         ("/platform", "Vasl Platform"),
         ("/programs", "Clinical programs"),
@@ -78,6 +79,7 @@ FOOTER_COLS = [
     ("Solutions", [
         ("/solutions", "Solutions"),
         ("/bridge", "Vasl Bridge"),
+        ("/peer-groups", "Support communities"),
         ("/keep", "Vasl Keep"),
         ("/programs", "Programs"),
         ("/solutions/medicaid", "Medicaid MCOs"),
