@@ -64,8 +64,8 @@ MISSING_DESC = {
         "culturally matched coaching, licensed therapy, and crisis support in one system."
     ),
     "peer-groups.html": (
-        "Patients leave the emergency department already in a support community. No app "
-        "to download, nothing to choose, and a care team that hears them."
+        "People leave the emergency department already in a support community. No app, "
+        "nothing to choose, and a care team that hears what they say."
     ),
     "vlap.html": (
         "VLAP is Vasl's language analysis layer: 47 culturally specific distress signals across "

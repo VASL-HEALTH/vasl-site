@@ -41,9 +41,9 @@ REWRITES = {
     "vlap.html": (None, None),
     "ai-model.html": ('VLAP: AI Trained on How Patients Actually Speak', None),
     "peer-groups.html": (
-        "Support Communities From the Day of Discharge | Vasl Health",
-        "Patients leave the emergency department already in a support community. No app "
-        "to download, nothing to choose, and a care team that hears them.",
+        "Nobody Rides Home Alone | Vasl Support Communities",
+        "People leave the emergency department already in a support community. No app, "
+        "nothing to choose, and a care team that hears what they say.",
     ),
     "teletherapy.html": (
         "Warm Handoff to Culturally Matched Licensed Care | Vasl Health",
