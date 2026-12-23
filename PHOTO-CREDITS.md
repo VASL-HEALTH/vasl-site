@@ -44,3 +44,10 @@ Two further candidates were fetched and not kept: `rural-three-women-farm`
 (shot against a white seamless backdrop, which is a styled portrait session)
 and `rural-tailgate-couple` (engagement-shoot styling, and the cactus places it
 in the desert rather than Appalachia).
+
+## Support communities page, added 23 Dec 2026
+
+Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/covers/_manifest.json), Unsplash License.
+
+- the-long-way-home.jpg: Aleksandr Popov, https://unsplash.com/@5tep5, unsplash id LoOC6U6gQpQ
+- young-men-healing.jpg: Mohammad mahdi kazemi, https://unsplash.com/@mmkpics, unsplash id AULkWeKzjWs

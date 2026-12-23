@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Patients leave the emergency department already in a support community. No app to download, nothing to choose, and a care team that hears them.">
-<title>Support Communities From the Day of Discharge | Vasl Health</title>
+<meta name="description" content="People leave the emergency department already in a support community. No app, nothing to choose, and a care team that hears what they say.">
+<title>Nobody Rides Home Alone | Vasl Support Communities</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/mark-v-tile.svg">
 <!-- SEO:VASL -->
@@ -12,8 +12,8 @@
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vasl Health">
-<meta property="og:title" content="Support Communities From the Day of Discharge | Vasl Health">
-<meta property="og:description" content="Patients leave the emergency department already in a support community. No app to download, nothing to choose, and a care team that hears them.">
+<meta property="og:title" content="Nobody Rides Home Alone | Vasl Support Communities">
+<meta property="og:description" content="People leave the emergency department already in a support community. No app, nothing to choose, and a care team that hears what they say.">
 <meta property="og:url" content="https://gotovasl.com/peer-groups">
 <meta property="og:image" content="https://gotovasl.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,8 @@
 <meta property="og:image:alt" content="Vasl Health, Language Is Care">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Support Communities From the Day of Discharge | Vasl Health">
-<meta name="twitter:description" content="Patients leave the emergency department already in a support community. No app to download, nothing to choose, and a care team that hears them.">
+<meta name="twitter:title" content="Nobody Rides Home Alone | Vasl Support Communities">
+<meta name="twitter:description" content="People leave the emergency department already in a support community. No app, nothing to choose, and a care team that hears what they say.">
 <meta name="twitter:image" content="https://gotovasl.com/og-image.png">
 <script defer data-domain="gotovasl.com" src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
@@ -99,561 +99,75 @@
   .nav-cta { font-family: var(--mono); font-size: 10px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--deep-green); border: 1px solid var(--deep-green); padding: 9px 20px; text-decoration: none; transition: background 0.22s, color 0.22s; }
   .nav-cta:hover { background: var(--deep-green); color: var(--warm-white); }
 
-  /* ─── SHARED ─── */
-  .chapter-label {
-    font-family: var(--mono); font-size: 10px; font-weight: 300; letter-spacing: 0.16em;
-    text-transform: uppercase; color: var(--clay);
-    display: flex; align-items: center; gap: 12px; margin-bottom: 52px;
-  }
-  .chapter-label::after { content: ''; display: block; width: 36px; height: 1px; background: var(--clay); opacity: 0.45; }
-  .chapter-label.light { color: var(--clay-light); }
-  .chapter-label.light::after { background: var(--clay-light); }
-  .chapter-label.muted { color: rgba(250,250,248,0.35); }
-  .chapter-label.muted::after { background: rgba(250,250,248,0.35); }
-
-  section { padding: 130px var(--gutter); position: relative; }
-
-  .btn-dark { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; background: var(--ink); color: var(--warm-white); padding: 16px 32px; text-decoration: none; display: inline-block; transition: background 0.22s; }
-  .btn-dark:hover { background: var(--deep-green); }
-  .btn-outline { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dust); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: color 0.2s; }
-  .btn-outline:hover { color: var(--ink); }
-  .btn-outline::after { content: '→'; font-size: 14px; }
-  .btn-light { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; background: var(--warm-white); color: var(--ink); padding: 16px 32px; text-decoration: none; display: inline-block; transition: background 0.22s; }
-  .btn-light:hover { background: var(--clay-light); }
-  .btn-ghost-light { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(250,250,248,0.40); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: color 0.2s; }
-  .btn-ghost-light:hover { color: var(--warm-white); }
-  .btn-ghost-light::after { content: '→'; }
-
-
-  /* ═══════════════════════════════════════════
-     CHAPTER 01: WHY PEER COMES FIRST
-  ═══════════════════════════════════════════ */
-  #first {
-    min-height: 100vh;
-    padding-top: 180px; padding-bottom: 140px;
-    background: var(--warm-white);
-    border-bottom: 1px solid var(--chalk);
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 100px;
-    align-items: center;
-  }
-
-  .first-left {}
-
-  .first-kicker {
-    font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em;
-    text-transform: uppercase; color: var(--dust); margin-bottom: 40px; display: block;
-  }
-
-  .first-headline {
-    font-family: var(--serif);
-    font-size: clamp(48px, 5.8vw, 84px);
-    font-weight: 300; line-height: 1.03; letter-spacing: -0.03em;
-    color: var(--ink); margin-bottom: 48px;
-  }
-  .first-headline em { font-style: italic; color: var(--clay); }
-
-  .first-body {
-    font-size: 19px; font-weight: 300; line-height: 1.72;
-    color: var(--ink-70); max-width: 460px; margin-bottom: 52px;
-  }
-
-  .first-actions { display: flex; align-items: center; gap: 32px; }
-
-  .first-right {
-    border-left: 1px solid var(--chalk); padding-left: 80px;
-    display: flex; flex-direction: column; gap: 0;
-  }
-
-  /* Opening voices, three member moments */
-  .voice-item {
-    padding: 36px 0; border-bottom: 1px solid var(--chalk);
-  }
-  .voice-item:first-child { padding-top: 0; }
-  .voice-item:last-child { border-bottom: none; padding-bottom: 0; }
-
-  .voice-quote {
-    font-family: var(--serif); font-size: 20px; font-style: italic;
-    font-weight: 300; line-height: 1.45; color: var(--ink); margin-bottom: 14px;
-  }
-
-  .voice-context {
-    font-size: 14px; font-weight: 300; line-height: 1.65; color: var(--ink-50);
-    margin-bottom: 10px;
-  }
-
-  .voice-tag {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em;
-    text-transform: uppercase; color: var(--clay);
-    display: flex; align-items: center; gap: 8px;
-  }
-  .voice-tag::before { content: ''; display: block; width: 14px; height: 1px; background: var(--clay); }
-
-
-  /* ═══════════════════════════════════════════
-     CHAPTER 02: THE CONVICTION
-  ═══════════════════════════════════════════ */
-  #conviction {
-    background: var(--deep-green);
-    color: var(--warm-white);
-    padding-top: 150px; padding-bottom: 150px;
-  }
-
-  .conviction-grid {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 0 120px; align-items: start;
-  }
-
-  .conviction-left {}
-
-  .conviction-headline {
-    font-family: var(--serif);
-    font-size: clamp(38px, 4.5vw, 64px);
-    font-weight: 300; line-height: 1.06; letter-spacing: -0.025em;
-    color: var(--warm-white); margin-bottom: 40px;
-  }
-  .conviction-headline em { font-style: italic; color: var(--clay-light); }
-
-  .conviction-body {
-    font-size: 18px; font-weight: 300; line-height: 1.75;
-    color: rgba(250,250,248,0.60); max-width: 480px; margin-bottom: 40px;
-  }
-
-  .conviction-pull {
-    border-left: 2px solid var(--clay);
-    padding: 24px 32px;
-    background: rgba(250,250,248,0.04);
-    font-family: var(--serif); font-size: 21px; font-style: italic;
-    font-weight: 300; line-height: 1.5; color: var(--warm-white);
-  }
-
-  .conviction-right { padding-top: 8px; }
-
-  .sequence-list { display: flex; flex-direction: column; gap: 0; }
-
-  .seq-item {
-    padding: 32px 0; border-bottom: 1px solid rgba(250,250,248,0.10);
-    display: grid; grid-template-columns: 48px 1fr; gap: 20px; align-items: start;
-  }
-  .seq-item:last-child { border-bottom: none; }
-
-  .seq-num {
-    font-family: var(--serif); font-size: 40px; font-weight: 300;
-    color: var(--clay-light); line-height: 1; letter-spacing: -0.04em;
-  }
-
-  .seq-right {}
-  .seq-title {
-    font-family: var(--serif); font-size: 21px; font-weight: 400;
-    color: var(--warm-white); margin-bottom: 10px; line-height: 1.25; letter-spacing: -0.01em;
-  }
-  .seq-body {
-    font-size: 14px; font-weight: 300; line-height: 1.7;
-    color: rgba(250,250,248,0.50); max-width: 380px;
-  }
-
-  /* ═══════════════════════════════════════════
-     CHAPTER 03: THE GROUPS
-  ═══════════════════════════════════════════ */
-  #groups {
-    background: var(--parchment);
-    padding-top: 150px; padding-bottom: 150px;
-    border-top: 1px solid var(--chalk); border-bottom: 1px solid var(--chalk);
-  }
-
-  .groups-header {
-    display: grid; grid-template-columns: 1fr 1.6fr; gap: 80px;
-    align-items: end; margin-bottom: 90px;
-    padding-bottom: 60px; border-bottom: 1px solid var(--chalk);
-  }
-
-  .groups-headline {
-    font-family: var(--serif);
-    font-size: clamp(36px, 4vw, 56px);
-    font-weight: 300; line-height: 1.08; letter-spacing: -0.025em; color: var(--ink);
-  }
-  .groups-headline em { font-style: italic; color: var(--clay); }
-
-  .groups-intro {
-    font-size: 18px; font-weight: 300; line-height: 1.72; color: var(--ink-70);
-  }
-
-  /* Featured groups, editorial rows, not cards */
-  .group-row {
-    display: grid; grid-template-columns: 260px 1fr 1fr; gap: 0 60px;
-    padding: 64px 0; border-bottom: 1px solid var(--chalk); align-items: start;
-  }
-  .group-row:last-child { border-bottom: none; }
-
-  .group-left {}
-
-  .group-community {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.16em;
-    text-transform: uppercase; color: var(--clay); margin-bottom: 14px;
-    display: flex; align-items: center; gap: 8px;
-  }
-  .group-community::before { content: ''; display: block; width: 16px; height: 1px; background: var(--clay); }
-
-  .group-name {
-    font-family: var(--serif); font-size: 30px; font-weight: 400;
-    color: var(--ink); line-height: 1.15; letter-spacing: -0.015em; margin-bottom: 20px;
-  }
-
-  .group-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-
-  .group-tag {
-    font-family: var(--mono); font-size: 8px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--dust); border: 1px solid var(--chalk); padding: 4px 10px;
-  }
-
-  .group-mid {}
-
-  .group-scene {
-    font-family: var(--serif); font-size: 19px; font-style: italic;
-    font-weight: 300; line-height: 1.45; color: var(--ink); margin-bottom: 18px;
-  }
-
-  .group-desc {
-    font-size: 15px; font-weight: 300; line-height: 1.72; color: var(--ink-70);
-  }
-
-  .group-right { padding-top: 4px; }
-
-  .group-format-label {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em;
-    text-transform: uppercase; color: var(--dust); margin-bottom: 16px;
-  }
-
-  .group-format-item {
-    padding: 14px 0; border-bottom: 1px solid var(--chalk);
-    display: flex; align-items: baseline; gap: 12px;
-  }
-  .group-format-item:last-child { border-bottom: none; }
-
-  .gfi-label {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--dust); flex-shrink: 0; min-width: 80px;
-  }
-  .gfi-value {
-    font-size: 14px; font-weight: 300; line-height: 1.5; color: var(--ink-70);
-  }
-
-  /* "And more" block */
-  .groups-more {
-    margin-top: 80px; padding-top: 60px; border-top: 1px solid var(--chalk);
-    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0;
-  }
-
-  .more-category {
-    padding: 36px 40px 36px 0; border-right: 1px solid var(--chalk);
-  }
-  .more-category:last-child { border-right: none; padding-right: 0; }
-  .more-category:nth-child(n+2) { padding-left: 40px; }
-
-  .more-cat-label {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em;
-    text-transform: uppercase; color: var(--clay); margin-bottom: 20px;
-  }
-
-  .more-cat-list { display: flex; flex-direction: column; gap: 0; }
-
-  .more-cat-item {
-    padding: 12px 0; border-bottom: 1px solid var(--chalk);
-    font-family: var(--serif); font-size: 17px; font-weight: 300; font-style: italic;
-    color: var(--ink);
-  }
-  .more-cat-item:last-child { border-bottom: none; }
-
-  .more-total {
-    margin-top: 52px; padding-top: 40px; border-top: 1px solid var(--chalk);
-    display: flex; align-items: baseline; gap: 24px;
-  }
-
-  .more-total-num {
-    font-family: var(--serif); font-size: 72px; font-weight: 300;
-    color: var(--clay); line-height: 1; letter-spacing: -0.04em;
-  }
-
-  .more-total-label {
-    font-size: 17px; font-weight: 300; color: var(--ink-70); max-width: 320px; line-height: 1.55;
-  }
-
-
-  /* ═══════════════════════════════════════════
-     CHAPTER 04: HOW IT WORKS
-  ═══════════════════════════════════════════ */
-  #howit {
-    background: var(--warm-white);
-    padding-top: 150px; padding-bottom: 150px;
-    border-bottom: 1px solid var(--chalk);
-  }
-
-  .howit-header {
-    max-width: 720px; margin-bottom: 90px;
-  }
-
-  .howit-headline {
-    font-family: var(--serif);
-    font-size: clamp(40px, 4.8vw, 68px);
-    font-weight: 300; line-height: 1.06; letter-spacing: -0.03em; color: var(--ink);
-    margin-bottom: 28px;
-  }
-  .howit-headline em { font-style: italic; color: var(--clay); }
-
-  .howit-sub {
-    font-size: 18px; font-weight: 300; line-height: 1.72;
-    color: var(--ink-70); max-width: 580px;
-  }
-
-  /* Three pillars */
-  .pillar-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
-    border-top: 1px solid var(--chalk);
-  }
-
-  .pillar {
-    padding: 60px 52px 60px 0; border-right: 1px solid var(--chalk);
-  }
-  .pillar:last-child { border-right: none; padding-right: 0; }
-  .pillar:nth-child(n+2) { padding-left: 52px; }
-
-  .pillar-num {
-    font-family: var(--serif); font-size: 64px; font-weight: 300;
-    color: var(--clay-light); line-height: 1; letter-spacing: -0.04em; margin-bottom: 24px;
-  }
-
-  .pillar-title {
-    font-family: var(--serif); font-size: 26px; font-weight: 400;
-    color: var(--ink); margin-bottom: 16px; line-height: 1.2; letter-spacing: -0.01em;
-  }
-
-  .pillar-body {
-    font-size: 15px; font-weight: 300; line-height: 1.72; color: var(--ink-70); margin-bottom: 24px;
-  }
-
-  .pillar-note {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--deep-green);
-    border: 1px solid var(--deep-green); padding: 5px 10px; display: inline-block;
-  }
-
-  /* Moderation detail, what human moderation actually means */
-  .moderation-block {
-    margin-top: 90px;
-    background: var(--parchment);
-    border: 1px solid var(--chalk);
-    overflow: hidden;
-  }
-
-  .mb-header {
-    background: var(--ink); padding: 20px 48px;
-    display: flex; align-items: center; justify-content: space-between;
-  }
-
-  .mb-title {
-    font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em;
-    text-transform: uppercase; color: rgba(250,250,248,0.50);
-  }
-
-  .mb-badge {
-    font-family: var(--mono); font-size: 8px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--clay-light);
-    border: 1px solid rgba(163,115,70,0.35); padding: 3px 10px;
-  }
-
-  .mb-body {
-    padding: 52px 48px;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;
-  }
-
-  .mb-left {}
-
-  .mb-headline {
-    font-family: var(--serif); font-size: clamp(24px, 2.5vw, 36px);
-    font-weight: 300; line-height: 1.2; letter-spacing: -0.02em;
-    color: var(--ink); margin-bottom: 20px;
-  }
-  .mb-headline em { font-style: italic; color: var(--clay); }
-
-  .mb-desc {
-    font-size: 15px; font-weight: 300; line-height: 1.72; color: var(--ink-70);
-  }
-
-  .mb-right { display: flex; flex-direction: column; gap: 0; }
-
-  .mb-item {
-    padding: 22px 0; border-bottom: 1px solid var(--chalk);
-    display: grid; grid-template-columns: 140px 1fr; gap: 20px;
-  }
-  .mb-item:last-child { border-bottom: none; }
-
-  .mb-item-label {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--dust); padding-top: 3px; line-height: 1.5;
-  }
-
-  .mb-item-value {
-    font-size: 14px; font-weight: 300; line-height: 1.65; color: var(--ink-70);
-  }
-
-
-  /* ═══════════════════════════════════════════
-     CHAPTER 05: THE HANDOFF
-  ═══════════════════════════════════════════ */
-  #handoff {
-    background: var(--parchment);
-    padding-top: 150px; padding-bottom: 150px;
-    border-bottom: 1px solid var(--chalk);
-  }
-
-  .handoff-header {
-    max-width: 720px; margin-bottom: 90px;
-  }
-
-  .handoff-headline {
-    font-family: var(--serif);
-    font-size: clamp(38px, 4.5vw, 64px);
-    font-weight: 300; line-height: 1.06; letter-spacing: -0.025em; color: var(--ink);
-    margin-bottom: 28px;
-  }
-  .handoff-headline em { font-style: italic; color: var(--clay); }
-
-  .handoff-sub {
-    font-size: 18px; font-weight: 300; line-height: 1.72;
-    color: var(--ink-70); max-width: 560px;
-  }
-
-  /* Handoff sequence, three stages with narrative */
-  .handoff-stages {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
-    border-top: 1px solid var(--chalk);
-    position: relative;
-  }
-
-  /* Connecting arrow between stages */
-  .handoff-stages::before {
-    content: '';
-    position: absolute; top: 52px; left: calc(33.33% - 1px); right: calc(33.33% - 1px);
-    height: 1px; background: var(--clay-light); z-index: 0;
-  }
-
-  .handoff-stage {
-    padding: 48px 44px 48px 0; border-right: 1px solid var(--chalk); position: relative; z-index: 1;
-  }
-  .handoff-stage:last-child { border-right: none; padding-right: 0; }
-  .handoff-stage:nth-child(n+2) { padding-left: 44px; }
-
-  .hs-dot {
-    width: 16px; height: 16px; border-radius: 50%;
-    background: var(--warm-white); border: 2px solid var(--clay);
-    margin-bottom: 24px; position: relative;
-  }
-  .handoff-stage:first-child .hs-dot { background: var(--clay); }
-
-  .hs-stage-label {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em;
-    text-transform: uppercase; color: var(--clay); margin-bottom: 14px;
-  }
-
-  .hs-name {
-    font-family: var(--serif); font-size: 28px; font-weight: 400;
-    color: var(--ink); margin-bottom: 18px; line-height: 1.15; letter-spacing: -0.015em;
-  }
-
-  .hs-body {
-    font-size: 15px; font-weight: 300; line-height: 1.72;
-    color: var(--ink-70); margin-bottom: 24px;
-  }
-
-  .hs-voice {
-    font-family: var(--serif); font-size: 17px; font-style: italic;
-    font-weight: 300; color: var(--ink); line-height: 1.45;
-    border-left: 2px solid var(--clay-light); padding-left: 20px;
-    margin-bottom: 14px;
-  }
-
-  .hs-voice-attr {
-    font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--dust); padding-left: 22px;
-  }
-
-  /* The guarantee */
-  .handoff-guarantee {
-    margin-top: 80px; padding: 52px 60px; background: var(--ink);
-    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
-  }
-
-  .hg-headline {
-    font-family: var(--serif); font-size: clamp(26px, 2.8vw, 40px);
-    font-weight: 300; line-height: 1.15; letter-spacing: -0.02em; color: var(--warm-white);
-  }
-  .hg-headline em { font-style: italic; color: var(--clay-light); }
-
-  .hg-body {
-    font-size: 16px; font-weight: 300; line-height: 1.72;
-    color: rgba(250,250,248,0.52);
-  }
-
-
-  /* ═══════════════════════════════════════════
-     CHAPTER 06: BRING IT TO YOUR COMMUNITY
-  ═══════════════════════════════════════════ */
-  #bring {
-    background: var(--charcoal);
-    padding-top: 160px; padding-bottom: 160px;
-    overflow: hidden; position: relative;
-  }
-
-  .bring-bg {
-    position: absolute; bottom: -8vw; right: -3vw;
-    font-family: var(--serif); font-size: 36vw; font-weight: 300; font-style: italic;
-    color: rgba(250,250,248,0.018); pointer-events: none; user-select: none;
-    line-height: 1; letter-spacing: -0.05em;
-  }
-
-  .bring-inner {
-    position: relative; z-index: 2;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 0 100px; align-items: start;
-  }
-
-  .bring-left {}
-
-  .bring-headline {
-    font-family: var(--serif); font-size: clamp(40px, 5vw, 70px);
-    font-weight: 300; line-height: 1.06; letter-spacing: -0.03em;
-    color: var(--warm-white); margin-bottom: 32px;
-  }
-  .bring-headline em { font-style: italic; color: var(--clay-light); }
-
-  .bring-body {
-    font-size: 18px; font-weight: 300; line-height: 1.72;
-    color: rgba(250,250,248,0.50); margin-bottom: 52px; max-width: 460px;
-  }
-
-  .bring-actions { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
-
-  .bring-right { padding-top: 8px; }
-
-  .bring-list { display: flex; flex-direction: column; gap: 0; }
-
-  .bring-item {
-    padding: 28px 0; border-bottom: 1px solid rgba(250,250,248,0.09);
-    display: grid; grid-template-columns: 40px 1fr; gap: 20px; align-items: start;
-  }
-  .bring-item:last-child { border-bottom: none; }
-
-  .bi-num {
-    font-family: var(--mono); font-size: 10px; color: var(--clay-light); padding-top: 3px;
-  }
-
-  .bi-title {
-    font-family: var(--serif); font-size: 20px; font-weight: 400;
-    color: var(--warm-white); margin-bottom: 6px; line-height: 1.25;
-  }
-
-  .bi-desc {
-    font-size: 14px; font-weight: 300; color: rgba(250,250,248,0.42); line-height: 1.65;
-  }
+  /* ─── STORY ─── */
+  main { display: block; }
+  .lab { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--clay); margin-bottom: 28px; }
+  .st-h { font-family: var(--serif); font-weight: 300; font-size: clamp(40px,5.2vw,72px); line-height: 1.04; letter-spacing: -0.025em; }
+  .st-h em { font-style: italic; color: var(--clay); }
+  .pad { padding: clamp(84px,10vw,150px) var(--gutter); }
+  .btn-a { display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase; text-decoration: none; padding: 17px 30px; background: var(--warm-white); color: var(--ink); }
+  .btn-b { display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase; text-decoration: none; padding: 17px 0; color: var(--warm-white); border-bottom: 1px solid rgba(244,240,232,0.45); }
+  .acts { display: flex; flex-wrap: wrap; gap: 18px 34px; align-items: center; margin-top: 44px; }
+
+  #ride { position: relative; min-height: 100vh; display: flex; align-items: flex-end; background: #14100e url(/assets/people/the-long-way-home.jpg) center/cover no-repeat; color: var(--warm-white); padding: 180px var(--gutter) 90px; }
+  #ride::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg,rgba(20,16,14,0.46) 0%,rgba(20,16,14,0.56) 40%,rgba(20,16,14,0.90) 100%); }
+  .ride-in { position: relative; max-width: 860px; }
+  #ride .lab, #room .lab, #doors .lab { color: var(--clay-light); }
+  #ride .lab { color: var(--warm-white); font-size: 12px; text-shadow: 0 1px 10px rgba(0,0,0,0.75); }
+  #ride h1, #ride p { text-shadow: 0 2px 26px rgba(0,0,0,0.55); }
+  #ride h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(54px,9vw,128px); line-height: 0.98; letter-spacing: -0.03em; }
+  #ride h1 em, #room .st-h em, #doors .st-h em, #now .st-h em { color: var(--clay-light); font-style: italic; }
+  #ride p { font-size: clamp(19px,1.7vw,24px); line-height: 1.55; max-width: 620px; margin-top: 34px; color: rgba(244,240,232,0.92); }
+
+  #now { background: var(--deep-green); color: var(--warm-white); }
+  #now .lab { color: var(--clay-light); }
+  .now-g { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 8vw; align-items: end; }
+  .now-t p { font-size: clamp(18px,1.45vw,21px); line-height: 1.7; color: rgba(244,240,232,0.90); margin-top: 26px; max-width: 620px; }
+  .now-t p:first-of-type { margin-top: 40px; }
+  .now-n { border-top: 1px solid rgba(244,240,232,0.35); padding-top: 28px; }
+  .now-n b { display: block; font-family: var(--serif); font-weight: 300; font-size: clamp(76px,9vw,132px); line-height: 1; letter-spacing: -0.03em; }
+  .now-n span { display: block; font-size: 17px; line-height: 1.6; color: rgba(244,240,232,0.90); margin-top: 18px; }
+  .now-n small { display: block; font-size: 14px; color: rgba(244,240,232,0.72); margin-top: 12px; }
+
+  .night-g { display: grid; grid-template-columns: 1fr 380px; gap: 7vw; margin-top: 70px; align-items: start; }
+  .beat { display: grid; grid-template-columns: 150px 1fr; gap: 24px; padding: 34px 0; border-top: 1px solid var(--chalk); }
+  .beat:last-child { border-bottom: 1px solid var(--chalk); }
+  .beat time, .beat .tm { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; color: var(--clay); padding-top: 9px; }
+  .beat h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(24px,2vw,30px); line-height: 1.25; letter-spacing: -0.01em; }
+  .beat p { font-size: 17px; line-height: 1.7; color: var(--ink); margin-top: 10px; max-width: 560px; }
+  .beat q { font-family: var(--serif); font-style: italic; font-size: clamp(22px,1.9vw,28px); line-height: 1.4; quotes: "\201C" "\201D"; display: block; margin-top: 4px; }
+
+  .phone { position: sticky; top: 120px; border: 9px solid var(--charcoal); border-radius: 42px; background: #fafaf8; overflow: hidden; }
+  .ph-top { padding: 26px 22px 16px; border-bottom: 1px solid var(--ink-12); }
+  .ph-top b { display: block; font-family: var(--serif); font-weight: 400; font-size: 25px; line-height: 1.2; }
+  .ph-top span { font-size: 14px; color: var(--dust); }
+  .ph-b { padding: 20px 18px 28px; display: flex; flex-direction: column; gap: 16px; }
+  .m i { display: block; font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--dust); margin-bottom: 5px; }
+  .m p { font-size: 15.5px; line-height: 1.5; background: var(--parchment); padding: 12px 15px; border-radius: 4px 16px 16px 16px; }
+  .m.me i { text-align: right; }
+  .m.me p { background: var(--deep-green); color: var(--warm-white); border-radius: 16px 4px 16px 16px; }
+
+  #room { background: var(--charcoal); color: var(--warm-white); }
+  .room-g { display: grid; grid-template-columns: 1fr 1fr; gap: 8vw; margin-top: 56px; }
+  .room-l p { font-size: clamp(18px,1.4vw,20px); line-height: 1.72; color: rgba(244,240,232,0.90); margin-bottom: 24px; }
+  .room-l .say { font-family: var(--serif); font-style: italic; font-size: clamp(24px,2.1vw,31px); line-height: 1.38; color: var(--warm-white); }
+  .room-r { list-style: none; }
+  .room-r li { font-size: 17px; line-height: 1.6; padding: 18px 0; border-top: 1px solid rgba(244,240,232,0.20); color: rgba(244,240,232,0.92); }
+  .room-r li:last-child { border-bottom: 1px solid rgba(244,240,232,0.20); }
+  .help { font-size: 16px; margin-top: 26px; color: var(--clay-light); }
+
+  #names { background: var(--parchment); }
+  .names-i { font-size: clamp(18px,1.4vw,20px); line-height: 1.7; max-width: 640px; margin-top: 30px; }
+  .names-l { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7vw; margin-top: 60px; }
+  .nm { padding: 28px 0; border-top: 1px solid var(--chalk); }
+  .nm h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(27px,2.3vw,35px); line-height: 1.15; letter-spacing: -0.015em; }
+  .nm p { font-size: 17px; line-height: 1.65; margin-top: 10px; max-width: 520px; }
+  .nm small { font-family: var(--mono); font-size: 11px; letter-spacing: 0.05em; color: #8a5a2f; display: block; margin-top: 10px; }
+
+  #doors { position: relative; background: #1b1715 url(/assets/people/young-men-healing.jpg) center 60%/cover no-repeat; color: var(--warm-white); }
+  #doors::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,rgba(20,16,14,0.90) 0%,rgba(20,16,14,0.74) 55%,rgba(20,16,14,0.35) 100%); }
+  .doors-in { position: relative; max-width: 700px; }
+  .doors-in p { font-size: clamp(18px,1.4vw,20px); line-height: 1.72; margin-top: 26px; color: rgba(244,240,232,0.94); }
 
   /* ─── FOOTER ─── */
   .footer-logo span { color: var(--clay); font-style: italic; }
@@ -662,36 +176,17 @@
 
   /* ─── RESPONSIVE ─── */
   @media (max-width: 1100px) {
-    #first { grid-template-columns: 1fr; gap: 80px; padding-top: 160px; }
-    .first-right { border-left: none; padding-left: 0; border-top: 1px solid var(--chalk); padding-top: 60px; }
-    .conviction-grid { grid-template-columns: 1fr; gap: 60px; }
-    .groups-header { grid-template-columns: 1fr; gap: 28px; }
-    .group-row { grid-template-columns: 1fr; gap: 40px; }
-    .group-left { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-    .groups-more { grid-template-columns: 1fr; }
-    .more-category { border-right: none; border-bottom: 1px solid var(--chalk); padding: 36px 0; }
-    .more-category:last-child { border-bottom: none; }
-    .more-category:nth-child(n) { padding-left: 0; }
-    .pillar-grid { grid-template-columns: 1fr; }
-    .pillar { border-right: none; border-bottom: 1px solid var(--chalk); padding: 52px 0; }
-    .pillar:last-child { border-bottom: none; }
-    .pillar:nth-child(n) { padding-left: 0; }
-    .mb-body { grid-template-columns: 1fr; gap: 40px; }
-    .handoff-stages { grid-template-columns: 1fr; }
-    .handoff-stages::before { display: none; }
-    .handoff-stage { border-right: none; border-bottom: 1px solid var(--chalk); padding: 44px 0; }
-    .handoff-stage:last-child { border-bottom: none; }
-    .handoff-stage:nth-child(n) { padding-left: 0; }
-    .handoff-guarantee { grid-template-columns: 1fr; gap: 32px; }
-    .bring-inner { grid-template-columns: 1fr; gap: 60px; }
+    .now-g, .night-g, .room-g { grid-template-columns: 1fr; gap: 60px; }
+    .phone { position: static; max-width: 400px; width: 100%; margin: 0 auto; }
   }
   @media (max-width: 768px) {
-    :root { --gutter: 5vw; }
+    :root { --gutter: 6vw; }
     .nav-links { display: none; }
-    .mb-item { grid-template-columns: 1fr; gap: 6px; }
-    .more-total { flex-direction: column; gap: 8px; }
-    .more-total-num { font-size: 52px; }
+    #ride { padding-bottom: 60px; background-position: 60% center; }
+    .beat { grid-template-columns: 1fr; gap: 6px; padding: 28px 0; }
+    .names-l { grid-template-columns: 1fr; }
   }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
   .footer-logo span{color:var(--clay);font-style:italic;}
   .footer-nav a{font-family:var(--mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(250,250,248,0.32);text-decoration:none;}
   .footer-nav a:hover{color:var(--warm-white);}
@@ -817,452 +312,158 @@
 </div>
 
 
-<!-- ═══════════════════════════════════
-     CHAPTER 01: WHY PEER COMES FIRST
-════════════════════════════════════ -->
-<section id="first">
-  <div class="first-left">
-    <span class="first-kicker reveal">Chapter 01, Why Peer Comes First</span>
-    <h1 class="first-headline reveal d1">
-      Understanding<br>
-      before<br>
-      <em>intervention.</em>
-    </h1>
-    <p class="first-body reveal d2">
- For most Black, Brown, LGBTQ+, rural and Medicaid patients, the barrier to care isn't access. It's the belief that no one in the care system will actually understand them. Peer groups break that belief first. Not because they replace clinical support but because they prove, before any clinician enters the room, that someone in this space already gets it.
- </p>
-    <div class="first-actions reveal d3">
-      <a href="#groups" class="btn-dark">See the groups</a>
-      <a href="#bring" class="btn-outline">For organizations</a>
-    </div>
+<main>
+<section id="ride">
+  <div class="ride-in">
+    <span class="lab reveal">Vasl support communities</span>
+    <h1 class="reveal d1">Nobody rides<br>home <em>alone.</em></h1>
+    <p class="reveal d2">Every night, people walk out of an emergency department with a folder and a phone number. With Vasl, they walk out with people.</p>
+    <div class="acts reveal d3"><a class="btn-a" href="#night">Follow one night</a><a class="btn-b" href="#doors">For hospitals and plans</a></div>
   </div>
-
 </section>
 
-
-<!-- ═══════════════════════════════════
-     CHAPTER 02: THE CONVICTION
-════════════════════════════════════ -->
-<section id="conviction">
-  <div class="chapter-label light reveal">Chapter 02, The Conviction</div>
-
-  <div class="conviction-grid">
-    <div class="conviction-left">
-      <h2 class="conviction-headline reveal d1">
-        Community is not<br>
-        a supplement to care.<br>
-        It's the <em>foundation</em><br>of it.
-      </h2>
-      <p class="conviction-body reveal d2">
- The clinical system treats peer support as a complementary service, something to add after the real work begins. Vasl inverts that sequence. Peer community comes first, because it's where the trust that makes clinical care possible is built. Someone who has already found people who understand them is far more likely to take the next step.
- </p>
-      <blockquote class="conviction-pull reveal d3">
-        "You don't need a diagnosis to deserve people who understand you. The community comes first. The care follows."
-      </blockquote>
+<section id="now" class="pad">
+  <div class="now-g">
+    <div class="now-t">
+      <span class="lab reveal">The way it goes now</span>
+      <h2 class="st-h reveal d1">4:10 in the <em>morning.</em></h2>
+      <p class="reveal">They hand you a folder. There is a number in it to call on Monday. It is Thursday.</p>
+      <p class="reveal">You have told the worst night of your life to four strangers. Some of it they wrote down. Some of it they got wrong, because you said it the way you say things at home.</p>
+      <p class="reveal">Then the doors open, and it is just you and the bus.</p>
     </div>
-
-    <div class="conviction-right reveal d2">
-      <div class="sequence-list">
-        <div class="seq-item">
-          <div class="seq-num">01</div>
-          <div class="seq-right">
-            <div class="seq-title">Recognition, someone in this space already understands.</div>
-            <div class="seq-body">The first thing a peer group does is prove that lived experience is shared. That proof, that someone else's words match your own interior, is what makes the next step imaginable. You don't have to explain yourself from the beginning. That's already been done.</div>
-          </div>
-        </div>
-
-        <div class="seq-item">
-          <div class="seq-num">02</div>
-          <div class="seq-right">
-            <div class="seq-title">Trust, built before any clinical relationship begins.</div>
-            <div class="seq-body">Peer groups build the relational trust that makes clinical engagement feel like continuity rather than intrusion. A member who has already found their people inside the Vasl platform comes to coaching and therapy differently, less defended, more ready.</div>
-          </div>
-        </div>
-
-        <div class="seq-item">
-          <div class="seq-num">03</div>
-          <div class="seq-right">
-            <div class="seq-title">Readiness, the clinical door opens naturally, not as a referral.</div>
-            <div class="seq-body">The transition from peer group to coach to clinician deepens the same relationship. By the time a member is ready for clinical support, they already belong to a community that will still be there after each session ends.</div>
-          </div>
-        </div>
-      </div>
+    <div class="now-n reveal d2">
+      <b>31.2%</b>
+      <span>of young people on Medicaid get to a follow-up visit within seven days of a mental health emergency. Everybody else is somewhere in the quiet after those doors.</span>
+      <small>Hoffmann et al., Pediatrics, 2023</small>
     </div>
   </div>
 </section>
 
-
-<!-- ═══════════════════════════════════
-     CHAPTER 03: THE GROUPS
-════════════════════════════════════ -->
-<section id="groups">
-  <div class="chapter-label reveal">Chapter 03, The Groups</div>
-
-  <div class="groups-header">
-    <h2 class="groups-headline reveal d1">
-      Built around<br>
-      who you <em>actually</em><br>
-      are.
-    </h2>
-    <p class="groups-intro reveal d2">
- Every Vasl support community is built around a shared experience. When a patient is enrolled at discharge, two of them open right away. Nobody at the end of a hard night is asked to pick from a list. The rest are there when they want them. VLAP reads every post, and the partner organization's own care team steps in when someone needs them.
- </p>
-  </div>
-
-  <div class="group-row reveal">
-    <div class="group-left">
-      <div class="group-community">After the hospital</div>
-      <div class="group-name">Just Got<br>Home</div>
-      <div class="group-tags">
-        <span class="group-tag">Discharge</span>
-        <span class="group-tag">First week</span>
-        <span class="group-tag">Both age groups</span>
-      </div>
-    </div>
-    <div class="group-mid">
-      <p class="group-scene">You left the hospital and now it's just you and the quiet. Everybody in here walked out the same door. Start with hello.</p>
-      <p class="group-desc">Every patient enrolled at discharge is placed here automatically. A moderator from the hospital or plan is already in the room, so nobody walks into an empty one.</p>
-    </div>
-    <div class="group-right">
-      <div class="group-format-label">How it works</div>
-      <div class="group-format-item">
-        <span class="gfi-label">Getting in</span>
-        <span class="gfi-value">Automatic at enrollment. Nothing to choose.</span>
-      </div>
-      <div class="group-format-item">
-        <span class="gfi-label">Names</span>
-        <span class="gfi-value">Members see a handle, never a real name.</span>
-      </div>
-      <div class="group-format-item">
-        <span class="gfi-label">Ages</span>
-        <span class="gfi-value">Adults and under 18 are always in separate rooms.</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="group-row reveal">
-    <div class="group-left">
-      <div class="group-community">Substance use</div>
-      <div class="group-name">Cutting<br>Back</div>
-      <div class="group-tags">
-        <span class="group-tag">Drinking</span>
-        <span class="group-tag">Drugs</span>
-        <span class="group-tag">No pledges</span>
-      </div>
-    </div>
-    <div class="group-mid">
-      <p class="group-scene">For anyone trying to use less of something, or wondering whether they should. Honest is the only requirement.</p>
-      <p class="group-desc">Patients seen for substance use are placed here at enrollment, beside Just Got Home. No pledges, and no counting days out loud unless you want to.</p>
-    </div>
-    <div class="group-right">
-      <div class="group-format-label">How it works</div>
-      <div class="group-format-item">
-        <span class="gfi-label">Getting in</span>
-        <span class="gfi-value">Automatic after a substance use visit.</span>
-      </div>
-      <div class="group-format-item">
-        <span class="gfi-label">Moderator</span>
-        <span class="gfi-value">A licensed moderator named by the partner organization.</span>
-      </div>
-      <div class="group-format-item">
-        <span class="gfi-label">Privacy</span>
-        <span class="gfi-value">Staff without recovery access never see who is in it.</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="group-row reveal">
-    <div class="group-left">
-      <div class="group-community">Rural and small town</div>
-      <div class="group-name">Everybody Knows<br>Your Truck</div>
-      <div class="group-tags">
-        <span class="group-tag">Rural</span>
-        <span class="group-tag">Appalachia</span>
-        <span class="group-tag">Substance use</span>
-      </div>
-    </div>
-    <div class="group-mid">
-      <p class="group-scene">Small towns and back roads, where the closest help is an hour off and everybody sees where you parked. Talk here instead.</p>
-      <p class="group-desc">In a small county, being seen at the clinic can cost you. This is a place to talk to people who know that without having to explain it.</p>
-    </div>
-    <div class="group-right">
-      <div class="group-format-label">How it works</div>
-      <div class="group-format-item">
-        <span class="gfi-label">Getting in</span>
-        <span class="gfi-value">Open to join from the communities page.</span>
-      </div>
-      <div class="group-format-item">
-        <span class="gfi-label">Ages</span>
-        <span class="gfi-value">Adults.</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="group-row reveal">
-    <div class="group-left">
-      <div class="group-community">Identity and belonging</div>
-      <div class="group-name">Black<br>Boy Joy</div>
-      <div class="group-tags">
-        <span class="group-tag">Black community</span>
-        <span class="group-tag">Joy</span>
-        <span class="group-tag">Belonging</span>
-      </div>
-    </div>
-    <div class="group-mid">
-      <p class="group-scene">Somewhere Black boys don't have to be tough the whole time. Vent, joke, hype each other up, say the quiet thing.</p>
-      <p class="group-desc">Healing includes joy. African American Language is welcome here as it is spoken, and VLAP was built to understand it.</p>
-    </div>
-    <div class="group-right">
-      <div class="group-format-label">How it works</div>
-      <div class="group-format-item">
-        <span class="gfi-label">Getting in</span>
-        <span class="gfi-value">Open to join from the communities page.</span>
-      </div>
-      <div class="group-format-item">
-        <span class="gfi-label">Language</span>
-        <span class="gfi-value">Nobody has to translate themselves.</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="groups-more reveal">
-    <div class="more-category">
-      <div class="more-cat-label">Getting through it</div>
-      <div class="more-cat-list">
-        <div class="more-cat-item">Day One, Again</div>
-        <div class="more-cat-item">Not Tonight</div>
-        <div class="more-cat-item">Dose Days</div>
-        <div class="more-cat-item">Sin Pena</div>
-      </div>
-    </div>
-    <div class="more-category">
-      <div class="more-cat-label">Hard days</div>
-      <div class="more-cat-list">
-        <div class="more-cat-item">Rough Patch</div>
-        <div class="more-cat-item">Nobody to Call</div>
-        <div class="more-cat-item">New Baby, Not Okay</div>
-        <div class="more-cat-item">Grown Men Talking</div>
-      </div>
-    </div>
-    <div class="more-category">
-      <div class="more-cat-label">Who you are</div>
-      <div class="more-cat-list">
-        <div class="more-cat-item">Black Girl Magic</div>
-        <div class="more-cat-item">Mi Gente</div>
-        <div class="more-cat-item">Native Roots</div>
-        <div class="more-cat-item">Trans Joy Club</div>
-      </div>
-    </div>
-  </div>
-
-</section>
-
-
-<!-- ═══════════════════════════════════
-     CHAPTER 04: HOW IT WORKS
-════════════════════════════════════ -->
-<section id="howit">
-  <div class="chapter-label reveal">Chapter 04, How It Works</div>
-
-  <div class="howit-header">
-    <h2 class="howit-headline reveal d1">
-      Safe space is not<br>
-      a promise.<br>
-      It's a <em>practice.</em>
-    </h2>
-    <p class="howit-sub reveal d2">
- A Vasl peer group is kept safe by VLAP, which reads every post, by norms the members write themselves, and by the partner organization's care team, who act on what VLAP surfaces. Here is what that looks like in practice.
- </p>
-  </div>
-
-  <div class="pillar-grid">
-    <div class="pillar reveal">
-      <div class="pillar-num">01</div>
-      <div class="pillar-title">VLAP reads every post, from day one.</div>
-      <p class="pillar-body">People often tell each other what they will not tell a clinician. VLAP, our language engine, was built to hear it, in the words people actually use. It reads every post in every group and surfaces the ones that suggest someone needs help. The moderators come from the partner organization and the community it serves. They lead the conversation, and they do not have to catch everything alone.</p>
-      <span class="pillar-note">VLAP in every group</span>
-    </div>
-
-    <div class="pillar reveal d1">
-      <div class="pillar-num">02</div>
-      <div class="pillar-title">Community norms built with members, not handed down from above.</div>
-      <p class="pillar-body">Vasl peer group norms are co-created at the group's launch by its founding members and moderators, not imposed by platform policy. The norms reflect the community's own understanding of what makes a space safe for them. The norms are respected because they belong to the members who made them.</p>
-      <span class="pillar-note">Member-authored norms</span>
-    </div>
-
-    <div class="pillar reveal d2">
-      <div class="pillar-num">03</div>
-      <div class="pillar-title">Clinical oversight, present in the structure, not in the conversation.</div>
-      <p class="pillar-body">A licensed clinical supervisor oversees every peer group, reviewing moderator reports, supporting moderators through difficult situations, and maintaining the clinical accountability of the space. Members interact with each other and their moderators. The clinical oversight lives in the structure, not in the conversation itself. The group feels like community. It is also held by care.</p>
-      <span class="pillar-note">Clinical accountability</span>
-    </div>
-  </div>
-
-  <!-- Moderation detail -->
-  <div class="moderation-block reveal">
-    <div class="mb-header">
-      <span class="mb-title">How Vasl Peer Groups Work</span>
-      <span class="mb-badge">VLAP reads &middot; People decide</span>
-    </div>
-    <div class="mb-body">
-      <div class="mb-left">
-        <h3 class="mb-headline">
-          VLAP reads every post.<br>
-          <em>People</em> decide.
-        </h3>
-        <p class="mb-desc">
- VLAP reads every post in every peer community. Vasl staff do not. When a post suggests that someone needs help, VLAP brings that person's own words to the care team at the organization that serves them.<br><br>
- VLAP never posts, never removes a post, and never decides what happens next. The care team does. Other members never see that a post was brought to them.
- </p>
-      </div>
-      <div class="mb-right">
-        <div class="mb-item">
-          <div class="mb-item-label">Moderation layer</div>
-          <div class="mb-item-value">Peer moderators from the partner organization, at least one per group. Culturally matched to the community the group serves wherever possible.</div>
-        </div>
-        <div class="mb-item">
-          <div class="mb-item-label">Clinical layer</div>
-          <div class="mb-item-value">Licensed clinical supervisor accessible to every moderator. Escalation pathway documented and practiced, not improvised.</div>
-        </div>
-        <div class="mb-item">
-          <div class="mb-item-label">Who reads the posts</div>
-          <div class="mb-item-value">VLAP reads every post, the same way it reads check-ins and messages to a coach, and surfaces the ones that need a person. Members can report a post too.</div>
-        </div>
-        <div class="mb-item">
-          <div class="mb-item-label">Crisis response</div>
-          <div class="mb-item-value">Moderators know how to recognize distress and escalate to clinical supervisors. 988 integration available. A person responds, without delay.</div>
-        </div>
-        <div class="mb-item">
-          <div class="mb-item-label">Member privacy</div>
-          <div class="mb-item-value">Other members see the name you picked, never your real one. Vasl staff do not read your posts. Your care team sees a post when it suggests you need help. Your family and school cannot, unless you are in danger.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════
-     CHAPTER 05: THE HANDOFF
-════════════════════════════════════ -->
-<section id="handoff">
-  <div class="chapter-label reveal">Chapter 05, The Handoff</div>
-
-  <div class="handoff-header">
-    <h2 class="handoff-headline reveal d1">
-      The group is not<br>
-      the destination.<br>
-      It's the <em>beginning.</em>
-    </h2>
-    <p class="handoff-sub reveal d2">
- When a member is ready for more support, the transition from peer group to coach to clinical care happens as a deepening, not an escalation. The relationship continues. The community stays. No one is handed off to a stranger.
- </p>
-  </div>
-
-  <div class="handoff-stages">
-    <div class="handoff-stage reveal">
-      <div class="hs-dot"></div>
-      <div class="hs-stage-label">Stage One</div>
-      <div class="hs-name">Peer Group</div>
-      <p class="hs-body">The entry point. The place where recognition happens first, before any clinical relationship begins. A member finds people who carry what they carry. The barrier to the next step drops because they've already seen what it looks like to be understood.</p>
-    </div>
-
-    <div class="handoff-stage reveal d1">
-      <div class="hs-dot"></div>
-      <div class="hs-stage-label">Stage Two</div>
-      <div class="hs-name">Coach</div>
-      <p class="hs-body">The proactive relationship. A Vasl coach reaches out, not because a flag was triggered, but because the member is in the platform and deserves a person in their corner. The coach already knows the community. They show up already oriented, already present. No intake. No starting from zero.</p>
-    </div>
-
-    <div class="handoff-stage reveal d2">
-      <div class="hs-dot"></div>
-      <div class="hs-stage-label">Stage Three</div>
-      <div class="hs-name">Clinical Care</div>
-      <p class="hs-body">The deepening. When a member is ready for licensed care, the transition is warm, not a referral to a separate system. Vasl delivers no therapy; the partner&rsquo;s own licensed clinician does, and receives VLAP signal context, coaching notes, and community history before the first session. The member doesn't explain themselves from the beginning. They continue a conversation already in progress.</p>
-    </div>
-  </div>
-
-  <div class="handoff-guarantee reveal">
+<section id="night" class="pad">
+  <span class="lab reveal">The same night, with Vasl</span>
+  <h2 class="st-h reveal d1">You leave with <em>people.</em></h2>
+  <div class="night-g">
     <div>
-      <h3 class="hg-headline">
-        The peer group is still there<br>
-        <em>after every session.</em>
-      </h3>
-    </div>
-    <div>
-      <p class="hg-body">Clinical care is not the end of community. A member who begins therapy doesn't leave their peer group, they deepen into both simultaneously. The community remains the place where lived experience is held. The clinical relationship deepens the understanding of it. These are two layers of the same care.</p>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════
-     CHAPTER 06: BRING IT TO YOUR COMMUNITY
-════════════════════════════════════ -->
-<section id="bring">
-  <div class="bring-bg" aria-hidden="true">Us</div>
-  <div class="bring-inner">
-    <div class="bring-left">
-      <div class="chapter-label muted reveal">Chapter 06, For Organizations</div>
-      <h2 class="bring-headline reveal d1">
-        Launch the<br>
-        right groups for<br>
-        <em>your community.</em>
-      </h2>
-      <p class="bring-body reveal d2">
- Vasl partners with hospitals, Medicaid plans and community organizations to open support communities built around the people they serve. The groups carry the Vasl moderation model, clinical oversight structure, and platform safety architecture but the community they serve is yours. We build with you, not for you.
- </p>
-      <div class="bring-actions reveal d3">
-        <a href="/contact" class="btn-light">Talk to Us</a>
-        <a href="/platform" class="btn-ghost-light">Full platform overview</a>
+      <div class="beat reveal">
+        <div class="tm">3:40 am</div>
+        <div><h3>The social worker does it with you.</h3><p>She puts in your name and your phone number. You sign once. She does not ask you to download anything, pick anything, or tell the story again.</p></div>
+      </div>
+      <div class="beat reveal">
+        <div class="tm">3:52 am</div>
+        <div><h3>Your phone buzzes.</h3><p>You reply YES. A link comes back. You tap it, and you are in. You have not left the building yet.</p></div>
+      </div>
+      <div class="beat reveal">
+        <div class="tm">3:53 am</div>
+        <div><h3>There are people in there.</h3><p>Two rooms are already open. One is for everybody who just got home from the hospital. The other is for people trying to use less. Nobody can see your name. Somebody has already said hello.</p></div>
+      </div>
+      <div class="beat reveal">
+        <div class="tm">Saturday, 2&nbsp;am</div>
+        <div><h3>You say it.</h3><q>I been drinking more than I should to fall asleep. I can't do this by myself.</q><p>You would not say that to a doctor. You say it here, because these people have been up at 2 in the morning too.</p></div>
+      </div>
+      <div class="beat reveal">
+        <div class="tm">Saturday morning</div>
+        <div><h3>Somebody heard you.</h3><p>VLAP, our language engine, reads every post the way people really talk. It brought your sentence to your own care team, exactly as you said it. Your coach texts you, and she already knows what to ask.</p></div>
+      </div>
+      <div class="beat reveal">
+        <div class="tm">Day 7</div>
+        <div><h3>You make the visit.</h3><p>And the room wants to know how it went.</p></div>
       </div>
     </div>
-
-    <div class="bring-right reveal d2">
-      <div class="bring-list">
-        <div class="bring-item">
-          <span class="bi-num">01</span>
-          <div>
-            <div class="bi-title">Community needs assessment</div>
-            <div class="bi-desc">We work with your team to identify the specific lived experiences your population shares and choose from our library of communities or add new ones for them.</div>
-          </div>
-        </div>
-
-        <div class="bring-item">
-          <span class="bi-num">02</span>
-          <div>
-            <div class="bi-title">Moderator recruitment and development</div>
-            <div class="bi-desc">We support your organization in finding and preparing peer moderators drawn from within your community, people who know and are known by the members they'll serve.</div>
-          </div>
-        </div>
-
-        <div class="bring-item">
-          <span class="bi-num">03</span>
-          <div>
-            <div class="bi-title">Community norm facilitation</div>
-            <div class="bi-desc">Before each group launches, we facilitate a norm-setting process with founding members so the community builds the rules that will govern it, not the platform.</div>
-          </div>
-        </div>
-
-        <div class="bring-item">
-          <span class="bi-num">04</span>
-          <div>
-            <div class="bi-title">Clinical supervision integration</div>
-            <div class="bi-desc">Your clinical team is integrated into the oversight structure from day one so moderation support and escalation pathways are yours, not outsourced to a distant clinical team.</div>
-          </div>
-        </div>
-
-        <div class="bring-item">
-          <span class="bi-num">05</span>
-          <div>
-            <div class="bi-title">Ongoing group health reporting</div>
-            <div class="bi-desc">Group reports give your administrators aggregate, de-identified data on group engagement, activity trends, and participation rates, without individual member identification.</div>
-          </div>
-        </div>
+    <div class="phone reveal d2" role="img" aria-label="The Cutting Back room on a phone. A moderator says hello, a member says he has been drinking more than he should, and another member answers.">
+      <div class="ph-top"><b>Cutting Back</b><span>Nobody in here sees your name</span></div>
+      <div class="ph-b">
+        <div class="m"><i>Moderator</i><p>Glad you're here. You don't have to say anything tonight.</p></div>
+        <div class="m"><i>quietharbor</i><p>first week is the loudest. it gets quieter</p></div>
+        <div class="m me"><i>you</i><p>I been drinking more than I should to fall asleep. I can't do this by myself.</p></div>
+        <div class="m"><i>quietharbor</i><p>you're not by yourself. I'm up too</p></div>
       </div>
     </div>
   </div>
 </section>
+
+<section id="room" class="pad">
+  <span class="lab reveal">Why it works</span>
+  <h2 class="st-h reveal d1">People tell each other what they will not tell a <em>clinician.</em></h2>
+  <div class="room-g">
+    <div class="room-l reveal">
+      <p>What patients say is not being heard by the tools healthcare relies on. Those tools learned textbook English. So Black, Brown and poor white rural patients learn to translate themselves, and the truth gets lost on the way.</p>
+      <p class="say">People should not have to change how they talk to get care.</p>
+      <p>We built VLAP on the patients every other tool gets wrong. In these rooms nobody has to translate, and VLAP does not need them to. It never posts, never removes a post and never decides what happens next. Your care team does.</p>
+    </div>
+    <div class="reveal d1">
+      <ul class="room-r">
+        <li>VLAP reads every post. Vasl staff do not.</li>
+        <li>Your own care team sees your words when something sounds serious. You agreed to that before you left the hospital.</li>
+        <li>Everybody else in the room sees a handle, never your name.</li>
+        <li>Adults and people under 18 are always in separate rooms.</li>
+        <li>Your employer and your school cannot look inside.</li>
+        <li>You can leave a room whenever you want.</li>
+      </ul>
+      <p class="help">In danger right now? Call 911, or call or text 988.</p>
+    </div>
+  </div>
+</section>
+
+<section id="names" class="pad">
+  <span class="lab reveal">The rooms</span>
+  <h2 class="st-h reveal d1">You read the name and <em>know.</em></h2>
+  <p class="names-i reveal">No room is named for a diagnosis. The first ones open on their own, because nobody at the end of a night like that should have to choose from a list. The rest are there when you want them.</p>
+  <div class="names-l">
+    <div class="nm reveal">
+      <h3>Just Got Home</h3>
+      <p>You left the hospital and now it's just you and the quiet. Everybody in here walked out the same door. Start with hello.</p>
+      <small>Already open when you leave</small>
+    </div>
+    <div class="nm reveal">
+      <h3>Cutting Back</h3>
+      <p>For anyone trying to use less of something, or wondering whether they should. Honest is the only requirement.</p>
+      <small>Already open after a substance use visit</small>
+    </div>
+    <div class="nm reveal">
+      <h3>Everybody Knows Your Truck</h3>
+      <p>Small towns and back roads, where the closest help is an hour off and everybody sees where you parked. Talk here instead.</p>
+    </div>
+    <div class="nm reveal">
+      <h3>Day One, Again</h3>
+      <p>Starting over, whether it's the first time or the tenth. Nobody here is counting your tries. Come say you showed up.</p>
+    </div>
+    <div class="nm reveal">
+      <h3>Dose Days</h3>
+      <p>For people on methadone, buprenorphine or anything else that keeps them steady. The lines, the looks, the rides. You're doing the work.</p>
+    </div>
+    <div class="nm reveal">
+      <h3>Nobody to Call</h3>
+      <p>A phone full of names and nobody you feel like you can call. Say hey here first.</p>
+    </div>
+    <div class="nm reveal">
+      <h3>Grown Men Talking</h3>
+      <p>For grown men who have carried it quiet for years. Say one true thing. That's enough for today.</p>
+    </div>
+    <div class="nm reveal">
+      <h3>New Baby, Not Okay</h3>
+      <p>Everybody asks about the baby and nobody asks about you. Say how it really is. It doesn't mean you love them less.</p>
+    </div>
+    <div class="nm reveal">
+      <h3>Black Girl Magic</h3>
+      <p>For Black girls who are tired of shrinking to fit somewhere. Come as you are, leave a little lighter.</p>
+    </div>
+    <div class="nm reveal" lang="es">
+      <h3>Sin Pena</h3>
+      <p>Para quienes quieren tomar o usar menos y les da pena decirlo. Aquí se habla claro. Nadie te juzga.</p>
+    </div>
+  </div>
+</section>
+
+<section id="doors" class="pad">
+  <div class="doors-in">
+    <span class="lab reveal">For hospitals and Medicaid plans</span>
+    <h2 class="st-h reveal d1">You hold the door. We make sure somebody is on the <em>other side.</em></h2>
+    <p class="reveal">Your discharge team enrolls the patient in the conversation they are already having. You name one licensed moderator. Your own care team acts on what VLAP surfaces. And seven-day follow-up, a measure every Medicaid plan is scored on, stops depending on a folder.</p>
+    <p class="reveal">Vasl Health is building the language intelligence layer for healthcare. This is who it is for.</p>
+    <div class="acts reveal"><a class="btn-a" href="/contact">Talk to us</a><a class="btn-b" href="/bridge">See Vasl Bridge</a></div>
+  </div>
+</section>
+</main>
 
 
 <!-- ─── FOOTER ─── -->
