@@ -54,7 +54,7 @@ Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/cover
 
 ## Full-bleed scenes across the site, added 28 Dec 2026
 
-Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/covers/_manifest.json), Unsplash License. No identifiable faces in any of them. Shared style: site/assets/scene.css.
+Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/covers/_manifest.json), Unsplash License. No identifiable faces in any of them. Shared style: site/assets/scene-2.css.
 
 - still-carrying-it.jpg: Rick Medlen, https://unsplash.com/@garageskins, unsplash id Erf1Kz7ZE5Y
 - heavy-days.jpg: C. G., https://unsplash.com/@cg, unsplash id JgDUVGAXsso

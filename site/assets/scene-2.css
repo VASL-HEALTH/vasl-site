@@ -1,4 +1,5 @@
 /* Full-bleed photo scenes: the home page "Nobody rides home alone" treatment, shared. */
+/* Cached for a year in browsers. Any edit needs a new file name (scene-3.css) and the links updated. */
 section.scene { position: relative; overflow: hidden; min-height: 78vh; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 150px !important; padding-bottom: 84px !important; background: #14100e var(--photo) var(--at, center) / var(--size, cover) no-repeat !important; color: #f4f0e8 !important; }
 section.scene::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,16,14,var(--top,0.3)) 0%, rgba(20,16,14,var(--mid,0.5)) 45%, rgba(20,16,14,0.92) 100%); pointer-events: none; }
 section.scene > * { position: relative; z-index: 1; width: 100%; }
