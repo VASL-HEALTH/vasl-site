@@ -69,9 +69,8 @@ Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/cover
 - rough-patch.jpg: Marie TILMANT, https://unsplash.com/@eunkyung, unsplash id x4-Ul2bhlDc
 - parenting-my-parents.jpg: @mhrezaa, https://unsplash.com/@mhrezaa, unsplash id oydOFpht1QU
 - runners-high.jpg: Jisca Lucia, https://unsplash.com/@wanderlandjournal, unsplash id -sidLcag5lo
-- nervios-y-nosotros.jpg: Austin, https://unsplash.com/@austin_7792, unsplash id ZcHOeVKYTz4
-- out-about.jpg: Cai Fang, https://unsplash.com/@caipod, unsplash id B9fXWrzYZ60
-- corazon-fuerte.jpg: Andrey Grinkevich, https://unsplash.com/@grin, unsplash id 0x6RTts1jRU
-- small-wins.jpg: Evgeniya Shustikova, https://unsplash.com/@evgeshencia, unsplash id 2RbNKAlOLE0
+- immigrant-families.jpg: Joe Dudeck, https://unsplash.com/@joetography, unsplash id nn1xCtRvUOs
+- both-and.jpg: Mario Verduzco, https://unsplash.com/@mario, unsplash id KjJKOzIwjqs
+- sons-daughters.jpg: Liv Bruce, https://unsplash.com/@livbruce6, unsplash id odIhQypCuUk
 
-Rule (Rodney, 28 Dec 2026): no photo appears twice on the site.
+Rule (Rodney, 28 Dec 2026): no photo appears twice on the site. One exception, his call: the bus, on Home and Support communities, both under "Nobody rides home alone".
