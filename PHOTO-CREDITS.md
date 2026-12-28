@@ -71,3 +71,7 @@ Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/cover
 - runners-high.jpg: Jisca Lucia, https://unsplash.com/@wanderlandjournal, unsplash id -sidLcag5lo
 - nervios-y-nosotros.jpg: Austin, https://unsplash.com/@austin_7792, unsplash id ZcHOeVKYTz4
 - out-about.jpg: Cai Fang, https://unsplash.com/@caipod, unsplash id B9fXWrzYZ60
+- corazon-fuerte.jpg: Andrey Grinkevich, https://unsplash.com/@grin, unsplash id 0x6RTts1jRU
+- small-wins.jpg: Evgeniya Shustikova, https://unsplash.com/@evgeshencia, unsplash id 2RbNKAlOLE0
+
+Rule (Rodney, 28 Dec 2026): no photo appears twice on the site.
