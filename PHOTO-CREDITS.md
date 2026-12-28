@@ -51,3 +51,19 @@ Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/cover
 
 - the-long-way-home.jpg: Aleksandr Popov, https://unsplash.com/@5tep5, unsplash id LoOC6U6gQpQ
 - young-men-healing.jpg: Mohammad mahdi kazemi, https://unsplash.com/@mmkpics, unsplash id AULkWeKzjWs
+
+## Full-bleed scenes across the site, added 28 Dec 2026
+
+Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/covers/_manifest.json), Unsplash License. No identifiable faces in any of them. Shared style: site/assets/scene.css.
+
+- still-carrying-it.jpg: Rick Medlen, https://unsplash.com/@garageskins, unsplash id Erf1Kz7ZE5Y
+- heavy-days.jpg: C. G., https://unsplash.com/@cg, unsplash id JgDUVGAXsso
+- left-on-read.jpg: Lukenn Sabellano, https://unsplash.com/@luferlex, unsplash id n5u-Egkxjqk
+- when-its-not-safe.jpg: Yubraj Khatri, https://unsplash.com/@yubraj00001, unsplash id WI0-6L2o8P8
+- making-it-make-sense.jpg: Keenan Davidson, https://unsplash.com/@kdave, unsplash id gpFAEiBchKI
+- wide-awake.jpg: Nhi Ly, https://unsplash.com/@nnhilys, unsplash id oQkdVPZq9UI
+- familia-y-fronteras.jpg: Johannes Plenio, https://unsplash.com/@jplenio, unsplash id 2TQwrtZnl08
+- visiting-hours.jpg: Greg Rosenke, https://unsplash.com/@greg_rosenke, unsplash id xeNNZw4hnlk
+- myth-busters.jpg: James Bold, https://unsplash.com/@jamesbold, unsplash id lMQv3xVa8X4
+- leaving-staying-wondering.jpg: Abby Rurenko, https://unsplash.com/@walking_abby, unsplash id QoBilxz1dNc
+- rough-patch.jpg: Marie TILMANT, https://unsplash.com/@eunkyung, unsplash id x4-Ul2bhlDc

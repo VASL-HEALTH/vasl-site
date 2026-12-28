@@ -1,0 +1,21 @@
+/* Full-bleed photo scenes: the home page "Nobody rides home alone" treatment, shared. */
+section.scene { position: relative; overflow: hidden; min-height: 78vh; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 150px !important; padding-bottom: 84px !important; background: #14100e var(--photo) var(--at, center) / var(--size, cover) no-repeat !important; color: #f4f0e8 !important; }
+section.scene::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,16,14,var(--top,0.3)) 0%, rgba(20,16,14,var(--mid,0.5)) 45%, rgba(20,16,14,0.92) 100%); pointer-events: none; }
+section.scene > * { position: relative; z-index: 1; width: 100%; }
+section.scene > [aria-hidden="true"] { display: none; }
+section.scene :is(h2, p, .reads-headline, .reads-sub) { text-shadow: 0 2px 24px rgba(0,0,0,0.5); }
+section.scene em { color: #d4a574; }
+section.scene :is(p, .reads-sub) { color: rgba(244,240,232,0.94) !important; }
+section.scene .chapter-label { color: rgba(244,240,232,0.85) !important; }
+/* closing sections: big line, bottom left */
+section.scene .cta-inner { max-width: none; margin: 0; text-align: left; }
+section.scene .cta-inner .chapter-label { justify-content: flex-start !important; }
+section.scene .cta-headline, section.scene .reads-headline { font-size: clamp(42px, 6.2vw, 88px) !important; line-height: 1.02; font-weight: 300; text-wrap: balance; letter-spacing: -0.03em; max-width: 1040px; margin-left: 0; margin-right: 0; }
+section.scene .cta-body { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; max-width: 620px; margin-left: 0; margin-right: 0; }
+section.scene :is(.btn-ghost-light, .btn-text-light) { color: rgba(244,240,232,0.9) !important; }
+section.scene .cta-actions { justify-content: flex-start; }
+/* sections with a second column keep it readable */
+section.scene.split::before { background: linear-gradient(180deg, rgba(20,16,14,var(--top,0.5)) 0%, rgba(20,16,14,var(--mid,0.66)) 45%, rgba(20,16,14,0.92) 100%); }
+section.scene.split :is(.ai-desc, .tier-desc, .impact-label, .impact-bench, .jn-text, .cr-body, .cr-label, .tier-label, .jn-label) { color: rgba(244,240,232,0.88) !important; }
+@media (max-width: 1100px) { section.scene { background-size: cover !important; background-position: center !important; } }
+@media (max-width: 760px) { section.scene { min-height: 86vh; padding-top: 120px !important; padding-bottom: 64px !important; } }
