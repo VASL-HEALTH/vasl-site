@@ -67,3 +67,7 @@ Same files the member portal uses (VASL-PLATFORM apps/member-portal/public/cover
 - myth-busters.jpg: James Bold, https://unsplash.com/@jamesbold, unsplash id lMQv3xVa8X4
 - leaving-staying-wondering.jpg: Abby Rurenko, https://unsplash.com/@walking_abby, unsplash id QoBilxz1dNc
 - rough-patch.jpg: Marie TILMANT, https://unsplash.com/@eunkyung, unsplash id x4-Ul2bhlDc
+- parenting-my-parents.jpg: @mhrezaa, https://unsplash.com/@mhrezaa, unsplash id oydOFpht1QU
+- runners-high.jpg: Jisca Lucia, https://unsplash.com/@wanderlandjournal, unsplash id -sidLcag5lo
+- nervios-y-nosotros.jpg: Austin, https://unsplash.com/@austin_7792, unsplash id ZcHOeVKYTz4
+- out-about.jpg: Cai Fang, https://unsplash.com/@caipod, unsplash id B9fXWrzYZ60
